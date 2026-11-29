@@ -1,149 +1,149 @@
 {
- "updated": "2026-11-28T09:08+00:00",
+ "updated": "2026-11-29T09:03+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
-    "source": "Reuters India",
-    "date": "28 Nov",
-    "outlets": 4,
-    "also": [
-     "Hindustan Times",
-     "NDTV",
-     "The Hindu"
-    ],
-    "lean": "LC",
-    "sites": 5,
-    "wiki": false
-   },
-   {
-    "title": "Boost To Centre As DMK Declares Support For Delimitation Bill",
-    "url": "https://www.ndtv.com/india-news/parliament-special-session-boost-to-centre-as-dmk-declares-support-for-delimitation-bill-12387945#publisher=newsstand",
+    "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
+    "url": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
     "source": "NDTV",
-    "date": "28 Nov",
+    "date": "29 Nov",
     "outlets": 4,
     "also": [
-     "Hindustan Times",
+     "Reuters",
      "The Hindu",
      "Times of India"
     ],
     "lean": "LC",
-    "sites": 1,
+    "sites": 11,
     "wiki": false
    },
    {
-    "title": "Son of Hamas chief survives Israeli strike, Hamas says",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVppbHJmTmd1WXQtdGFGZEw3OFpVQ21OelB4ckJLbS05RWtlZnlka1RNM1V1WnVkSWFOdVN1SkJDeGlOellyM1llU1k1MldrMDhid0J6VlhHM3NtSzd0S0QyRkdudm9kTHdSa3FvMDFJSk52RnQ3cHgyd0F6aUhVVFEzTUNZeVJJLXhXWWRqVWFnUdIBlwFBVV95cUxNNjNLb21NYlU4SnNuaUZBZUlQc3F3WnpHbVp0cllDSTRseVREaW1BUzJUQzlpU2FQTWZFZktDSVctOFpEeXVnUF9nOTZJNnZ0QWFIVUxmM0hiUjR1WmFraTRXWjdZOWp4akNoLW9LVDNkWmFqYlRIbU1fdF94WDNESnRVc1BwUG1VcWppNWpBcnNZTkxqbmtN?oc=5",
-    "source": "ThePrint",
-    "date": "27 Nov",
-    "outlets": 2,
+    "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+    "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+    "source": "The Hindu",
+    "date": "29 Nov",
+    "outlets": 4,
     "also": [
-     "The Hindu"
+     "Hindustan Times",
+     "NDTV",
+     "Times of India"
     ],
-    "lean": "LR",
-    "sites": 50,
+    "lean": "LC",
+    "sites": 0,
+    "wiki": false
+   },
+   {
+    "title": "Indian police disperse protest outside Meta offices with water cannon",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+    "source": "Reuters India",
+    "date": "28 Nov",
+    "outlets": 3,
+    "also": [
+     "The Telegraph",
+     "ThePrint"
+    ],
+    "lean": "CR",
+    "sites": 6,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
-    "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece",
-    "source": "The Hindu World",
-    "date": "28 Nov",
-    "outlets": 4,
+    "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+    "source": "AP",
+    "date": "29 Nov",
+    "outlets": 5,
     "also": [
-     "AP",
-     "The Guardian",
-     "The Telegraph"
+     "BBC",
+     "NDTV",
+     "The Guardian"
     ],
-    "lean": "LCR",
-    "sites": 3,
+    "lean": "LC",
+    "sites": 8,
     "wiki": false
    },
    {
-    "title": "Trump’s tariffs have become America’s new normal",
-    "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
+    "title": "Eight European countries call on Palestinian Authority to hold elections",
+    "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
     "source": "Al Jazeera",
+    "date": "29 Nov",
+    "outlets": 4,
+    "also": [
+     "Reuters",
+     "The Guardian",
+     "The Hindu"
+    ],
+    "lean": "LC",
+    "sites": 25,
+    "wiki": false
+   },
+   {
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+    "source": "NPR",
     "date": "28 Nov",
     "outlets": 4,
     "also": [
      "AP",
      "BBC",
-     "The Guardian"
+     "Reuters"
     ],
     "lean": "LC",
-    "sites": 7,
-    "wiki": false
-   },
-   {
-    "title": "India central bank cuts reserve ratio maintenance to 90% from 99%",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZCVkNFN1hpMXFNenlmV015NDBlOER3VzJidHV4WndKWFVqLWNxQnNFdWl0clZiNFV0RGdsN3YzdjFQYzVISWNtZDJGaU55bFdzYVpVS3RPYk9pMEdHUFdfRVQ5N0hKcWdDYTVZc2F0YnMxUkJVYk02Z09Sa1NMV1FldUo4RDRNd1ZGVWRNQjJKYnZLYlVaR2R4eEdMcTBoMGNRT0tB?oc=5",
-    "source": "Reuters World",
-    "date": "27 Nov",
-    "outlets": 3,
-    "also": [
-     "The Hindu",
-     "The Telegraph"
-    ],
-    "lean": "LCR",
-    "sites": 13,
-    "wiki": false
+    "sites": 15,
+    "wiki": true
    }
   ],
   "business": [
    {
-    "title": "Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea",
-    "url": "https://www.thehindu.com/business/Industry/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753663.ece",
-    "source": "The Hindu Business",
+    "title": "India markets regulator considering platform for trading pre-IPO shares",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5",
+    "source": "Reuters India Business",
     "date": "28 Nov",
     "outlets": 3,
     "also": [
      "Business Standard",
-     "Reuters"
-    ],
-    "lean": "LCR",
-    "sites": 20,
-    "wiki": false
-   },
-   {
-    "title": "EXCLUSIVE: Global brands shift hundreds of millions in orders from Bangladesh to India amid unrest",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVhoVXVubGp1bk52dUFmd2p1NVdJQzNwaXRBTm5TWXdEZXNHTmNlUmIwLXMyWlBMdVByV3RKRFFkV19UVzNCV3UydGgwUjhXMlBES1lFbkxvQndUSkpRXy1RU3k5TmxJOHhHSjZYOWcyNFM0cW95N0twYjJyVU9BZlY2cTVEU2dsNkx0MTFXRXNya0t3alBPN2FnUDgyTUxkUzlUTTN1c21BR19HeDNzZWhOTEFWS2JYNEl1OVdad1dna21acnI4TDhuRDdUWk5EeWk4?oc=5",
-    "source": "Reuters Business",
-    "date": "27 Nov",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 8,
-    "wiki": false
-   },
-   {
-    "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
-    "source": "WSJ Business",
-    "date": "27 Nov",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
-     "Reuters"
+     "Mint"
     ],
     "lean": "CR",
-    "sites": 17,
+    "sites": 14,
+    "wiki": false
+   },
+   {
+    "title": "US inflation hits highest since May after prices climb 3.8% over the last year",
+    "url": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
+    "source": "The Guardian Business",
+    "date": "25 Nov",
+    "outlets": 2,
+    "also": [
+     "Reuters"
+    ],
+    "lean": "LC",
+    "sites": 25,
+    "wiki": false
+   },
+   {
+    "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
+    "source": "Reuters Business",
+    "date": "28 Nov",
+    "outlets": 2,
+    "also": [
+     "Indian Express"
+    ],
+    "lean": "LC",
+    "sites": 16,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Why the health of State-level finances is worsening in India",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFdZZGdqQ1E4dEJKbHFIWkpLSC1QNzcxRllrM1dHNWc5VlkzR1dza2k4dEI0Z0E2ZkZ2cWxGeWNWQ3dBUDh0eFRNOXlYQlJ1bnlHMjFwRmJWS1NVbG04RFYwTEJsY0tKVVZORldCSFV4NXZud0kwU2lyd0ladTNRN1pUeldRZFFRQnVnanpWaDlaT3dGeVJ4TW9wTzlvUm4xcExpNmF4enVDOUIw0gGzAUFVX3lxTE5sTV9HVzFrdkx6QTVHRjFhWUV3LVRHbEllUGpvcXFTeUtTNzJQSS1RdU02aFl5YXJwdlRyQU9jX041WEd4RE9kMjM5WlExemNuc3h0MGczazNVN0Yyb1BubDd1V1k4em51X05mWnlYUVAzdTZqbng3WjcwNXVMWDBYV2NXdzlVS1Rwa0xEZ3BKaHlmVE5RbVdkRV84WUwyMVdHQllPYWFWdzZxVFFrQVdKZzRZ?oc=5",
+   "title": "Hasina eyes return to Bangladesh: Can Dhaka deny her a passport?",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDV0eFFPOU5pN0JCUGFZT0tJNzlhVTVLWUtlemIzdGduTHVKUDdLampubk5xb0E5X2xwZm1lMDdUOTdmQThQcDNVSmxqVTN0bXFNdlJqNHQ3LU9GVzNqYy1GaEdna3NSY2J6V2xmTl9ZaUJYTTNHOGpGN0tfN0xvV2VBRUVIWU9RYnc0UkhRUUxCWjdDMTMxTW84LTkyQXVpX0k4RV91d1piX1dtMHBVT3JQTlRqMVNTUEVXdzlnaVhFc0NldnRTZHpuWDdrQdIB1AFBVV95cUxPbWoxOGxzcnpXUE1zUmVycnIyR1BiUWprTndhcU9zaWRVSVhGLU1hbXFHZUl6YnFhWU5PbXpZSW5nUXpzQlc0TUpaVnZRSnhCZW1reFNHcnZqcUU0TGd5VEdfZzJ4NzZHX2R5MzFDbEd3eC1FZU5XQ3JtR0ttby1HTVV4TWdfNWprRUhocWcyUzZob2k4WHhFRnUwb2J1LTdyZEJTTU03Z0VaQ01wZU0wX3ktNDNGYVE3Q1hYZzlUelQ4T2RjSTM4NXJmTDc1MHJyVjdZMg?oc=5",
    "source": "Indian Express Explained",
-   "date": "28 Nov"
+   "date": "29 Nov"
   }
  ],
  "courses": {
@@ -161,30 +161,30 @@
     "date": "25 Nov"
    },
    {
-    "title": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes",
-    "url": "https://www.livemint.com/money/personal-finance/gold-etf-vs-nifty-50-etf-which-investment-has-delivered-higher-returns-over-1-3-5-years-check-top-performing-schemes-11795854701255.html",
+    "title": "December 2026: 6 money changes to track, from credit card charges and digital KYC to RBI policy and pensions",
+    "url": "https://www.livemint.com/money/personal-finance/december-2026-6-money-changes-to-track-from-credit-card-charges-and-digital-kyc-to-rbi-policy-and-pensions-11795940785993.html",
     "source": "Mint Money",
-    "date": "28 Nov"
+    "date": "29 Nov"
    },
    {
-    "title": "Mint Money Festival | Building retirement corpus is only half the battle: PFRDA's Randip Singh Jagpal",
-    "url": "https://www.livemint.com/money/personal-finance/building-retirement-corpus-is-only-half-the-battle-pfrdas-randip-singh-jagpal-11795852009274.html",
+    "title": "Gold prices today, 29 November: Compare 24K, 22K, 18K rates across jewellers—Check Tanishq, Malabar, Kalyan, Joyalukkas",
+    "url": "https://www.livemint.com/money/gold-prices-today-29-november-compare-24k-22k-18k-rates-across-jewellers-check-tanishq-malabar-kalyan-joyalukkas-11795940120164.html",
     "source": "Mint Money",
-    "date": "28 Nov"
+    "date": "29 Nov"
    }
   ],
   "PRD": [
+   {
+    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "source": "Lenny's Newsletter",
+    "date": "28 Nov"
+   },
    {
     "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
     "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
     "source": "Lenny's Newsletter",
     "date": "25 Nov"
-   },
-   {
-    "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
-    "source": "Lenny's Newsletter",
-    "date": "23 Nov"
    }
   ],
   "AI": [
@@ -229,12 +229,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 12,
-  "matched": 0,
+  "wiki_items": 28,
+  "matched": 1,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "0/3",
+   "world": "1/3",
    "business": "0/3"
   },
   "note": "",
