@@ -1,156 +1,161 @@
 {
- "updated": "2026-11-30T10:13+00:00",
+ "updated": "2026-12-01T17:47+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "‘Gerrymandering’ echoes in Lok Sabha: What the word means and why Opposition is using it",
-    "url": "https://www.hindustantimes.com/india-news/gerrymandering-echoes-in-lok-sabha-what-the-word-means-and-why-opposition-is-using-it-delimitation-parliament-101796004390410.html",
-    "source": "Hindustan Times",
-    "date": "30 Nov",
+    "title": "'Now they want to do seat chori': Rahul after Delimitation Bill passed in Lok Sabha",
+    "url": "https://timesofindia.indiatimes.com/india/delimitation-bill-showdown-in-parliament-fiery-showdown-in-lok-sabha-pm-modi-rahul-gandhi-set-to-address-top-developments/articleshow/136317950.cms",
+    "source": "Times of India",
+    "date": "1 Dec",
     "outlets": 5,
     "also": [
-     "Indian Express",
-     "NDTV",
-     "The Hindu"
-    ],
-    "lean": "LR",
-    "sites": 2,
-    "wiki": false
-   },
-   {
-    "title": "Indian shares advance as markets head for best month in six years",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
-    "source": "Reuters India",
-    "date": "30 Nov",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
+     "Economic Times",
+     "Hindustan Times",
      "NDTV"
     ],
-    "lean": "LCR",
-    "sites": 12,
-    "wiki": false
+    "lean": "LC",
+    "sites": 7,
+    "wiki": true
    },
    {
-    "title": "Delhi Assembly Gets Bomb Threat, Email Claims Khalistani Link",
-    "url": "https://www.ndtv.com/delhi-news/delhi-assembly-gets-bomb-threat-email-claims-khalistani-link-12395820#publisher=newsstand",
-    "source": "NDTV",
-    "date": "30 Nov",
+    "title": "‘Bharat wins against anarchist INDI Alliance’: BJP hails passage of Constitution Amendment Bill in Lok Sabha",
+    "url": "https://www.thehindu.com/news/national/bharat-wins-against-anarchist-indi-alliance-bjp-hails-passage-of-constitution-amendment-bill-in-lok-sabha/article71766481.ece",
+    "source": "The Hindu",
+    "date": "1 Dec",
     "outlets": 4,
     "also": [
      "Hindustan Times",
-     "The Hindu",
+     "ThePrint",
+     "Times of India"
+    ],
+    "lean": "LCR",
+    "sites": 3,
+    "wiki": false
+   },
+   {
+    "title": "Found theoretical way to crack encryption that protects internet: Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWW93REMxelFHNHBsWFRwZkJ6TWh6YXE3WTRHMVNDMlJjSmViQ3ctVFhWWllKd3EtVGxheGotR05jZDBlUkpNbGFFandFQlVaeXJ1WmdRY2lhbHI2WVluUjVIYnBzUmpyZTVibmI2OTl0eUtLVm1SVEw1U05aTWxObWFXY3IwaXJqdEtvU1BqN21QaHY4T21qSzV4OE5oY1pNOGd6ODNiNUE4cDFRRU5LdmEySDZtRWdTVVBfMGNVTUk0QnJNWnFoTUk2eUhJOE03azNjN1VBaGlLSlhxM3NvWUg2TWxPTUVvQ2VUY3NqalFXSGtSWGfSAfsBQVVfeXFMTnIxVzQtNlhKelJkQ0JRMVZoWUg5RWUtMnI3cmlYYlR6VGE2RXRONVBwRjZxOUdUeWZ1aUtwdkFPUGRPaUtWQU9nbE1EZDRucVVHT1BLUG1MWGZ1NHlRNkhPZVp4MG9qUUV2LWVEZjh3Mmhjc2JwblpCVGlYamd4RktDVWZTeDJLZ0plRVpfdjBLaGZWUTMxaVJuSUN1S1JOb0lXNmtHVzVQN0VNaXRRY0ZIQ1R3aThicnh0QnNMTXZiNEtEeDhIU2hRUk0wcVNORldOYlVrZl84eE1QME10RmxfN0hoQXEzeExOdWtIR1lLek42SEZUUjBRNU0?oc=5",
+    "source": "Business Standard",
+    "date": "1 Dec",
+    "outlets": 4,
+    "also": [
+     "AP",
+     "BBC",
      "ThePrint"
     ],
-    "lean": "LR",
-    "sites": 5,
+    "lean": "CR",
+    "sites": 12,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-    "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-    "source": "NPR",
-    "date": "30 Nov",
+    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "1 Dec",
     "outlets": 5,
     "also": [
      "Al Jazeera",
-     "BBC",
-     "The Guardian"
+     "The Guardian",
+     "The Hindu"
     ],
     "lean": "LCR",
-    "sites": null,
+    "sites": 15,
     "wiki": false
    },
    {
-    "title": "Spain's far right eyeing role in power for first time in 51 years",
-    "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "30 Nov",
+    "title": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTVOeUNILXU5WDlMZ2pGRzRWNWk1bUFWZUY4eml3TXhqNlNFcF9fdloya3dFV3lQWVFpY3J2aG01X0M2NEdwUUFBYklJb29lYS1UdnRleXRiMDViWnhsajg0OC12aTFDbjVnZ29lQm0tN3gyWjIxd1ZRWWR5Mi03dGNvSGdnQW5YWTVzdTA3OHF3NzhYZ1lxc3ZPLXFaZXBx?oc=5",
+    "source": "WSJ",
+    "date": "1 Dec",
+    "outlets": 6,
+    "also": [
+     "AP",
+     "BBC",
+     "NPR"
+    ],
+    "lean": "LCR",
+    "sites": 1,
+    "wiki": true
+   },
+   {
+    "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+    "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+    "source": "NPR",
+    "date": "1 Dec",
     "outlets": 5,
     "also": [
      "AP",
      "Al Jazeera",
-     "NPR"
+     "DW"
     ],
     "lean": "LC",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-    "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
-    "source": "DW",
-    "date": "30 Nov",
-    "outlets": 6,
-    "also": [
-     "BBC",
-     "NPR",
-     "Reuters"
-    ],
-    "lean": "LC",
-    "sites": null,
-    "wiki": false
+    "sites": 13,
+    "wiki": true
    }
   ],
   "business": [
    {
-    "title": "Tata Sons' keenly-watched board meet begins",
-    "url": "https://www.thehindu.com/business/tata-sons-board-meeting-begins/article71760155.ece",
-    "source": "The Hindu Business",
-    "date": "30 Nov",
-    "outlets": 5,
-    "also": [
-     "Business Standard",
-     "Mint",
-     "NDTV"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5",
+    "title": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k?oc=5",
     "source": "Reuters India Business",
-    "date": "30 Nov",
+    "date": "1 Dec",
     "outlets": 3,
     "also": [
-     "Economic Times",
+     "Mint",
      "WSJ"
     ],
     "lean": "CR",
-    "sites": null,
+    "sites": 3,
     "wiki": false
    },
    {
-    "title": "Bengaluru-based space company raises ₹700 crore; what will Astrobase do with the money",
-    "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-based-space-company-astrobase-raises-700-crore-everest-advanced-medium-lift-reusable-rocket/article71759926.ece",
-    "source": "The Hindu Business",
-    "date": "30 Nov",
+    "title": "Big development on Tata Steel-APL Apollo Tubes ₹28k deal - How news will impact shares, stock market tomorrow 2nd Dec",
+    "url": "https://www.livemint.com/market/stock-market-news/big-development-on-tata-steel-apl-apollo-tubes-rs-28k-deal-how-news-will-impact-shares-stock-market-tomorrow-1st-dec-11796128377134.html",
+    "source": "Mint",
+    "date": "1 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
-     "DW"
+     "Reuters"
     ],
-    "lean": "LCR",
-    "sites": null,
+    "lean": "CR",
+    "sites": 3,
+    "wiki": false
+   },
+   {
+    "title": "India factory growth rose to nine month high in November on resilient demand, PMI shows",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGx5cHc1eHNUOFl0Rk0zQ21hQnF4c3I4VGExaHZxMFp4UnZhY18tMmRZWnFkQWZMdkpfM3ZJb0FGLUxoS3JweVRWUXpMQzFwcy1YM2g4VXMyMUtfZklNWlBpOThoODVWWFlyQk5CQlBBZ2V3NURUamc2bjBUdm9qVEJZNWRuMlBtYUxvQWJRNnRXRHNSUy1pUTljNWJZdUNVZm1aX2g5N1F4VUtmdldyak11NHdiX1BwWnQ0dEctLWxWZ1E?oc=5",
+    "source": "Reuters Business",
+    "date": "1 Dec",
+    "outlets": 2,
+    "also": [
+     "Business Standard"
+    ],
+    "lean": "CR",
+    "sites": 11,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Delimitation: All you need to know ahead of Parliament special session",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXhDd1JTRGl3NzNZT0hIdXJDVnV1SGFGZGVhc1NvRlphRmV0Z0ZIN2c2SHpUaUFnRVdrWV9HR2cwOFU2eU5EeTNMTVlROGd0cHZpSEgxdFZPUWF6Sjh3aExfSjUyeXJMTE5fSk9BRXpwdnpuR3pHUWV6YlYzc1VVLXAyTVZtX0dRRGtOMm9JOTJtRDhRUHg2QUw2eUZmX2hoX3lKM1Z0ckJBU2lsV2l4X2VNQzk2d2dZUVEzM3R0YlExeHZ6cXoxWkdn0gHQAUFVX3lxTE5UUjIwRGphSm1wNWlqdDZDMERjejdqekVFTXNYSllXTVp1dWhWTDE2T2RKUXk0ZGN6dnNwcmZ1NnBVVGlxM0FsRjI2amRyUzk5Q3pVczZoRjNKdmJObVN0UUphWXFaM1I2RW5WZDZqazI4d3dQUGZVZlAyYmlnTVNjTFNLMXdTSlNDMDlDVTdscjMyemVISm1JY2hZVDNjdVE3SFdZWnJBcEYxLVQzcEFwcDY0R1JFOFd0bUEzS08zbFFjck9oazV4dXVRYm1oR0U?oc=5",
+   "title": "From capex to exports: Why India is delivering world-beating growth",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGppY1BRb1hjZDQ4QzBWdkxFa1c3RGFiWFg5X1hQSEtZZGZoRDVYZGdrbVA2UzRPT1JYQ2FBbmlDeTd3Z0d6ZU9KNHFId3dVX2tFWXN5MEVwX1pibUNsRm51RVpmelJuN3RpcXE4Wl9ZcXp0VGtNWGRfaHZSRkpnTXM1Ni11OE04eHBYZmhNckpDRDVJbFJiTkZCcFhWTk4temNFV1ozVFoyOHoxYmhV0gG2AUFVX3lxTE1NOGVFOXoxbnVPVmNqWUpYamxCTC1XUS1fRWZhTjhlbzgzY29qeHlxS0hlWmF2eTNWSDZnZWIyWjRkaUdGTl9NTU1LQ1RpWC1vSlhMZkR6NkR6d1ZDaW9GcmtmU2Jvc1NwR3MyTm1YeXR6UmF0eWRFN0ZQYnQ3dERpUUF2bHZpdHZGdVhBMFdLRVVNYUJDTFhhWTV1SjdqR2p2bVNqTTQwOGpUeHBHTmltbTF4RGRB?oc=5",
    "source": "Indian Express Explained",
-   "date": "29 Nov"
+   "date": "1 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Nifty to reach ATH soon? Here's How to Identify a Trend Reversal (Hindi) | CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=aki3CHbkSzo",
+    "source": "CA Rachana Ranade",
+    "date": "1 Dec"
+   },
    {
     "title": "The Stock You Refuse to Sell (Hindi) | CA Rachana Ranade",
     "url": "https://www.youtube.com/watch?v=gaBJ88mrbCU",
@@ -158,50 +163,44 @@
     "date": "30 Nov"
    },
    {
-    "title": "Where Creativity Meets Inspiration | YouTube Summit 2026 | CA Rachana Ranade |#shorts",
-    "url": "https://www.youtube.com/shorts/LARDfPoemgA",
-    "source": "CA Rachana Ranade",
-    "date": "30 Nov"
+    "title": "Post office savings schemes: NSC, KVP accounts can now be opened with cash up to ₹50,000; check rules and limits",
+    "url": "https://www.livemint.com/money/personal-finance/post-office-savings-schemes-nsc-kvp-accounts-can-now-be-opened-with-cash-up-to-50-000-check-rules-and-limits-11796141896473.html",
+    "source": "Mint Money",
+    "date": "1 Dec"
    },
    {
-    "title": "Paid the full credit card outstanding but still charged interest? 5 reasons behind the extra cost on your wallet",
-    "url": "https://www.livemint.com/money/personal-finance/paid-the-full-credit-card-outstanding-but-still-charged-interest-5-reasons-behind-the-extra-cost-on-your-wallet-11796031824808.html",
+    "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
+    "url": "https://www.livemint.com/money/personal-finance/ai-could-reshape-india-s-job-market-in-2027-which-jobs-face-disruption-and-what-skills-should-employees-learn-11796144243545.html",
     "source": "Mint Money",
-    "date": "30 Nov"
-   },
-   {
-    "title": "New NFO alert! MSIF Hybrid Long-Short Fund—See full offer period, minimum investment amount, benchmark, other details",
-    "url": "https://www.livemint.com/money/new-nfo-alert-msif-hybrid-long-short-fund-see-full-offer-period-minimum-investment-amount-benchmark-other-details-11796028072507.html",
-    "source": "Mint Money",
-    "date": "30 Nov"
+    "date": "1 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "Coding is solved—now what do we do? | Simon Willison",
-    "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+    "title": "Be brief. Be brilliant. Be gone.",
+    "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
     "source": "Lenny's Newsletter",
-    "date": "29 Nov"
+    "date": "1 Dec"
    },
    {
-    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
     "source": "Lenny's Newsletter",
-    "date": "28 Nov"
+    "date": "30 Nov"
    }
   ],
   "AI": [
+   {
+    "title": "The Organizational AI Gap",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "source": "One Useful Thing",
+    "date": "30 Nov"
+   },
    {
     "title": "Fable 5.2 and Jagged AGI",
     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
     "source": "One Useful Thing",
     "date": "9 Nov"
-   },
-   {
-    "title": "30 Months on the Exponential (in Charts)",
-    "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-    "source": "One Useful Thing",
-    "date": "20 Oct"
    },
    {
     "title": "Parity of permutations, impossible puzzles and the magical determinant",
@@ -218,26 +217,26 @@
   ],
   "FINAL": [
    {
+    "title": "The Organizational AI Gap",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "source": "One Useful Thing",
+    "date": "30 Nov"
+   },
+   {
     "title": "Fable 5.2 and Jagged AGI",
     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
     "source": "One Useful Thing",
     "date": "9 Nov"
-   },
-   {
-    "title": "30 Months on the Exponential (in Charts)",
-    "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-    "source": "One Useful Thing",
-    "date": "20 Oct"
    }
   ]
  },
  "audit": {
-  "wiki_items": 10,
-  "matched": 0,
+  "wiki_items": 32,
+  "matched": 3,
   "total": 9,
   "by_section": {
-   "india": "0/3",
-   "world": "0/3",
+   "india": "1/3",
+   "world": "2/3",
    "business": "0/3"
   },
   "note": "",
@@ -254,7 +253,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:12",
+   "DW:11",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
@@ -286,8 +285,6 @@
   "feeds_failed": [
    "Vinh Giang: HTTPError"
   ],
-  "notes": [
-   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
-  ]
+  "notes": []
  }
 }
