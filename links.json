@@ -1,155 +1,161 @@
 {
- "updated": "2026-12-01T17:47+00:00",
+ "updated": "2026-12-02T23:02+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "'Now they want to do seat chori': Rahul after Delimitation Bill passed in Lok Sabha",
-    "url": "https://timesofindia.indiatimes.com/india/delimitation-bill-showdown-in-parliament-fiery-showdown-in-lok-sabha-pm-modi-rahul-gandhi-set-to-address-top-developments/articleshow/136317950.cms",
-    "source": "Times of India",
-    "date": "1 Dec",
-    "outlets": 5,
+    "title": "Delimitation Bill Highlights: Rajya Sabha Adjourned Till 11 am",
+    "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand",
+    "source": "NDTV",
+    "date": "3 Dec",
+    "outlets": 4,
     "also": [
-     "Economic Times",
-     "Hindustan Times",
-     "NDTV"
+     "Indian Express",
+     "The Hindu",
+     "ThePrint"
     ],
-    "lean": "LC",
-    "sites": 7,
+    "lean": "LR",
+    "sites": 3,
     "wiki": true
    },
    {
-    "title": "‘Bharat wins against anarchist INDI Alliance’: BJP hails passage of Constitution Amendment Bill in Lok Sabha",
-    "url": "https://www.thehindu.com/news/national/bharat-wins-against-anarchist-indi-alliance-bjp-hails-passage-of-constitution-amendment-bill-in-lok-sabha/article71766481.ece",
-    "source": "The Hindu",
-    "date": "1 Dec",
-    "outlets": 4,
+    "title": "Ukrainian National Opera Musician Killed, Several Injured In Russian Strike",
+    "url": "https://www.ndtv.com/world-news/ukrainian-national-opera-musician-killed-several-injured-in-russian-strike-12409676#publisher=newsstand",
+    "source": "NDTV",
+    "date": "3 Dec",
+    "outlets": 3,
     "also": [
-     "Hindustan Times",
-     "ThePrint",
-     "Times of India"
+     "BBC",
+     "Reuters"
     ],
-    "lean": "LCR",
-    "sites": 3,
-    "wiki": false
+    "lean": "LC",
+    "sites": 9,
+    "wiki": true
    },
    {
-    "title": "Found theoretical way to crack encryption that protects internet: Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWW93REMxelFHNHBsWFRwZkJ6TWh6YXE3WTRHMVNDMlJjSmViQ3ctVFhWWllKd3EtVGxheGotR05jZDBlUkpNbGFFandFQlVaeXJ1WmdRY2lhbHI2WVluUjVIYnBzUmpyZTVibmI2OTl0eUtLVm1SVEw1U05aTWxObWFXY3IwaXJqdEtvU1BqN21QaHY4T21qSzV4OE5oY1pNOGd6ODNiNUE4cDFRRU5LdmEySDZtRWdTVVBfMGNVTUk0QnJNWnFoTUk2eUhJOE03azNjN1VBaGlLSlhxM3NvWUg2TWxPTUVvQ2VUY3NqalFXSGtSWGfSAfsBQVVfeXFMTnIxVzQtNlhKelJkQ0JRMVZoWUg5RWUtMnI3cmlYYlR6VGE2RXRONVBwRjZxOUdUeWZ1aUtwdkFPUGRPaUtWQU9nbE1EZDRucVVHT1BLUG1MWGZ1NHlRNkhPZVp4MG9qUUV2LWVEZjh3Mmhjc2JwblpCVGlYamd4RktDVWZTeDJLZ0plRVpfdjBLaGZWUTMxaVJuSUN1S1JOb0lXNmtHVzVQN0VNaXRRY0ZIQ1R3aThicnh0QnNMTXZiNEtEeDhIU2hRUk0wcVNORldOYlVrZl84eE1QME10RmxfN0hoQXEzeExOdWtIR1lLek42SEZUUjBRNU0?oc=5",
-    "source": "Business Standard",
-    "date": "1 Dec",
-    "outlets": 4,
+    "title": "Odisha Police arrest Bihar man over alleged Al-Qaeda links",
+    "url": "https://www.thehindu.com/news/national/odisha/odisha-police-arrest-bihar-man-over-alleged-al-qaeda-links/article71770975.ece",
+    "source": "The Hindu",
+    "date": "3 Dec",
+    "outlets": 3,
     "also": [
-     "AP",
      "BBC",
-     "ThePrint"
+     "Hindustan Times"
     ],
-    "lean": "CR",
-    "sites": 12,
+    "lean": "LC",
+    "sites": 6,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "1 Dec",
-    "outlets": 5,
+    "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
+    "source": "AP",
+    "date": "2 Dec",
+    "outlets": 7,
     "also": [
-     "Al Jazeera",
-     "The Guardian",
-     "The Hindu"
+     "BBC",
+     "Mint",
+     "Reuters"
     ],
     "lean": "LCR",
-    "sites": 15,
+    "sites": 44,
     "wiki": false
    },
    {
-    "title": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTVOeUNILXU5WDlMZ2pGRzRWNWk1bUFWZUY4eml3TXhqNlNFcF9fdloya3dFV3lQWVFpY3J2aG01X0M2NEdwUUFBYklJb29lYS1UdnRleXRiMDViWnhsajg0OC12aTFDbjVnZ29lQm0tN3gyWjIxd1ZRWWR5Mi03dGNvSGdnQW5YWTVzdTA3OHF3NzhYZ1lxc3ZPLXFaZXBx?oc=5",
-    "source": "WSJ",
-    "date": "1 Dec",
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "2 Dec",
+    "outlets": 4,
+    "also": [
+     "Al Jazeera",
+     "Reuters",
+     "The Hindu"
+    ],
+    "lean": "LC",
+    "sites": 40,
+    "wiki": false
+   },
+   {
+    "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+    "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+    "source": "NPR",
+    "date": "2 Dec",
     "outlets": 6,
     "also": [
      "AP",
      "BBC",
-     "NPR"
-    ],
-    "lean": "LCR",
-    "sites": 1,
-    "wiki": true
-   },
-   {
-    "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-    "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-    "source": "NPR",
-    "date": "1 Dec",
-    "outlets": 5,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "DW"
+     "Reuters"
     ],
     "lean": "LC",
-    "sites": 13,
+    "sites": 8,
     "wiki": true
    }
   ],
   "business": [
    {
-    "title": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k?oc=5",
-    "source": "Reuters India Business",
-    "date": "1 Dec",
-    "outlets": 3,
+    "title": "Back &amp; forth: Tata Steel reworks APL Apollo deal",
+    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms",
+    "source": "Economic Times",
+    "date": "3 Dec",
+    "outlets": 4,
     "also": [
-     "Mint",
-     "WSJ"
+     "Business Standard",
+     "Reuters",
+     "The Hindu"
     ],
-    "lean": "CR",
-    "sites": 3,
+    "lean": "LCR",
+    "sites": 1,
     "wiki": false
    },
    {
-    "title": "Big development on Tata Steel-APL Apollo Tubes ₹28k deal - How news will impact shares, stock market tomorrow 2nd Dec",
-    "url": "https://www.livemint.com/market/stock-market-news/big-development-on-tata-steel-apl-apollo-tubes-rs-28k-deal-how-news-will-impact-shares-stock-market-tomorrow-1st-dec-11796128377134.html",
-    "source": "Mint",
-    "date": "1 Dec",
+    "title": "US lawmakers to question Nvidia lawyer over China-bound AI chip shipments",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2pkbmZoTVdfZ3NlNWJEamhqeF9GZ24tWi04SXFheTVMQUs2VnljR1U0WFpMR3BnQ3V1MmtZTjkxeXUzX05GdTZ2WEdGZl9jSUV2NDBPVmJWZVhxSUdMTlRHTkRjVDIySElWdE4zRkllQ0hOUEw1UFhDcHZCUVZqdVJ2NzlGRE13STlLU0dzSEd4TFc5RXcwekJySVhuQld1QUdwREVPeUcxSEpNSnpMcVlfWjRUdXVwNEM2VFVMZTVfUmI5SE1GME1YeDdVeE5Jb2lTQ1pQY0RhQdIB3wFBVV95cUxOTHBoYTUyaWxkTmlpZzFXYWYyTVRYemx2amhmcnk5eDlNSVVydWFadWNGUG9IWmJrd2lPRTJOLVRGQ0l1bE1UTWdpUUYtSEZBcEdYbGduS2pxNnNpRmNKODh6eVJTNWVmNWNwR1ZidWF2Q1RQRi1UdWJCbjc4YXkzem5zV3E5UjhWTThnOE9CU0o2ZUJPSS11V2J1dDlEOUtNaDJFZWJ0WVhQWTR4LUFSYnB0bVMzX1Y5a3lCV0Q1am13WXpabU10cTEyVFc5OHJ1X0VEeDVITXdncmxjX3pJ?oc=5",
+    "source": "Business Standard",
+    "date": "2 Dec",
+    "outlets": 3,
+    "also": [
+     "Al Jazeera",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": 28,
+    "wiki": false
+   },
+   {
+    "title": "India's Jio to form $480 million enterprise AI venture with Accenture",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5",
+    "source": "Reuters Business",
+    "date": "2 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
-     "Reuters"
+     "The Hindu"
     ],
-    "lean": "CR",
-    "sites": 3,
-    "wiki": false
-   },
-   {
-    "title": "India factory growth rose to nine month high in November on resilient demand, PMI shows",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGx5cHc1eHNUOFl0Rk0zQ21hQnF4c3I4VGExaHZxMFp4UnZhY18tMmRZWnFkQWZMdkpfM3ZJb0FGLUxoS3JweVRWUXpMQzFwcy1YM2g4VXMyMUtfZklNWlBpOThoODVWWFlyQk5CQlBBZ2V3NURUamc2bjBUdm9qVEJZNWRuMlBtYUxvQWJRNnRXRHNSUy1pUTljNWJZdUNVZm1aX2g5N1F4VUtmdldyak11NHdiX1BwWnQ0dEctLWxWZ1E?oc=5",
-    "source": "Reuters Business",
-    "date": "1 Dec",
-    "outlets": 2,
-    "also": [
-     "Business Standard"
-    ],
-    "lean": "CR",
-    "sites": 11,
+    "lean": "LCR",
+    "sites": 18,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "From capex to exports: Why India is delivering world-beating growth",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGppY1BRb1hjZDQ4QzBWdkxFa1c3RGFiWFg5X1hQSEtZZGZoRDVYZGdrbVA2UzRPT1JYQ2FBbmlDeTd3Z0d6ZU9KNHFId3dVX2tFWXN5MEVwX1pibUNsRm51RVpmelJuN3RpcXE4Wl9ZcXp0VGtNWGRfaHZSRkpnTXM1Ni11OE04eHBYZmhNckpDRDVJbFJiTkZCcFhWTk4temNFV1ozVFoyOHoxYmhV0gG2AUFVX3lxTE1NOGVFOXoxbnVPVmNqWUpYamxCTC1XUS1fRWZhTjhlbzgzY29qeHlxS0hlWmF2eTNWSDZnZWIyWjRkaUdGTl9NTU1LQ1RpWC1vSlhMZkR6NkR6d1ZDaW9GcmtmU2Jvc1NwR3MyTm1YeXR6UmF0eWRFN0ZQYnQ3dERpUUF2bHZpdHZGdVhBMFdLRVVNYUJDTFhhWTV1SjdqR2p2bVNqTTQwOGpUeHBHTmltbTF4RGRB?oc=5",
+   "title": "Pulmonologist Dr Randeep Guleria, AIIMS ex-director, is guest at Explained.Live today",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaG9td3IxWTU3UmdOa2xuRWJaaWhhN2pHaXJfZ2dTWVZpQV9uSXd3Zkw1MDVDcDR2R3BnTHlkcXVWNEVRaHVCd0FhUGF1bWdMdDd6X1ptRmQ5U3pBaU9zbGkyRk9GR0FLVGtTVE40TkVsU0padEg2NUR3dUpudWFIamFmc1JtM1Z6YlN6VnJtLUN1WFYteWNnUXpVbGZGUjB4S0NnREMtVkQweUJ5M0VBZmp5M3phdWtMdHNvaFZEVHBwMjhsUXN30gHOAUFVX3lxTFBBQl82VFNtd3ZvV1NUODJDejRtbVZ2a1JqcGpnTzFZTzh4R2dqOHJfWmlzY19lbzdmQml5dXduVmo3QlBYVXVuNUJGeU1TRzhXZkdlTEFWbF9WdXI1Mnp5WGpTaHNWQlluRm1OVFhZV1VwdHlwbGphSU1mZ0pET3c5ak5SVEJfNVNaanlTV1J3cGt6ZGxDdlBrMGRON0J2N2hFYjNPNkNSN0R2U1M2clB6V0Nvenh1V1hvSkdGcGhwSDd3UlkzYXlJS1N2WjV3?oc=5",
    "source": "Indian Express Explained",
-   "date": "1 Dec"
+   "date": "2 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Why Are Textile Stocks Rallying? | India's Big Export Opportunity!(Hindi)|CA Rachana Ranade|#shorts",
+    "url": "https://www.youtube.com/shorts/RthlUPA_YOI",
+    "source": "CA Rachana Ranade",
+    "date": "2 Dec"
+   },
    {
     "title": "Nifty to reach ATH soon? Here's How to Identify a Trend Reversal (Hindi) | CA Rachana Ranade",
     "url": "https://www.youtube.com/watch?v=aki3CHbkSzo",
@@ -157,22 +163,16 @@
     "date": "1 Dec"
    },
    {
-    "title": "The Stock You Refuse to Sell (Hindi) | CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=gaBJ88mrbCU",
-    "source": "CA Rachana Ranade",
-    "date": "30 Nov"
+    "title": "5% DA hike likely in January 2027: How much extra salary could central govt employees get ahead of 8th Pay Commission?",
+    "url": "https://www.livemint.com/money/personal-finance/5-da-hike-likely-in-january-2027-how-much-extra-salary-could-central-govt-employees-get-ahead-of-8th-pay-commission-11796234228128.html",
+    "source": "Mint Money",
+    "date": "2 Dec"
    },
    {
-    "title": "Post office savings schemes: NSC, KVP accounts can now be opened with cash up to ₹50,000; check rules and limits",
-    "url": "https://www.livemint.com/money/personal-finance/post-office-savings-schemes-nsc-kvp-accounts-can-now-be-opened-with-cash-up-to-50-000-check-rules-and-limits-11796141896473.html",
+    "title": "ITAT Bengaluru rules in favour of jeweller in income tax dispute after ₹1.89 crore gold, silver, ₹2.11 lakh cash found",
+    "url": "https://www.livemint.com/money/itat-bengaluru-rules-in-favour-of-jeweller-in-income-tax-dispute-after-1-89-crore-gold-silve-and-2-11-lakh-cash-found-11796230850424.html",
     "source": "Mint Money",
-    "date": "1 Dec"
-   },
-   {
-    "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
-    "url": "https://www.livemint.com/money/personal-finance/ai-could-reshape-india-s-job-market-in-2027-which-jobs-face-disruption-and-what-skills-should-employees-learn-11796144243545.html",
-    "source": "Mint Money",
-    "date": "1 Dec"
+    "date": "2 Dec"
    }
   ],
   "PRD": [
@@ -231,12 +231,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 32,
+  "wiki_items": 43,
   "matched": 3,
   "total": 9,
   "by_section": {
-   "india": "1/3",
-   "world": "2/3",
+   "india": "2/3",
+   "world": "1/3",
    "business": "0/3"
   },
   "note": "",
@@ -253,7 +253,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:11",
+   "DW:13",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
