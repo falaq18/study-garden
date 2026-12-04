@@ -1,155 +1,164 @@
 {
- "updated": "2026-12-02T23:02+00:00",
+ "updated": "2026-12-04T02:18+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Delimitation Bill Highlights: Rajya Sabha Adjourned Till 11 am",
-    "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand",
-    "source": "NDTV",
+    "title": "SpiceJet operates no scheduled flights on Thursday as financial woes deepen",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0pvZk5EZmdXaGJnQzJaQ0lXRmNZUnFpdlVMbkZMVnEtekgxcnpHWnlKSWNGS3REaEtVOVJRSHZHUEY0QjRmZWRaVzRkbDgta09IUHRpNjBXQUswRm5oSHJQeU5XZkNLRDdsVnNPbjB1Z1BXVUIzMlNmVWdYRTdTaF9iNlpMVGdHZENUalZLNkVuVm1ULUU4LVo4Z21tS0ZYclMwc3hUVGMyUU5remlDeEdOMzFNUnhsWmZUVGt2VUJpYjBFZ2gzRS1rb0RGUzBrcFVDUEZ5VU9PbnBv0gHiAUFVX3lxTE9RY3RIM2I1ZW1OLTRjNlVhbGFwOEdYelFtUWdGRXR1VGNmbGtia1F3V0s0ZXVKbGdlVHhPR0dOOGc4eGxlYmthMDJEbklxaTJ3NXZ6bkFOUS1jZjd0VVd5MU9BaVRHM1F2YnE0dG53ZGZjRTJhVUxoVUppRGJ3QXB6X0tkR1gwMzYwOTJjY3VncEN3QUo4TEx1YXVmOVNsNEhBUmozLUtsOHJBLVQ3YzZzTUN6SmM2Z2lKNzVLZ1F2dlh4bWt2UG9sYjVVZENNVmlobmxEYm1ScVZManUxNVNLRVE?oc=5",
+    "source": "Business Standard",
+    "date": "3 Dec",
+    "outlets": 5,
+    "also": [
+     "Economic Times",
+     "Hindustan Times",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": 18,
+    "wiki": false
+   },
+   {
+    "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+    "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "3 Dec",
+    "outlets": 5,
+    "also": [
+     "Hindustan Times",
+     "Reuters",
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": 4,
+    "wiki": true
+   },
+   {
+    "title": "Modi is losing charisma, not cunning. Delimitation Bill proves he has got his mojo back",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUd6QUhkM2hIRjM3UWZnVlg5dFVyeV9Jd3ZjNWdYVEQ0OEFsd1NuaE5wOW9JamdWSG5pNV90dFUzRzBTTGk2WHpGeW9XUnFQV0dPT1VfbWV6OFV0NWVmV01OOUwtYXhsWk56ZFBZb1FaY2xFaFg5S1NLMjZHOGlKWldNRTBDV193Z1l3ZmpadE1UeXRINDJyUS0tdThjU2lHeVRNV0F1VTZzOWprbmVKSE1PcXFJejRSbTZKMWh6VdIBxAFBVV95cUxQTkZfVWcxMTRiWlhWbExYMUgwLWw0SmtJR3dTcVk2NFVKLVZmbEgzcS1kTWIwNC1ZNVhUU1JrOG42eDh0Rmxkd243QXI3dENiSDZmUGhVVTJqclpPRlBvUFlLSXBSclpWbHRoakE3UUJxaHBwaVNNMF9ybU9ORDdsSEd0TGZLaVZLdTRDRjJkNGdHWndpZkJLMTNCUTFTZzVQUFNqbVJGem9VQVZTUzR6Q2E5OTJkV2dPdzN5QzR6U2RBU0ZQ?oc=5",
+    "source": "ThePrint",
     "date": "3 Dec",
     "outlets": 4,
     "also": [
-     "Indian Express",
+     "Hindustan Times",
      "The Hindu",
-     "ThePrint"
+     "Times of India"
     ],
-    "lean": "LR",
-    "sites": 3,
-    "wiki": true
-   },
-   {
-    "title": "Ukrainian National Opera Musician Killed, Several Injured In Russian Strike",
-    "url": "https://www.ndtv.com/world-news/ukrainian-national-opera-musician-killed-several-injured-in-russian-strike-12409676#publisher=newsstand",
-    "source": "NDTV",
-    "date": "3 Dec",
-    "outlets": 3,
-    "also": [
-     "BBC",
-     "Reuters"
-    ],
-    "lean": "LC",
-    "sites": 9,
-    "wiki": true
-   },
-   {
-    "title": "Odisha Police arrest Bihar man over alleged Al-Qaeda links",
-    "url": "https://www.thehindu.com/news/national/odisha/odisha-police-arrest-bihar-man-over-alleged-al-qaeda-links/article71770975.ece",
-    "source": "The Hindu",
-    "date": "3 Dec",
-    "outlets": 3,
-    "also": [
-     "BBC",
-     "Hindustan Times"
-    ],
-    "lean": "LC",
-    "sites": 6,
+    "lean": "LCR",
+    "sites": 1,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
-    "source": "AP",
-    "date": "2 Dec",
-    "outlets": 7,
+    "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+    "source": "Reuters World",
+    "date": "3 Dec",
+    "outlets": 5,
     "also": [
-     "BBC",
-     "Mint",
-     "Reuters"
-    ],
-    "lean": "LCR",
-    "sites": 44,
-    "wiki": false
-   },
-   {
-    "title": "Rubio warns Ukraine war risks spreading into other countries",
-    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "2 Dec",
-    "outlets": 4,
-    "also": [
-     "Al Jazeera",
-     "Reuters",
-     "The Hindu"
+     "AP",
+     "NDTV",
+     "NPR"
     ],
     "lean": "LC",
-    "sites": 40,
+    "sites": 82,
     "wiki": false
    },
    {
-    "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-    "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-    "source": "NPR",
-    "date": "2 Dec",
-    "outlets": 6,
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "3 Dec",
+    "outlets": 5,
+    "also": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "lean": "LC",
+    "sites": 9,
+    "wiki": false
+   },
+   {
+    "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+    "source": "Reuters World",
+    "date": "4 Dec",
+    "outlets": 4,
     "also": [
      "AP",
      "BBC",
-     "Reuters"
+     "WSJ"
     ],
-    "lean": "LC",
-    "sites": 8,
-    "wiki": true
+    "lean": "CR",
+    "sites": 36,
+    "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Back &amp; forth: Tata Steel reworks APL Apollo deal",
-    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms",
-    "source": "Economic Times",
-    "date": "3 Dec",
+    "title": "Nvidia CEO Jensen Huang faces intense Senate questioning over Trump, $25 million donation and Alice Huang",
+    "url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-faces-intense-senate-questioning-over-trump-25-million-donation-and-alice-huang/article71775636.ece",
+    "source": "Hindu BusinessLine",
+    "date": "4 Dec",
     "outlets": 4,
     "also": [
-     "Business Standard",
+     "BBC",
+     "NDTV",
+     "WSJ"
+    ],
+    "lean": "LCR",
+    "sites": 4,
+    "wiki": false
+   },
+   {
+    "title": "Anthropic to set up applied frontier AI lab in India to aid development",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2FHV2JldWNLbGFXNHBSbjBvWnNMMFBKTUlfdEYwMFJyWEdCWFJJNE1ZNFVxSzB0cXFNUGljX1lWckdCRUlxRDFyQ2duRnVzTXdCRUpPc3lmVWV1MWUwQkkzQVpKWG85bE9zeDY5WUMxNThkdlVkQVBJWkdIUUVIWl9qb2gyN0FGN05MdVlhSlpVUEJWUmxzMkRNRGNfdmN1dDRUMHZDQWw3T09HdGZGbVpBcUF3V2lncTEzUEs5UHBFUGFuQk1WSTZNRl85cWJFbFA0el9SaHFBQ29vWmlB0gHkAUFVX3lxTFBycDhGRnNJTnlVRjBNY2NnaEg0NFRzYUJ2WlRtQXpQNDdHNUY1YksyNl9JMGtQbThGUW5sZVhLNVVZSlpsUzlhSEdqdVRiNTgxaHVkSGJGOWZEWm4yVnh2QXEtVlBzQzgtVGNmQXRHbS1sUk8wWGd1MVRnNHRLSWgtYURiM1lPeU5QZUQ0cUVySVRaOFFFY05pZVktajJfR0h2dnhxVjIxZWZCVWV1OGVRd1Ywc00zckE0LU10YnA3c2V5Ty1rWF9ORDFTZTlOeG5tSWRBZE9sMTRJekpSU3RZRG1aVw?oc=5",
+    "source": "Business Standard",
+    "date": "3 Dec",
+    "outlets": 3,
+    "also": [
      "Reuters",
      "The Hindu"
     ],
     "lean": "LCR",
-    "sites": 1,
+    "sites": 20,
     "wiki": false
    },
    {
-    "title": "US lawmakers to question Nvidia lawyer over China-bound AI chip shipments",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2pkbmZoTVdfZ3NlNWJEamhqeF9GZ24tWi04SXFheTVMQUs2VnljR1U0WFpMR3BnQ3V1MmtZTjkxeXUzX05GdTZ2WEdGZl9jSUV2NDBPVmJWZVhxSUdMTlRHTkRjVDIySElWdE4zRkllQ0hOUEw1UFhDcHZCUVZqdVJ2NzlGRE13STlLU0dzSEd4TFc5RXcwekJySVhuQld1QUdwREVPeUcxSEpNSnpMcVlfWjRUdXVwNEM2VFVMZTVfUmI5SE1GME1YeDdVeE5Jb2lTQ1pQY0RhQdIB3wFBVV95cUxOTHBoYTUyaWxkTmlpZzFXYWYyTVRYemx2amhmcnk5eDlNSVVydWFadWNGUG9IWmJrd2lPRTJOLVRGQ0l1bE1UTWdpUUYtSEZBcEdYbGduS2pxNnNpRmNKODh6eVJTNWVmNWNwR1ZidWF2Q1RQRi1UdWJCbjc4YXkzem5zV3E5UjhWTThnOE9CU0o2ZUJPSS11V2J1dDlEOUtNaDJFZWJ0WVhQWTR4LUFSYnB0bVMzX1Y5a3lCV0Q1am13WXpabU10cTEyVFc5OHJ1X0VEeDVITXdncmxjX3pJ?oc=5",
-    "source": "Business Standard",
-    "date": "2 Dec",
-    "outlets": 3,
+    "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDJuWU1mMnFqMm5ScjZUMEgta3o4eDR3UTE0aVdaSGhzYTBuU2haZ3QwaXpHSktaRlZNUmtEc1Ezb3R0VWhPa3VxRW9ZellmbkZjaVlIS0habms5WUYtM0ZTSzU1YTN2OHdWWnRaUlQ1WFo4QWo3dzVnckN4RElON21hMktndjJQeGxNWmlrV2FNdERtZlFpb1BCdlJxWmpFbDdsUFc3SzFvSEk?oc=5",
+    "source": "WSJ Business",
+    "date": "3 Dec",
+    "outlets": 4,
     "also": [
-     "Al Jazeera",
-     "Reuters"
-    ],
-    "lean": "LCR",
-    "sites": 28,
-    "wiki": false
-   },
-   {
-    "title": "India's Jio to form $480 million enterprise AI venture with Accenture",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5",
-    "source": "Reuters Business",
-    "date": "2 Dec",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
+     "Economic Times",
+     "Hindustan Times",
      "The Hindu"
     ],
-    "lean": "LCR",
-    "sites": 18,
+    "lean": "LR",
+    "sites": 7,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Pulmonologist Dr Randeep Guleria, AIIMS ex-director, is guest at Explained.Live today",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaG9td3IxWTU3UmdOa2xuRWJaaWhhN2pHaXJfZ2dTWVZpQV9uSXd3Zkw1MDVDcDR2R3BnTHlkcXVWNEVRaHVCd0FhUGF1bWdMdDd6X1ptRmQ5U3pBaU9zbGkyRk9GR0FLVGtTVE40TkVsU0padEg2NUR3dUpudWFIamFmc1JtM1Z6YlN6VnJtLUN1WFYteWNnUXpVbGZGUjB4S0NnREMtVkQweUJ5M0VBZmp5M3phdWtMdHNvaFZEVHBwMjhsUXN30gHOAUFVX3lxTFBBQl82VFNtd3ZvV1NUODJDejRtbVZ2a1JqcGpnTzFZTzh4R2dqOHJfWmlzY19lbzdmQml5dXduVmo3QlBYVXVuNUJGeU1TRzhXZkdlTEFWbF9WdXI1Mnp5WGpTaHNWQlluRm1OVFhZV1VwdHlwbGphSU1mZ0pET3c5ak5SVEJfNVNaanlTV1J3cGt6ZGxDdlBrMGRON0J2N2hFYjNPNkNSN0R2U1M2clB6V0Nvenh1V1hvSkdGcGhwSDd3UlkzYXlJS1N2WjV3?oc=5",
+   "title": "Why states can no longer alter the pool of officers for DGP selection",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORzFzeFVnTERPUkl6UlVNX1NsRWoyS0VaSlJCWERlMGVsX1BBVUJhS0JmbVpTWkFtaFdqSmFHZTNGY3N4ZGRjZy1fTWY2b2dfbVZLbWpnMl9zVS1jUkhTR1pjbHkybHdvRGJ5U2NrYVZRLW4yUWNyeFR5QjllWGg4WFR1cU9GWmNrM0pBY2o3YlNER1JiN0xpdGp0X2RWS3Q3cHNQMUNFSFpUSWV6M18xRV9CUW80c2pqaWtUNGNNYmTSAccBQVVfeXFMTnRGd1RJY2xFWW0yY0lPT0NMeVRkbWhUNlRIeDF0UjdjRGF3bkhVV0JHRmVueGJWLUVxcGJRNUVjNWxiLVUzU3ZDWURtTVlQc2UtM2F5dXFBeGtLRkNOYVgzTmxsX0Z0Y3lmY3d3QTBxQVRhVjR4YWpOQ1lVY25ucHVtZTVUSkdLNjB3ZkxqQXZjWnJnQVNWMXJwQUZsMm9LVnBoblpmNzVucnhPbzBvVFRXRkRzaDA2Rjg1MnpGYi1ORl93b0ZfQQ?oc=5",
    "source": "Indian Express Explained",
-   "date": "2 Dec"
+   "date": "3 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Your Foreign Bank Account Can Cost You ₹10 Lakh | FAST-DS 2026 Explained (Hindi) | CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=D2r_F0MF0BY",
+    "source": "CA Rachana Ranade",
+    "date": "3 Dec"
+   },
    {
     "title": "Why Are Textile Stocks Rallying? | India's Big Export Opportunity!(Hindi)|CA Rachana Ranade|#shorts",
     "url": "https://www.youtube.com/shorts/RthlUPA_YOI",
@@ -157,22 +166,16 @@
     "date": "2 Dec"
    },
    {
-    "title": "Nifty to reach ATH soon? Here's How to Identify a Trend Reversal (Hindi) | CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=aki3CHbkSzo",
-    "source": "CA Rachana Ranade",
-    "date": "1 Dec"
+    "title": "Large-cap mutual funds top equity categories in Nov 2026: Mirae Asset, DSP lead the top 10 funds ranking, see full list",
+    "url": "https://www.livemint.com/money/personal-finance/largecap-mutual-funds-top-equity-categories-in-nov-2026-mirae-asset-dsp-lead-the-top-10-funds-ranking-see-full-list-11796316259286.html",
+    "source": "Mint Money",
+    "date": "3 Dec"
    },
    {
-    "title": "5% DA hike likely in January 2027: How much extra salary could central govt employees get ahead of 8th Pay Commission?",
-    "url": "https://www.livemint.com/money/personal-finance/5-da-hike-likely-in-january-2027-how-much-extra-salary-could-central-govt-employees-get-ahead-of-8th-pay-commission-11796234228128.html",
+    "title": "₹15,000 monthly SIP with 10% annual step-up: How investors can build a ₹1 crore corpus through disciplined investing",
+    "url": "https://www.livemint.com/money/personal-finance/15000-monthly-sip-with-10-annual-step-up-how-investors-can-build-a-1-crore-corpus-through-disciplined-investing-11796311742472.html",
     "source": "Mint Money",
-    "date": "2 Dec"
-   },
-   {
-    "title": "ITAT Bengaluru rules in favour of jeweller in income tax dispute after ₹1.89 crore gold, silver, ₹2.11 lakh cash found",
-    "url": "https://www.livemint.com/money/itat-bengaluru-rules-in-favour-of-jeweller-in-income-tax-dispute-after-1-89-crore-gold-silve-and-2-11-lakh-cash-found-11796230850424.html",
-    "source": "Mint Money",
-    "date": "2 Dec"
+    "date": "3 Dec"
    }
   ],
   "PRD": [
@@ -231,12 +234,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 43,
-  "matched": 3,
+  "wiki_items": 18,
+  "matched": 1,
   "total": 9,
   "by_section": {
-   "india": "2/3",
-   "world": "1/3",
+   "india": "1/3",
+   "world": "0/3",
    "business": "0/3"
   },
   "note": "",
@@ -253,7 +256,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:13",
+   "DW:11",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
