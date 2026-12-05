@@ -1,154 +1,148 @@
 {
- "updated": "2026-12-04T02:18+00:00",
+ "updated": "2026-12-05T09:29+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "SpiceJet operates no scheduled flights on Thursday as financial woes deepen",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0pvZk5EZmdXaGJnQzJaQ0lXRmNZUnFpdlVMbkZMVnEtekgxcnpHWnlKSWNGS3REaEtVOVJRSHZHUEY0QjRmZWRaVzRkbDgta09IUHRpNjBXQUswRm5oSHJQeU5XZkNLRDdsVnNPbjB1Z1BXVUIzMlNmVWdYRTdTaF9iNlpMVGdHZENUalZLNkVuVm1ULUU4LVo4Z21tS0ZYclMwc3hUVGMyUU5remlDeEdOMzFNUnhsWmZUVGt2VUJpYjBFZ2gzRS1rb0RGUzBrcFVDUEZ5VU9PbnBv0gHiAUFVX3lxTE9RY3RIM2I1ZW1OLTRjNlVhbGFwOEdYelFtUWdGRXR1VGNmbGtia1F3V0s0ZXVKbGdlVHhPR0dOOGc4eGxlYmthMDJEbklxaTJ3NXZ6bkFOUS1jZjd0VVd5MU9BaVRHM1F2YnE0dG53ZGZjRTJhVUxoVUppRGJ3QXB6X0tkR1gwMzYwOTJjY3VncEN3QUo4TEx1YXVmOVNsNEhBUmozLUtsOHJBLVQ3YzZzTUN6SmM2Z2lKNzVLZ1F2dlh4bWt2UG9sYjVVZENNVmlobmxEYm1ScVZManUxNVNLRVE?oc=5",
-    "source": "Business Standard",
-    "date": "3 Dec",
-    "outlets": 5,
+    "title": "Big win for AAP in Punjab local body polls; party gets 45 of 52 seats, BJP 3",
+    "url": "https://timesofindia.indiatimes.com/city/chandigarh/punjab-local-body-polls-aap-wins-45-of-52-seats-congress-4-bjp-3/articleshow/136474433.cms",
+    "source": "Times of India",
+    "date": "5 Dec",
+    "outlets": 3,
     "also": [
-     "Economic Times",
-     "Hindustan Times",
-     "Reuters"
+     "India Today",
+     "NDTV"
     ],
     "lean": "LCR",
-    "sites": 18,
+    "sites": 14,
     "wiki": false
    },
    {
-    "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-    "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "3 Dec",
-    "outlets": 5,
+    "title": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
+    "url": "https://www.thehindu.com/news/national/government-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780327.ece",
+    "source": "The Hindu",
+    "date": "5 Dec",
+    "outlets": 2,
     "also": [
-     "Hindustan Times",
-     "Reuters",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 4,
-    "wiki": true
-   },
-   {
-    "title": "Modi is losing charisma, not cunning. Delimitation Bill proves he has got his mojo back",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUd6QUhkM2hIRjM3UWZnVlg5dFVyeV9Jd3ZjNWdYVEQ0OEFsd1NuaE5wOW9JamdWSG5pNV90dFUzRzBTTGk2WHpGeW9XUnFQV0dPT1VfbWV6OFV0NWVmV01OOUwtYXhsWk56ZFBZb1FaY2xFaFg5S1NLMjZHOGlKWldNRTBDV193Z1l3ZmpadE1UeXRINDJyUS0tdThjU2lHeVRNV0F1VTZzOWprbmVKSE1PcXFJejRSbTZKMWh6VdIBxAFBVV95cUxQTkZfVWcxMTRiWlhWbExYMUgwLWw0SmtJR3dTcVk2NFVKLVZmbEgzcS1kTWIwNC1ZNVhUU1JrOG42eDh0Rmxkd243QXI3dENiSDZmUGhVVTJqclpPRlBvUFlLSXBSclpWbHRoakE3UUJxaHBwaVNNMF9ybU9ORDdsSEd0TGZLaVZLdTRDRjJkNGdHWndpZkJLMTNCUTFTZzVQUFNqbVJGem9VQVZTUzR6Q2E5OTJkV2dPdzN5QzR6U2RBU0ZQ?oc=5",
-    "source": "ThePrint",
-    "date": "3 Dec",
-    "outlets": 4,
-    "also": [
-     "Hindustan Times",
-     "The Hindu",
      "Times of India"
     ],
-    "lean": "LCR",
-    "sites": 1,
+    "lean": "LC",
+    "sites": 5,
+    "wiki": false
+   },
+   {
+    "title": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe ahead of IPO",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0ZPMy1aRVh2bkpmOHZfd1E2ZFIybXNqdDlHY0Z3Rk41cEhKd290angxaGltRUJlU3Zwb0x4RVQzTUtaS2VwT1RhOHo1WUlpQmxidUN1TTc0dDZ1TXhLN3ZabE5VbWE0LTRSSmxPUUVxNUNEWmVFUWZnbE9oeHJ1d2l6VHhuVFVTc0FoNjIzNGswc25hd1VOSjVRZnZoSnZ2LUdCeWk5MHZva3hVQzZpSUtrSFJsMVM4ajdsVTRLeWpHQ2hRNC05RENyRWN5cXZDeWlOeW54b9IB3AFBVV95cUxPMmpBeDlmRERtNWxsUmt2aVByWkhQcXFxXy1qcG05OTk1MGhTMGd6UlJnenRvRGpMd2FRSVJMb2tyVF9xbE1JTUtJNGxxRVVHOVVoQzFud2MzUmkzTmtERzRmR1pIQlJ4NHBwMUZCNm03VDY3RVJpTnROWERGVTFkYlFCYzhZUU1WN1AwbmkxUDdGaXJqdF9jVEx3aUEyYU1sdklneGRLWS1uYlNEbWdjbzIxRlhPZGcwejBwZkNMOG9yWFl5Q0tJbjFGM3lpa0dkOFp2X2duZnloQ2st?oc=5",
+    "source": "Business Standard",
+    "date": "4 Dec",
+    "outlets": 2,
+    "also": [
+     "Reuters"
+    ],
+    "lean": "CR",
+    "sites": 10,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
-    "source": "Reuters World",
-    "date": "3 Dec",
-    "outlets": 5,
+    "title": "Pakistan official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+    "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+    "source": "The Hindu World",
+    "date": "5 Dec",
+    "outlets": 8,
     "also": [
      "AP",
-     "NDTV",
-     "NPR"
+     "Al Jazeera",
+     "Business Standard"
     ],
-    "lean": "LC",
-    "sites": 82,
+    "lean": "LCR",
+    "sites": 17,
     "wiki": false
    },
    {
-    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "3 Dec",
+    "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+    "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+    "source": "The Hindu World",
+    "date": "5 Dec",
     "outlets": 5,
     "also": [
      "Al Jazeera",
-     "DW",
-     "The Guardian"
+     "BBC",
+     "DW"
     ],
-    "lean": "LC",
-    "sites": 9,
-    "wiki": false
+    "lean": "LCR",
+    "sites": 33,
+    "wiki": true
    },
    {
-    "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-    "source": "Reuters World",
-    "date": "4 Dec",
-    "outlets": 4,
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "5 Dec",
+    "outlets": 5,
     "also": [
-     "AP",
-     "BBC",
-     "WSJ"
+     "Al Jazeera",
+     "The Guardian",
+     "The Hindu"
     ],
-    "lean": "CR",
-    "sites": 36,
+    "lean": "LCR",
+    "sites": 40,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Nvidia CEO Jensen Huang faces intense Senate questioning over Trump, $25 million donation and Alice Huang",
-    "url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-faces-intense-senate-questioning-over-trump-25-million-donation-and-alice-huang/article71775636.ece",
-    "source": "Hindu BusinessLine",
+    "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+    "source": "The Guardian Business",
     "date": "4 Dec",
     "outlets": 4,
     "also": [
-     "BBC",
-     "NDTV",
+     "AP",
+     "Reuters",
      "WSJ"
     ],
     "lean": "LCR",
-    "sites": 4,
+    "sites": 33,
     "wiki": false
    },
    {
-    "title": "Anthropic to set up applied frontier AI lab in India to aid development",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2FHV2JldWNLbGFXNHBSbjBvWnNMMFBKTUlfdEYwMFJyWEdCWFJJNE1ZNFVxSzB0cXFNUGljX1lWckdCRUlxRDFyQ2duRnVzTXdCRUpPc3lmVWV1MWUwQkkzQVpKWG85bE9zeDY5WUMxNThkdlVkQVBJWkdIUUVIWl9qb2gyN0FGN05MdVlhSlpVUEJWUmxzMkRNRGNfdmN1dDRUMHZDQWw3T09HdGZGbVpBcUF3V2lncTEzUEs5UHBFUGFuQk1WSTZNRl85cWJFbFA0el9SaHFBQ29vWmlB0gHkAUFVX3lxTFBycDhGRnNJTnlVRjBNY2NnaEg0NFRzYUJ2WlRtQXpQNDdHNUY1YksyNl9JMGtQbThGUW5sZVhLNVVZSlpsUzlhSEdqdVRiNTgxaHVkSGJGOWZEWm4yVnh2QXEtVlBzQzgtVGNmQXRHbS1sUk8wWGd1MVRnNHRLSWgtYURiM1lPeU5QZUQ0cUVySVRaOFFFY05pZVktajJfR0h2dnhxVjIxZWZCVWV1OGVRd1Ywc00zckE0LU10YnA3c2V5Ty1rWF9ORDFTZTlOeG5tSWRBZE9sMTRJekpSU3RZRG1aVw?oc=5",
+    "title": "Cash-strapped SpiceJet to suspend scheduled flights for six days from Dec 5",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMWd1WFBXM0V6akU3bjRzZWVncDVudlNfSUhFUHllVV9ySGRsYTNlMlpVS1Zmd1RLVVhoTWFKUTBNXzJMRkFZZEVpSjAtM0RESVdvX0F4NEZtUW5RQmozSVk4bjduZmJBdllJcWRHZ0VXRmVicXRESjgwQk1TZF91VmVHeWgzSmhGZjlTRHVQcWVKY2EtSDdhQUdxUUd0NFFnWFVSOTdqZENLZGtVUmpoWW9lQXZwYXR4QV9na3VaQ3Z3NEdNbHFwb19WR2xHdjVxWE51V0tKWDE1aWdyZ3VyeNIB5gFBVV95cUxQWkMwTVFtQTB2QWRHOVdzanRPbDM5QTEtWW82dm5VVV9XRi1TWWtyZU5YZHhBWGlCeVdVTGlIZEJxY2o1WDRHWjdibzdTdUlPbUl2UEJnRlZFWHlYZXo4MnoyV3RWVXF1OUdUTUJLMXEyemx1ZmdZdDV0Y0xtYmZSOF94REEtWmY3cE9vQ0lPQWcyRlhOekxhY01Yc2lBeVMzeHNfajVVWTV2X2VkMmRfU0I4RXYxMU1xUElzbDdtTWEyN0lRcVQ0bFNmemJvU1VWYkFfaDJGeXRKbV8yeEdLU3RZLWRMQQ?oc=5",
     "source": "Business Standard",
-    "date": "3 Dec",
+    "date": "4 Dec",
     "outlets": 3,
     "also": [
      "Reuters",
      "The Hindu"
     ],
     "lean": "LCR",
-    "sites": 20,
+    "sites": 16,
     "wiki": false
    },
    {
-    "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDJuWU1mMnFqMm5ScjZUMEgta3o4eDR3UTE0aVdaSGhzYTBuU2haZ3QwaXpHSktaRlZNUmtEc1Ezb3R0VWhPa3VxRW9ZellmbkZjaVlIS0habms5WUYtM0ZTSzU1YTN2OHdWWnRaUlQ1WFo4QWo3dzVnckN4RElON21hMktndjJQeGxNWmlrV2FNdERtZlFpb1BCdlJxWmpFbDdsUFc3SzFvSEk?oc=5",
-    "source": "WSJ Business",
-    "date": "3 Dec",
-    "outlets": 4,
+    "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+    "source": "Reuters India Business",
+    "date": "4 Dec",
+    "outlets": 3,
     "also": [
-     "Economic Times",
-     "Hindustan Times",
-     "The Hindu"
+     "The Hindu",
+     "WSJ"
     ],
-    "lean": "LR",
-    "sites": 7,
+    "lean": "LCR",
+    "sites": 6,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Why states can no longer alter the pool of officers for DGP selection",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORzFzeFVnTERPUkl6UlVNX1NsRWoyS0VaSlJCWERlMGVsX1BBVUJhS0JmbVpTWkFtaFdqSmFHZTNGY3N4ZGRjZy1fTWY2b2dfbVZLbWpnMl9zVS1jUkhTR1pjbHkybHdvRGJ5U2NrYVZRLW4yUWNyeFR5QjllWGg4WFR1cU9GWmNrM0pBY2o3YlNER1JiN0xpdGp0X2RWS3Q3cHNQMUNFSFpUSWV6M18xRV9CUW80c2pqaWtUNGNNYmTSAccBQVVfeXFMTnRGd1RJY2xFWW0yY0lPT0NMeVRkbWhUNlRIeDF0UjdjRGF3bkhVV0JHRmVueGJWLUVxcGJRNUVjNWxiLVUzU3ZDWURtTVlQc2UtM2F5dXFBeGtLRkNOYVgzTmxsX0Z0Y3lmY3d3QTBxQVRhVjR4YWpOQ1lVY25ucHVtZTVUSkdLNjB3ZkxqQXZjWnJnQVNWMXJwQUZsMm9LVnBoblpmNzVucnhPbzBvVFRXRkRzaDA2Rjg1MnpGYi1ORl93b0ZfQQ?oc=5",
+   "title": "The global race for critical technologies, and where India stands",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUml0eG9Lc2VQSnhkQm5vVkI0UjlOeDJSZkgzeVQxOUQ5NjNsUG1BNEh4Z0tvak1MUER4ZE9YVm0zS282bjUzMmhSTHFScVVqdmxvRF9zalR3ZlVaWlItTTgyWmFKTS1jcmlsdWxTV1RYRHBHT01VTzYzVTU3QlBVY2hxS2pnRGtyQTJsUWFZSFJhS1hVOG5lREhDVkd5QlYySGdJTmhwSlRkVkVlNzZrbGdzc3VUVjQxdkdTVlYzYUM2S3lUUGYyRnJHdEVhd9IB1AFBVV95cUxQeE8wa3VKcEJTUU13SldFcmpEY3A4NDE4MzlxVWlhVU1BOVpqWFNVTWU0Vmw3YjI0X3UtcjFJN0dYdDdrXzhKekhTZXF3X09GNVc5cktCZUtmcU1DUERvSXRiellmM1FXdlFaTFh2aS1RNEgtdlNvNHpydHhmWVhUcEdhdmJGNXd2WGt3MGNKcmZoQ01EczNGX3hsYWF3SWtndC1CM25VYWVNRXNCYTlmNVJPd25BVjZUZDVpdmpRQTMwbGV0UEJZaDEzS2lxcGExdzI0UQ?oc=5",
    "source": "Indian Express Explained",
-   "date": "3 Dec"
+   "date": "5 Dec"
   }
  ],
  "courses": {
@@ -166,16 +160,16 @@
     "date": "2 Dec"
    },
    {
-    "title": "Large-cap mutual funds top equity categories in Nov 2026: Mirae Asset, DSP lead the top 10 funds ranking, see full list",
-    "url": "https://www.livemint.com/money/personal-finance/largecap-mutual-funds-top-equity-categories-in-nov-2026-mirae-asset-dsp-lead-the-top-10-funds-ranking-see-full-list-11796316259286.html",
+    "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
+    "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html",
     "source": "Mint Money",
-    "date": "3 Dec"
+    "date": "5 Dec"
    },
    {
-    "title": "₹15,000 monthly SIP with 10% annual step-up: How investors can build a ₹1 crore corpus through disciplined investing",
-    "url": "https://www.livemint.com/money/personal-finance/15000-monthly-sip-with-10-annual-step-up-how-investors-can-build-a-1-crore-corpus-through-disciplined-investing-11796311742472.html",
+    "title": "IndusInd General Insurance launches ‘Wedding Insurance’: From expenses to damages — Here’s what risks it covers",
+    "url": "https://www.livemint.com/money/indusind-general-insurance-launch-wedding-insurance-what-risk-cover-event-cancellation-expense-property-damage-accidents-11796459671242.html",
     "source": "Mint Money",
-    "date": "3 Dec"
+    "date": "5 Dec"
    }
   ],
   "PRD": [
@@ -234,12 +228,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 18,
+  "wiki_items": 15,
   "matched": 1,
   "total": 9,
   "by_section": {
-   "india": "1/3",
-   "world": "0/3",
+   "india": "0/3",
+   "world": "1/3",
    "business": "0/3"
   },
   "note": "",
@@ -256,7 +250,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:11",
+   "DW:13",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
