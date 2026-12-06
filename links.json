@@ -1,146 +1,150 @@
 {
- "updated": "2026-12-05T09:29+00:00",
+ "updated": "2026-12-06T09:10+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Big win for AAP in Punjab local body polls; party gets 45 of 52 seats, BJP 3",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/punjab-local-body-polls-aap-wins-45-of-52-seats-congress-4-bjp-3/articleshow/136474433.cms",
-    "source": "Times of India",
-    "date": "5 Dec",
+    "title": "Iran to lose all oil revenue by year-end, says CIA chief John Ratcliffe",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON3RqS2FpOF8wVDBPMm5EX0NJN19zT18wU1RfalQ0WDRQS1Q4TXktSm41TFIxaU1fcFRkSktoVS01Y29pUzZlRENDWnM2RFk4dXpHOWMxeUVzRE1CS0ZZTlQzcmU5blNGR0l4SVVlZ3lYUFRaeTFDMHZRa01PVXBOUFpnNW1HOFFvQTJtT2kydHhQbmdWNjZ5X2plYWRPdnllSW1fRnJHZDgyQ2hSaVlMODVQUHlBMUwwbVlscEpyWkYyWk1vNkdXQWxGTVB1VWtN0gHWAUFVX3lxTE5zNjhPNDJuWkQwM3RlVTU2a1NZNllpcjZiLWxBNC1nUWtMeXMyVDR0MUZ0UWhjeE5yeEhzUmZFR3Vjd1hvT1VVbmg2R21fUlp4NDlrelhmWFdrSFZ3eEFURm84TFlFNDkxRDlnQXNTbFluLTc1N2d3OWpjOThtSHM0UU9yaTdOTVlqc2Zmem9LcFVTWWV2cVZ4ZVp6UUY2Q3NzYjdzSzZJanhrcjFjZXZBNEVlNk52amRpY3k2ODlhUnRaMUxWb09vamY4Qmp1aEROdHA3Y3c?oc=5",
+    "source": "Business Standard",
+    "date": "6 Dec",
     "outlets": 3,
     "also": [
-     "India Today",
-     "NDTV"
-    ],
-    "lean": "LCR",
-    "sites": 14,
-    "wiki": false
-   },
-   {
-    "title": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
-    "url": "https://www.thehindu.com/news/national/government-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780327.ece",
-    "source": "The Hindu",
-    "date": "5 Dec",
-    "outlets": 2,
-    "also": [
-     "Times of India"
-    ],
-    "lean": "LC",
-    "sites": 5,
-    "wiki": false
-   },
-   {
-    "title": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe ahead of IPO",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0ZPMy1aRVh2bkpmOHZfd1E2ZFIybXNqdDlHY0Z3Rk41cEhKd290angxaGltRUJlU3Zwb0x4RVQzTUtaS2VwT1RhOHo1WUlpQmxidUN1TTc0dDZ1TXhLN3ZabE5VbWE0LTRSSmxPUUVxNUNEWmVFUWZnbE9oeHJ1d2l6VHhuVFVTc0FoNjIzNGswc25hd1VOSjVRZnZoSnZ2LUdCeWk5MHZva3hVQzZpSUtrSFJsMVM4ajdsVTRLeWpHQ2hRNC05RENyRWN5cXZDeWlOeW54b9IB3AFBVV95cUxPMmpBeDlmRERtNWxsUmt2aVByWkhQcXFxXy1qcG05OTk1MGhTMGd6UlJnenRvRGpMd2FRSVJMb2tyVF9xbE1JTUtJNGxxRVVHOVVoQzFud2MzUmkzTmtERzRmR1pIQlJ4NHBwMUZCNm03VDY3RVJpTnROWERGVTFkYlFCYzhZUU1WN1AwbmkxUDdGaXJqdF9jVEx3aUEyYU1sdklneGRLWS1uYlNEbWdjbzIxRlhPZGcwejBwZkNMOG9yWFl5Q0tJbjFGM3lpa0dkOFp2X2duZnloQ2st?oc=5",
-    "source": "Business Standard",
-    "date": "4 Dec",
-    "outlets": 2,
-    "also": [
-     "Reuters"
-    ],
-    "lean": "CR",
-    "sites": 10,
-    "wiki": false
-   }
-  ],
-  "world": [
-   {
-    "title": "Pakistan official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
-    "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
-    "source": "The Hindu World",
-    "date": "5 Dec",
-    "outlets": 8,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "Business Standard"
+     "Reuters",
+     "The Hindu"
     ],
     "lean": "LCR",
     "sites": 17,
     "wiki": false
    },
    {
-    "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
-    "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-    "source": "The Hindu World",
+    "title": "Indian Oil approves ₹16,649 cr for ammonia, refining, petchem projects",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGltb3ZlTkxYeVRiNWRIbVBqUjJ4VzBlZ2h2b3QzZV8yR05LbUFkdF9QejdUeUJqeHhEUVZveXg1SFhTWmd0enZtVXhCWV8tWFhNT21remJtTFFOdzBTYy15cS11RXRQU0xUejFmYTRKVEpIUmR0RVRfSmtPSmlaeTQ1VUJocHV3Mm9fVnJtUjk1NHlvYTVmTGdpMHZmcDdvdHBzdlNaWmVhMFg5N2VhVWkwb05sTkZUZnVucjhQZks2Y3Q0LUxTckVoekNaRnA0dWfSAdcBQVVfeXFMUHNkREdueHBlTlczMW1heVp2ME8xaVZEMDdSVnp3QWhoekcwcm04YUFYNGZMMzk4aFoxOE01dkhLYzgzRXAzbHZOaHhjTS1acURwamV6OEd4S21wWk9XRFE2dVJ1TUNXTDluRFhaWXc3alF4Q0k3X0l0TUlIanNCVl9TdWhfMm8zeTJSSTZzanRjS3Y5anc1ZVI1RFk1dlotUGhvWnNOaDQtMGQzNWRHa3dCb2NpZUhGd2NWM3ZrMWM3TDk5SlFCbkd0dzlIeFk1azRQM3J1UTA?oc=5",
+    "source": "Business Standard",
     "date": "5 Dec",
-    "outlets": 5,
+    "outlets": 3,
     "also": [
-     "Al Jazeera",
+     "Reuters",
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": 10,
+    "wiki": false
+   },
+   {
+    "title": "Ahead of Maharashtra assembly session, Sharad Pawar’s NCP (SP) kept out of MVA press meet",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVi1fQjEyNWtqTjE2aEJ3XzJCSUM4S18yMkhKUEZCdlZtbEd3LTY3U2pWOGdqTENjbGRreFJlejRBTWRCRWV1eHNFS0NkaklPcEdaYzB4VHB2TWQ2d1UyeFhvdWpvdmFZakllTnEwcW1ndDlZeVpNOWVYTF9vWnp0ZkJNcXRKaGI4T2paeDJPbWxJUHZsbkNObWFKWVpOaEttcnBkQ293WDhjNm5BdV9DbDJIMFFqSWpMQ3ZQazl4dHVOWlBTYUVOcURiSk9VNTVQZnBvMnduNVp0RG8zSkk1STd6V1Q5SVZKVlpN0gHyAUFVX3lxTFBpbkZmc1JFVERwSTh1Njk3eE42N2VEdGNHVXgxa3NEanA5RldJT0VlWkg4WlJTM2ZQWnUwOVFUSEVvcGZqTmlwVHpPVGYyRjJCWkI2WEZrelEteUJnX2hOMU5MREJxWnk2ay12MFBBX3FkUTVMTXJEY2t4ZFdlTDNSMDYtT0EtQ3NTWXFVOVRFLWMzaEtUQ05OQ2tkZFhKWnFHbjlaay1JU1ZDSE1DQWZrZW9LdUlnelpEWXFCWUhwNkxZanBrS0k3ZUhxMXhFQ0ZpNUFPQ3psLXJuVTZiN2lxT3ljWVBWN21kb2E3OFFaNl9n?oc=5",
+    "source": "Indian Express",
+    "date": "6 Dec",
+    "outlets": 4,
+    "also": [
+     "Hindustan Times",
+     "India Today",
+     "ThePrint"
+    ],
+    "lean": "LR",
+    "sites": 1,
+    "wiki": false
+   }
+  ],
+  "world": [
+   {
+    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+    "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "source": "NPR",
+    "date": "6 Dec",
+    "outlets": 6,
+    "also": [
+     "AP",
      "BBC",
      "DW"
     ],
     "lean": "LCR",
-    "sites": 33,
-    "wiki": true
+    "sites": 10,
+    "wiki": false
    },
    {
-    "title": "Highway tunnel fire in China kills 26, state media reports",
-    "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "5 Dec",
-    "outlets": 5,
+    "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "6 Dec",
+    "outlets": 8,
     "also": [
-     "Al Jazeera",
-     "The Guardian",
-     "The Hindu"
+     "AP",
+     "BBC",
+     "Business Standard"
     ],
     "lean": "LCR",
-    "sites": 40,
+    "sites": 6,
+    "wiki": false
+   },
+   {
+    "title": "China fires water cannon at Philippine vessel in South China Sea",
+    "url": "https://www.thehindu.com/news/international/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/article71783055.ece",
+    "source": "The Hindu World",
+    "date": "6 Dec",
+    "outlets": 6,
+    "also": [
+     "AP",
+     "BBC",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": 10,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-    "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-    "source": "The Guardian Business",
-    "date": "4 Dec",
+    "title": "What I Saw Inside Warren Buffett’s World in Omaha",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZkNYd19HOE05U1IyWmp0VEFVdG9lcWZvTGxDSUNMSkowcXlmc1dNRWRxT29JM0JtZzIyUk5JVjNQTHRIU2RHbmh5WGNhTW80RV90bk1pUjBYTjZEcURtWVlobkpxOHpXdWN5NXFrME9LcFhhZHRBRFQyTHFvZGV5ZW1QSTRjVHdNZmVRZGFBYw?oc=5",
+    "source": "WSJ Business",
+    "date": "5 Dec",
     "outlets": 4,
     "also": [
-     "AP",
-     "Reuters",
-     "WSJ"
+     "BBC",
+     "The Guardian",
+     "Times of India"
     ],
     "lean": "LCR",
-    "sites": 33,
+    "sites": 38,
     "wiki": false
    },
    {
-    "title": "Cash-strapped SpiceJet to suspend scheduled flights for six days from Dec 5",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMWd1WFBXM0V6akU3bjRzZWVncDVudlNfSUhFUHllVV9ySGRsYTNlMlpVS1Zmd1RLVVhoTWFKUTBNXzJMRkFZZEVpSjAtM0RESVdvX0F4NEZtUW5RQmozSVk4bjduZmJBdllJcWRHZ0VXRmVicXRESjgwQk1TZF91VmVHeWgzSmhGZjlTRHVQcWVKY2EtSDdhQUdxUUd0NFFnWFVSOTdqZENLZGtVUmpoWW9lQXZwYXR4QV9na3VaQ3Z3NEdNbHFwb19WR2xHdjVxWE51V0tKWDE1aWdyZ3VyeNIB5gFBVV95cUxQWkMwTVFtQTB2QWRHOVdzanRPbDM5QTEtWW82dm5VVV9XRi1TWWtyZU5YZHhBWGlCeVdVTGlIZEJxY2o1WDRHWjdibzdTdUlPbUl2UEJnRlZFWHlYZXo4MnoyV3RWVXF1OUdUTUJLMXEyemx1ZmdZdDV0Y0xtYmZSOF94REEtWmY3cE9vQ0lPQWcyRlhOekxhY01Yc2lBeVMzeHNfajVVWTV2X2VkMmRfU0I4RXYxMU1xUElzbDdtTWEyN0lRcVQ0bFNmemJvU1VWYkFfaDJGeXRKbV8yeEdLU3RZLWRMQQ?oc=5",
-    "source": "Business Standard",
-    "date": "4 Dec",
-    "outlets": 3,
+    "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5",
+    "source": "Reuters Business",
+    "date": "5 Dec",
+    "outlets": 4,
     "also": [
-     "Reuters",
-     "The Hindu"
+     "Economic Times",
+     "The Telegraph",
+     "Times of India"
     ],
-    "lean": "LCR",
-    "sites": 16,
+    "lean": "CR",
+    "sites": 5,
     "wiki": false
    },
    {
-    "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-    "source": "Reuters India Business",
-    "date": "4 Dec",
+    "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVVKSXkyOHNJV1l5TnFpelhiLU5yTnpTek13TXQ4Q0pGRGlDYmZLOWUtYnM4Q0Y0SGdiNGMwc0pOYi1CX01JOGJ3UzRiVHlra2NfNXdCSG9oRVJETUQzM2taRnRfZ0kwWnBJSnBSWlVuRzJhRVVGT3hwMzlTelRrMnBkQ1V0Uzk2bGZGRjBINlVEQnNTVTBERXd0QlFJNUYxYm1YY19aMjNyYUJpUTd1emtobUozdw?oc=5",
+    "source": "WSJ Business",
+    "date": "6 Dec",
     "outlets": 3,
     "also": [
-     "The Hindu",
-     "WSJ"
+     "BBC",
+     "Reuters"
     ],
-    "lean": "LCR",
-    "sites": 6,
+    "lean": "CR",
+    "sites": 4,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "The global race for critical technologies, and where India stands",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUml0eG9Lc2VQSnhkQm5vVkI0UjlOeDJSZkgzeVQxOUQ5NjNsUG1BNEh4Z0tvak1MUER4ZE9YVm0zS282bjUzMmhSTHFScVVqdmxvRF9zalR3ZlVaWlItTTgyWmFKTS1jcmlsdWxTV1RYRHBHT01VTzYzVTU3QlBVY2hxS2pnRGtyQTJsUWFZSFJhS1hVOG5lREhDVkd5QlYySGdJTmhwSlRkVkVlNzZrbGdzc3VUVjQxdkdTVlYzYUM2S3lUUGYyRnJHdEVhd9IB1AFBVV95cUxQeE8wa3VKcEJTUU13SldFcmpEY3A4NDE4MzlxVWlhVU1BOVpqWFNVTWU0Vmw3YjI0X3UtcjFJN0dYdDdrXzhKekhTZXF3X09GNVc5cktCZUtmcU1DUERvSXRiellmM1FXdlFaTFh2aS1RNEgtdlNvNHpydHhmWVhUcEdhdmJGNXd2WGt3MGNKcmZoQ01EczNGX3hsYWF3SWtndC1CM25VYWVNRXNCYTlmNVJPd25BVjZUZDVpdmpRQTMwbGV0UEJZaDEzS2lxcGExdzI0UQ?oc=5",
+   "title": "Why is India fighting European Union at WTO, right before signing ‘historic’ trade deal?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpwNW5YNTZOcFh5dmtHalJtMXFNRVNPQ19BUDJoNWxmaS1FNjYyZUZ5SWR3SExvX3IzSnlCMU84M0w1T1p3R2VRckZrS0N3Vy1QQTJLeHJobWZfZFBmTFNLZnpjNDByLUNhc1EtZUt5LUpSTHNja2ZDVUM0czFPQW9QOW16NHlTb2xpMDdjMnNlWW9teG1FUzdCVVE3SnpnRWZ2X0NRWUp0aDRHeG1NUzBBQy12UWE2b2RyOHQyRHZvYk16T2fSAcwBQVVfeXFMUHRLeEhsa1JqS0Q0dGdXczVOMjE1UWZVUU4yS05MWklLd2lXWkkyWnh5VUpiMW80a2FpUG0wMTB6aVdNcGc3QWVmeXVyM1NNR0NVNEZtMTVhQW1QeFBzMXBSZTdES1JrWWdJeDNSTnJpMDFaVDU0akdnZWRuRDR5TUpGdy1BblprUHFHazk3MXpvN3MtMEw1dVFXOVJ5emJyZWNZTWI1NHVhdWVhUDJ4Z0JMMWRwZExJQ3pmMWdaTHBUdi0wZ3oxT0llZF82?oc=5",
    "source": "Indian Express Explained",
    "date": "5 Dec"
   }
@@ -160,30 +164,30 @@
     "date": "2 Dec"
    },
    {
-    "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
-    "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html",
+    "title": "Bank Holidays December 2026: Branches closed on 9, 10, 11 in this state - Know reason and when it will open next; detail",
+    "url": "https://www.livemint.com/money/personal-finance/bank-holidays-december-2026-branches-closed-on-9-10-11-in-this-state-know-reason-and-when-it-will-open-next-detail-11796546647050.html",
     "source": "Mint Money",
-    "date": "5 Dec"
+    "date": "6 Dec"
    },
    {
-    "title": "IndusInd General Insurance launches ‘Wedding Insurance’: From expenses to damages — Here’s what risks it covers",
-    "url": "https://www.livemint.com/money/indusind-general-insurance-launch-wedding-insurance-what-risk-cover-event-cancellation-expense-property-damage-accidents-11796459671242.html",
+    "title": "Income Tax: Delhi HC quashes reassessment notice over invalid Section 151 approval; Know why the right authority matters",
+    "url": "https://www.livemint.com/money/personal-finance/income-tax-delhi-hc-quashes-reassessment-notice-over-invalid-section-151-approval-know-why-the-right-authority-matters-11796542583035.html",
     "source": "Mint Money",
-    "date": "5 Dec"
+    "date": "6 Dec"
    }
   ],
   "PRD": [
+   {
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "source": "Lenny's Newsletter",
+    "date": "5 Dec"
+   },
    {
     "title": "Be brief. Be brilliant. Be gone.",
     "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
     "source": "Lenny's Newsletter",
     "date": "1 Dec"
-   },
-   {
-    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-    "source": "Lenny's Newsletter",
-    "date": "30 Nov"
    }
   ],
   "AI": [
@@ -228,12 +232,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 15,
-  "matched": 1,
+  "wiki_items": 10,
+  "matched": 0,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "1/3",
+   "world": "0/3",
    "business": "0/3"
   },
   "note": "",
@@ -247,7 +251,6 @@
    "ThePrint (via gnews):15",
    "Business Standard (via gnews):15",
    "BBC India:15",
-   "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
    "DW:13",
@@ -261,7 +264,6 @@
    "The Hindu World:15",
    "Mint:15",
    "Economic Times:15",
-   "Business Standard (via gnews):15",
    "The Hindu Business:15",
    "Hindu BusinessLine:15",
    "Reuters India Business:15",
@@ -280,6 +282,8 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
+   "Reuters India: HTTPError",
+   "Business Standard: HTTPError",
    "Vinh Giang: HTTPError"
   ],
   "notes": []
