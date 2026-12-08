@@ -1,42 +1,120 @@
 {
- "updated": "2026-12-07T10:13+00:00",
+ "updated": "2026-12-08T12:05+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Who Is Neal Katyal, Indian-Origin Lawyer Roped In By Nvidia To Defend Jensen Huang",
-    "url": "https://www.ndtv.com/world-news/who-is-neal-katyal-indian-origin-lawyer-roped-in-by-nvidia-to-defend-jensen-huang-12428437#publisher=newsstand",
-    "source": "NDTV",
+    "title": "India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzl5Y3hjeFNZcTNTeUNlMUlxM0JQQi03YVl2bDFTblB2VmxieFB4cHZjUVFvZHNKekNyTDhkdHdUQzliaWZpRXlBRDM1VDdXUzFTSHYyN3hIRE9lZUFfVkhwd1F0U2xyUTVTMEM4bll3anVhdHcwNHBRQm1fU1VxcmtEakpsZXNVVzRLdmlkM1Y1MUZKbm9BYzlwZ2Y0TzZyanlJT2Z0aVh5Z3ExSE0tb3ZGSkV6dw?oc=5",
+    "source": "Reuters India",
     "date": "7 Dec",
     "outlets": 4,
     "also": [
-     "BBC",
-     "ThePrint",
-     "WSJ"
+     "Business Standard",
+     "Indian Express",
+     "The Hindu"
     ],
     "lean": "LCR",
-    "sites": 6,
+    "sites": 38,
     "wiki": false
    },
    {
-    "title": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5",
+    "title": "Two die of Nipah in southern India, 2 more deaths likely linked",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNqSm9QTFZaUjJkT0VGWWFodw?oc=5",
     "source": "Reuters India",
-    "date": "7 Dec",
+    "date": "8 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
-     "NDTV"
+     "Indian Express"
     ],
     "lean": "LCR",
-    "sites": 24,
+    "sites": 21,
     "wiki": false
    },
    {
-    "title": "Gold falls 30%, silver 61%: Is the rally over, and what should investors do?",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/gold-slips-from-rs-1-75-lakh-to-rs-1-25-lakh-per-10-grams-while-silver-plunges-over-60-from-rs-3-96-lakh-to-rs-1-55-lakh-per-kg-after-the-dramatic-reversal-experts-explain-whether-the-rally-is-over-and-how-much-investors-should-hold/articleshow/136519054.cms",
-    "source": "Times of India",
+    "title": "Adani Green Energy Crosses 10 GWh Battery Storage In Gujarat's Khavda",
+    "url": "https://www.ndtv.com/india-news/adani-green-energy-crosses-10-gwh-battery-storage-in-gujarats-khavda-12434045#publisher=newsstand",
+    "source": "NDTV",
+    "date": "8 Dec",
+    "outlets": 3,
+    "also": [
+     "AP",
+     "WSJ"
+    ],
+    "lean": "LCR",
+    "sites": 19,
+    "wiki": false
+   }
+  ],
+  "world": [
+   {
+    "title": "Far right takes power in German state for first time since World War Two",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "8 Dec",
+    "outlets": 5,
+    "also": [
+     "AP",
+     "Al Jazeera",
+     "NPR"
+    ],
+    "lean": "LCR",
+    "sites": 35,
+    "wiki": false
+   },
+   {
+    "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+    "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "8 Dec",
+    "outlets": 4,
+    "also": [
+     "BBC",
+     "Mint",
+     "WSJ"
+    ],
+    "lean": "LCR",
+    "sites": 36,
+    "wiki": false
+   },
+   {
+    "title": "Wall Street is staying open nearly 24 hours a day during the week",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5",
+    "source": "AP",
     "date": "7 Dec",
+    "outlets": 5,
+    "also": [
+     "Al Jazeera",
+     "BBC",
+     "Reuters"
+    ],
+    "lean": "LC",
+    "sites": 11,
+    "wiki": false
+   }
+  ],
+  "business": [
+   {
+    "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
+    "source": "Reuters Business",
+    "date": "7 Dec",
+    "outlets": 5,
+    "also": [
+     "AP",
+     "BBC",
+     "The Guardian"
+    ],
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Oil Prices Slip as Supply-Surplus Concerns Outweigh Middle East Shipping Risks",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW5wVldEVXdGUDlJOTVxQl9vdWl4ZXVwdVR6ZFpTc2duTHRKU0M5QkJNQmdVRnNzZW9KY3lRaG1lQnlXNFp3emlIbXU3aTh3YlFrenZ3WHU4NVFZUU5nR2xRXzNnVXdQX2gzT1owSjBaZThhT3NjOTB3T3l1dzdLRWQ0VnhSZTUwMG56SjI0OUtuNjg5QS16bWN4NFBaMlBrYWUtZVBNRHdBQjNqRXFCV3NVR005b1NseVpxRHFHNGJUd3l6ckE?oc=5",
+    "source": "WSJ Business",
+    "date": "8 Dec",
     "outlets": 4,
     "also": [
      "Business Standard",
@@ -44,112 +122,41 @@
      "Reuters"
     ],
     "lean": "CR",
-    "sites": 19,
-    "wiki": false
-   }
-  ],
-  "world": [
-   {
-    "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-    "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "7 Dec",
-    "outlets": 6,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "Mint"
-    ],
-    "lean": "LC",
-    "sites": 47,
-    "wiki": true
-   },
-   {
-    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-    "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-    "source": "DW",
-    "date": "5 Dec",
-    "outlets": 6,
-    "also": [
-     "AP",
-     "BBC",
-     "NDTV"
-    ],
-    "lean": "LC",
-    "sites": 46,
+    "sites": null,
     "wiki": false
    },
    {
-    "title": "Germany is desperately seeking its fighter jet of the future",
-    "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
-    "source": "DW",
-    "date": "6 Dec",
-    "outlets": 5,
-    "also": [
-     "BBC",
-     "Reuters",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 3,
-    "wiki": false
-   }
-  ],
-  "business": [
-   {
-    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "7 Dec",
-    "outlets": 5,
-    "also": [
-     "Business Standard",
-     "Reuters",
-     "The Guardian"
-    ],
-    "lean": "LCR",
-    "sites": 12,
-    "wiki": false
-   },
-   {
-    "title": "Standard Chartered restores digital banking services in some countries after outage",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
-    "source": "Reuters India Business",
-    "date": "7 Dec",
+    "title": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision",
+    "url": "https://www.thehindu.com/business/markets/sensex-drops-71-points-on-profit-taking-in-banking-pharma-shares-ahead-of-us-fed-decision/article71791097.ece",
+    "source": "The Hindu Business",
+    "date": "8 Dec",
     "outlets": 3,
     "also": [
-     "Business Standard",
-     "WSJ"
+     "Mint",
+     "Reuters"
     ],
-    "lean": "CR",
-    "sites": 23,
-    "wiki": false
-   },
-   {
-    "title": "Sebi's revised closing auction rules face market test after rocky start",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRjg1SzVaRktVTGhpaFRTeGRGeDZCOThtMkRuV0dUR1djYnFpeVMwaUdJc0NydUpqbk5HWVAxb0FWQWJnajJhVXR5N19YOXktY3JOS2FHS25CQVlQdEtoOGtFWkpHcVhYN1F2SmxhWWdycnBhekpVbmNjUGlLNExjdWF5dF9tckxuWHJnYTc4OThUaE9hRVh4bnRFeFMxbzN1ZDhMYnpzaWo4c1h2QzNld0FoczN5bk95T3JfSjVuVHZ3cFF3Yy1qekdIOW5JcW1sVEYwVNIB2gFBVV95cUxPN0J5ZHgyZ2VnaXlsOFNDVlNSMGpWU1ZBWTRXT2JEdFJZNFJyWWlGejZ1OHJxT21saElSbnIzQnRyU09XN3dpX3lCTlFYdEhQVFRDaFBuaEZ1eHdqTjlLM0VTNGhmNVYycUM0Y3BmQk1mMzVJS1h3U292bGxqM2JCbTJkcXlnMEp1eGxDN042U0dTdU40SDlvRGRCUWNOVFMyc2lnQ29GcE50TEdSMnFraXQxbHpFazZ1QzdZemltVjNOQXVKMFNpalBUM1BwbW9jbTY0d0RNSThNZw?oc=5",
-    "source": "Business Standard",
-    "date": "7 Dec",
-    "outlets": 2,
-    "also": [
-     "The Guardian"
-    ],
-    "lean": "LR",
-    "sites": 32,
+    "lean": "LC",
+    "sites": null,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Does Israel have a new Prime Minister? What to know about Eisenkot’s latest “emergency government” proposed",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdlNfMHhEbDM4Y2tkNTY3UG5MYmVkblpURkNMeUJWS0c2aVZScVAyTVBPaXhoZkpvaFJCM2dSdTVSd092ak1hcHp3d3l2dGlzYUtZTG14SlJuLVNLT0duekVSZVVWcnFWOFhrMkpGc3d0dmoxZGZhRGladS1wU2ZDdEpCMDJScHhuMDZjWkxqRXhqSUhIZlFqUXY0YzRDZDJRUy12WlVHMHZ2bV9iT0tFYl93MnljTWc5aDZibXRDWk4xdWJ6ZVJSTnZPUHVuU2w0X0hTRnd6VdIB3gFBVV95cUxPX0l0SVBlSjRwZ1FPNVFnWkFINHF6N3F6U3lhTmZCa2dfN3Y2eEVKM08yTTNQc3pGSXYyMVluRHhzdmp3VjNSZ0wwRlNxV2ktSmN2OVBieGVWdFFTSHZQcUhUbXpXVTkwekF3NFctTWVCQWNDVHpjUkFXZ0otbHFKX1YxSmh2M3R4dlJfOUpfclBUeG9Vb3czWGVXU0FBVXQzX3gwbGdVQXgxVUxHNDlYWUVQdmdUc3dfWlN5WUhrVGx1ckFSTmM0NDN0RmM3d181Z2xyNFVnOXV4QmFzUXc?oc=5",
+   "title": "Lalu Prasad, Rabri Devi reject Z+ security: Who decides protection, and how politics plays a role",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3R3R1MxLTdoSUJqczNXQzRTRWt2NzVLWVJlMkFDdDFOLXRtSVlXQ3ZlZk5Idk0xVmVXbEczTHluaHYxa1R3b0NfS2tybXZ3OGxjNFpMeTUyczdwcUNWY3M1Vkk5WGNoZmJ2cHNfMlU0WURBLWxYV1JDVHNWdHloWWdvVENpWFJ2a3g4QjFQcndnTVhQVlkxaE8yNGJvdlIwcGM3OG5YN0RxQkVYS1BLNm41RE0zaXU2d3NsTFdwNNIBxgFBVV95cUxNU2M2V25aOUlzWmExX1pJbXVuSkdlMlRvSURwZGc3QzJLYlRFa2FoUG9sQUtNS1RZcnRjMGFPLVc1Qzd5WHRhZlJob1dIZFhvejB5OHlxOEtiWXZhTUF2U2c0NHo5Q2p4STl3cjgwWEF4dXE1QVdGeTY3dUpIbWZwYlZxMkRxU1pWTy1PMnU0a0lqUl9PY25HRlhGaTRyZVJoMlV5Y0FnRjlpR3VJYUJTZzgwdkpqSHEtaGwwZkxyQktCRURsVEE?oc=5",
    "source": "Indian Express Explained",
-   "date": "7 Dec"
+   "date": "8 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Why Did RBI Raise Repo Rate by 50 bps? | Impact on Sectors, Investments & EMIs | CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=sfVmKB_ch0U",
+    "source": "CA Rachana Ranade",
+    "date": "7 Dec"
+   },
    {
     "title": "Your Foreign Bank Account Can Cost You ₹10 Lakh | FAST-DS 2026 Explained (Hindi) | CA Rachana Ranade",
     "url": "https://www.youtube.com/watch?v=D2r_F0MF0BY",
@@ -157,36 +164,30 @@
     "date": "3 Dec"
    },
    {
-    "title": "Why Are Textile Stocks Rallying? | India's Big Export Opportunity!(Hindi)|CA Rachana Ranade|#shorts",
-    "url": "https://www.youtube.com/shorts/RthlUPA_YOI",
-    "source": "CA Rachana Ranade",
-    "date": "2 Dec"
+    "title": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery?",
+    "url": "https://www.livemint.com/money/personal-finance/gold-price-drop-in-2026-prices-fall-31-from-january-peak-in-india-should-investors-buy-now-or-wait-for-a-recovery-11796730126166.html",
+    "source": "Mint Money",
+    "date": "8 Dec"
    },
    {
-    "title": "Ageas Federal Life Insurance launches unit-linked ‘Wealth Premier Plan’—Key features, eligibility, premium, more details",
-    "url": "https://www.livemint.com/money/ageas-federal-life-insurance-launch-unit-linked-ulip-wealth-premier-plan-features-eligibility-premium-family-long-invest-11796631092517.html",
+    "title": "8th Pay Commission: How a possible 5–10% DA hike could raise central government employees’ monthly salaries in 2027",
+    "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-a-possible-5-10-da-hike-could-raise-central-government-employees-monthly-salaries-in-2027-11796725157868.html",
     "source": "Mint Money",
-    "date": "7 Dec"
-   },
-   {
-    "title": "NSC vs KVP: How much will a ₹5 lakh investment earn? Compare interest, maturity value and investment period",
-    "url": "https://www.livemint.com/money/personal-finance/nsc-vs-kvp-how-much-will-a-5-lakh-investment-earn-compare-interest-maturity-value-and-investment-period-11796632689462.html",
-    "source": "Mint Money",
-    "date": "7 Dec"
+    "date": "8 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-    "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
     "source": "Lenny's Newsletter",
-    "date": "6 Dec"
+    "date": "7 Dec"
    },
    {
-    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+    "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
     "source": "Lenny's Newsletter",
-    "date": "5 Dec"
+    "date": "7 Dec"
    }
   ],
   "AI": [
@@ -231,12 +232,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 27,
-  "matched": 1,
+  "wiki_items": 23,
+  "matched": 0,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "1/3",
+   "world": "0/3",
    "business": "0/3"
   },
   "note": "",
@@ -254,7 +255,6 @@
    "Mint Politics:15",
    "BBC World:15",
    "DW:12",
-   "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
    "The Guardian:15",
@@ -283,8 +283,11 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
+   "Reuters World: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": []
+  "notes": [
+   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
+  ]
  }
 }
