@@ -1,156 +1,158 @@
 {
- "updated": "2026-12-08T12:05+00:00",
+ "updated": "2026-12-09T13:13+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzl5Y3hjeFNZcTNTeUNlMUlxM0JQQi03YVl2bDFTblB2VmxieFB4cHZjUVFvZHNKekNyTDhkdHdUQzliaWZpRXlBRDM1VDdXUzFTSHYyN3hIRE9lZUFfVkhwd1F0U2xyUTVTMEM4bll3anVhdHcwNHBRQm1fU1VxcmtEakpsZXNVVzRLdmlkM1Y1MUZKbm9BYzlwZ2Y0TzZyanlJT2Z0aVh5Z3ExSE0tb3ZGSkV6dw?oc=5",
-    "source": "Reuters India",
-    "date": "7 Dec",
-    "outlets": 4,
-    "also": [
-     "Business Standard",
-     "Indian Express",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 38,
-    "wiki": false
-   },
-   {
-    "title": "Two die of Nipah in southern India, 2 more deaths likely linked",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNqSm9QTFZaUjJkT0VGWWFodw?oc=5",
-    "source": "Reuters India",
+    "title": "India to release bulk whisky held in trade tariff row",
+    "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
     "date": "8 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
-     "Indian Express"
+     "Reuters"
     ],
-    "lean": "LCR",
+    "lean": "CR",
     "sites": 21,
     "wiki": false
    },
    {
-    "title": "Adani Green Energy Crosses 10 GWh Battery Storage In Gujarat's Khavda",
-    "url": "https://www.ndtv.com/india-news/adani-green-energy-crosses-10-gwh-battery-storage-in-gujarats-khavda-12434045#publisher=newsstand",
-    "source": "NDTV",
-    "date": "8 Dec",
+    "title": "Modi’s Thiruparankundram temple visit will fade, Supreme Court’s contempt case won’t",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFNtLVkwYUtmdTlnbS1Fa29NRlhfd25fS19jMzdBQmVBelN4QlRqOUNvVlBHNC1UeHhJVUU4dmN3WDM3ZVA0WnRfRUFNY2p0TVJCQ3pUMlMwUVRUUHJRaE4yRU1EaXhkNmtVTnlOYUYxOWVlRFg5VlkxbDFPYi14WjhGQnlNcjNGTlRyNlNWSUg2WENZREpfNHRNbkdWWXpaa3fSAacBQVVfeXFMT0p6Yl8tY0VKaDRxbzJnZmxJT3M3aUc5WlluLVNkZTF4N2ZUNjhYdzVWc05xU0hVclNPNzRWU0xsRGVaZkc2V3ZkaFpRR3ZQaUxLdFdkQmRONHNseE5JZEhGR2RPWnJlZGRqdVh5b21MVzNXMlpzdFlkZ3dvRG9LVVBNUGl4X1VNc21ZSjJUaUJtQWt4MFBNX0pJRUJ2aUJZQm9tRWQ0M2c?oc=5",
+    "source": "ThePrint",
+    "date": "9 Dec",
+    "outlets": 3,
+    "also": [
+     "Hindustan Times",
+     "The Hindu"
+    ],
+    "lean": "LR",
+    "sites": 1,
+    "wiki": false
+   },
+   {
+    "title": "Kumki elephants, sniffer dogs deployed as NSG, CRPF track tiger that escaped zoo near Chennai",
+    "url": "https://www.hindustantimes.com/india-news/nsg-crpf-teams-on-vigil-as-kumki-elephants-sniffer-dogs-track-tiger-that-escaped-zoo-near-chennai-101796820193058.html",
+    "source": "Hindustan Times",
+    "date": "9 Dec",
     "outlets": 3,
     "also": [
      "AP",
-     "WSJ"
+     "NDTV"
     ],
-    "lean": "LCR",
-    "sites": 19,
+    "lean": "LC",
+    "sites": 14,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Far right takes power in German state for first time since World War Two",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
-    "date": "8 Dec",
-    "outlets": 5,
+    "date": "9 Dec",
+    "outlets": 8,
     "also": [
      "AP",
      "Al Jazeera",
+     "DW"
+    ],
+    "lean": "LCR",
+    "sites": 41,
+    "wiki": true
+   },
+   {
+    "title": "Far-right party takes power in a German state for the first time since World War II",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+    "source": "AP",
+    "date": "8 Dec",
+    "outlets": 8,
+    "also": [
+     "Al Jazeera",
+     "BBC",
      "NPR"
     ],
     "lean": "LCR",
-    "sites": 35,
-    "wiki": false
+    "sites": 24,
+    "wiki": true
    },
    {
-    "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-    "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "8 Dec",
-    "outlets": 4,
+    "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+    "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+    "source": "NPR",
+    "date": "9 Dec",
+    "outlets": 6,
     "also": [
-     "BBC",
-     "Mint",
-     "WSJ"
-    ],
-    "lean": "LCR",
-    "sites": 36,
-    "wiki": false
-   },
-   {
-    "title": "Wall Street is staying open nearly 24 hours a day during the week",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5",
-    "source": "AP",
-    "date": "7 Dec",
-    "outlets": 5,
-    "also": [
-     "Al Jazeera",
+     "AP",
      "BBC",
      "Reuters"
     ],
     "lean": "LC",
-    "sites": 11,
+    "sites": 23,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
-    "source": "Reuters Business",
-    "date": "7 Dec",
-    "outlets": 5,
-    "also": [
-     "AP",
-     "BBC",
-     "The Guardian"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Oil Prices Slip as Supply-Surplus Concerns Outweigh Middle East Shipping Risks",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW5wVldEVXdGUDlJOTVxQl9vdWl4ZXVwdVR6ZFpTc2duTHRKU0M5QkJNQmdVRnNzZW9KY3lRaG1lQnlXNFp3emlIbXU3aTh3YlFrenZ3WHU4NVFZUU5nR2xRXzNnVXdQX2gzT1owSjBaZThhT3NjOTB3T3l1dzdLRWQ0VnhSZTUwMG56SjI0OUtuNjg5QS16bWN4NFBaMlBrYWUtZVBNRHdBQjNqRXFCV3NVR005b1NseVpxRHFHNGJUd3l6ckE?oc=5",
+    "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXllY3ZYRU9oTjNVVk8xT2dlMWdrYjYxYlpUU2cwSGdwZEZQdnhBWmt0MGlUeGwwcDJJZWd3S2o4QXgzZzFSbU83SnR4X25oZUlUaTVVQmFrYmtvREl0RmhuZFJRZDZoSTNwdWVEeU13RlV2S3FwSXZkMExNRlEyT3BR?oc=5",
     "source": "WSJ Business",
-    "date": "8 Dec",
-    "outlets": 4,
+    "date": "9 Dec",
+    "outlets": 2,
     "also": [
-     "Business Standard",
-     "Mint",
      "Reuters"
     ],
     "lean": "CR",
-    "sites": null,
-    "wiki": false
+    "sites": 44,
+    "wiki": true
    },
    {
-    "title": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision",
-    "url": "https://www.thehindu.com/business/markets/sensex-drops-71-points-on-profit-taking-in-banking-pharma-shares-ahead-of-us-fed-decision/article71791097.ece",
-    "source": "The Hindu Business",
+    "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW5wVldEVXdGUDlJOTVxQl9vdWl4ZXVwdVR6ZFpTc2duTHRKU0M5QkJNQmdVRnNzZW9KY3lRaG1lQnlXNFp3emlIbXU3aTh3YlFrenZ3WHU4NVFZUU5nR2xRXzNnVXdQX2gzT1owSjBaZThhT3NjOTB3T3l1dzdLRWQ0VnhSZTUwMG56SjI0OUtuNjg5QS16bWN4NFBaMlBrYWUtZVBNRHdBQjNqRXFCV3NVR005b1NseVpxRHFHNGJUd3l6ckE?oc=5",
+    "source": "WSJ Business",
     "date": "8 Dec",
     "outlets": 3,
     "also": [
-     "Mint",
+     "DW",
      "Reuters"
     ],
-    "lean": "LC",
-    "sites": null,
+    "lean": "CR",
+    "sites": 3,
+    "wiki": false
+   },
+   {
+    "title": "Kellton Tech shares jump 17% on entry into AI infrastructure business",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdFRMVVRSeTExV1hobWdCZWNXVVEtTGNlcUp1eGZjS0ZBaTdjYjU4RVdEYVUzb2NxM05LeUJhTVBsRnZUVHFPTWVwZEpYaWF1TGsxZmJzajE5Y0dBelV6QnBSanN1SGZSWkxBaUJyMlRLb01YWFhZN1dWX3J6bHZJQnFMUGt2enF4YXJIaXRPdTh6UFVpcUNVRFVnczk1OXdlOHBwaUpwUkcyZ3MxX3QxaFBuS2pUVHhHZHd0OUJDX0pRN050N2VONi12Vmg2QThO0gHWAUFVX3lxTE9MTWs3Q29wYno3VEYyZnR4TmI1WGszZnFiaGQ1aWJ5WkFaOHVZQjYwSU1XNWpGampvbFprZ1RONUp6a3N0bGhhQjlldUYyLXkxUzFwQUt3b0VJZTRyWlVYMnNGV3pvNHpJQTkxbzF4eFEtMEdMb1VuMWFPQjhjX2xsMW9qNEpjYzl5dkVuQmN2UGN4SlViTVpFUm9XTDlRdUlaYXVUUTJYV0ROYVRGWFd3ck1aWnFpWjgwSXBKT2xxVVhwNDJld2Z6TlBJMkRsT3VSVS1XWWc?oc=5",
+    "source": "Business Standard",
+    "date": "9 Dec",
+    "outlets": 3,
+    "also": [
+     "Mint",
+     "The Hindu"
+    ],
+    "lean": "LR",
+    "sites": 5,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Lalu Prasad, Rabri Devi reject Z+ security: Who decides protection, and how politics plays a role",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3R3R1MxLTdoSUJqczNXQzRTRWt2NzVLWVJlMkFDdDFOLXRtSVlXQ3ZlZk5Idk0xVmVXbEczTHluaHYxa1R3b0NfS2tybXZ3OGxjNFpMeTUyczdwcUNWY3M1Vkk5WGNoZmJ2cHNfMlU0WURBLWxYV1JDVHNWdHloWWdvVENpWFJ2a3g4QjFQcndnTVhQVlkxaE8yNGJvdlIwcGM3OG5YN0RxQkVYS1BLNm41RE0zaXU2d3NsTFdwNNIBxgFBVV95cUxNU2M2V25aOUlzWmExX1pJbXVuSkdlMlRvSURwZGc3QzJLYlRFa2FoUG9sQUtNS1RZcnRjMGFPLVc1Qzd5WHRhZlJob1dIZFhvejB5OHlxOEtiWXZhTUF2U2c0NHo5Q2p4STl3cjgwWEF4dXE1QVdGeTY3dUpIbWZwYlZxMkRxU1pWTy1PMnU0a0lqUl9PY25HRlhGaTRyZVJoMlV5Y0FnRjlpR3VJYUJTZzgwdkpqSHEtaGwwZkxyQktCRURsVEE?oc=5",
+   "title": "As AI ‘slips’ beyond human control, why Microsoft wants legal restrictions",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDBiZmNCcTVTZGpzMVJ1NHR6cFlodjQ5dlBZVG55alN5NldUbnAtSzVScEZHcURBQnB4Q09SbVJYQTllV3FtSjU1dW1nUVVZODhPdDBOTktVWVExY3VnNFpfX0ZORXBGTF90V2lSTVliVF9XWjRhVzRKZWNqZ0NVN1NWNnVtaG1wT2szNi1lMGxITDgtbU1DR2xabEJoQWpTRVBaRzhQNUVWSHhZdVBuSl9nWFBoamE3WGhv0gHCAUFVX3lxTE1rTjlZSXVHQld1SlcwTlZfLWx3U3BpME9IREdhS0VhRVlPRXdoZmpiRV8zNmZzcko0OVZjb2VhUDBfZzhFT3RnVnRXYVV6Sk85ZDBMeWdtcUdPNkVPZGxWTGJ4U18zS3doZWV4Vk5mS1p5QUNnM3dSMmwyWU8zQXJjLVMxWFNuWjR5RDgycTJ6NFNVbXNxVERua05qejlZTkZEQ3Vfekc2RWo1YmlLdzFzc0FOclZTTGpWaENhUVZveXJn?oc=5",
    "source": "Indian Express Explained",
-   "date": "8 Dec"
+   "date": "9 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Ever Regretted a Money Decision? Here are 4 Mistakes You Should Avoid | CA Rachana Ranade #shorts",
+    "url": "https://www.youtube.com/shorts/zUN0vHzXcRU",
+    "source": "CA Rachana Ranade",
+    "date": "9 Dec"
+   },
    {
     "title": "Why Did RBI Raise Repo Rate by 50 bps? | Impact on Sectors, Investments & EMIs | CA Rachana Ranade",
     "url": "https://www.youtube.com/watch?v=sfVmKB_ch0U",
@@ -158,36 +160,30 @@
     "date": "7 Dec"
    },
    {
-    "title": "Your Foreign Bank Account Can Cost You ₹10 Lakh | FAST-DS 2026 Explained (Hindi) | CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=D2r_F0MF0BY",
-    "source": "CA Rachana Ranade",
-    "date": "3 Dec"
+    "title": "CBDT to share income-tax data of PPF, Sukanya Samriddhi holders with DEA: Will interest rates or tax benefits change?",
+    "url": "https://www.livemint.com/money/cbdt-to-share-income-tax-data-of-ppf-sukanya-samriddhi-holders-with-dea-will-interest-rates-or-tax-benefits-change-11796817947381.html",
+    "source": "Mint Money",
+    "date": "9 Dec"
    },
    {
-    "title": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery?",
-    "url": "https://www.livemint.com/money/personal-finance/gold-price-drop-in-2026-prices-fall-31-from-january-peak-in-india-should-investors-buy-now-or-wait-for-a-recovery-11796730126166.html",
+    "title": "Why couples should align on goals and tax breaks, not merge portfolios",
+    "url": "https://www.livemint.com/money/why-couples-should-align-on-goals-and-tax-breaks-not-merge-portfolios-11796800466204.html",
     "source": "Mint Money",
-    "date": "8 Dec"
-   },
-   {
-    "title": "8th Pay Commission: How a possible 5–10% DA hike could raise central government employees’ monthly salaries in 2027",
-    "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-a-possible-5-10-da-hike-could-raise-central-government-employees-monthly-salaries-in-2027-11796725157868.html",
-    "source": "Mint Money",
-    "date": "8 Dec"
+    "date": "9 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
     "source": "Lenny's Newsletter",
-    "date": "7 Dec"
+    "date": "9 Dec"
    },
    {
-    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-    "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+    "title": "The management training you never got",
+    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
     "source": "Lenny's Newsletter",
-    "date": "7 Dec"
+    "date": "8 Dec"
    }
   ],
   "AI": [
@@ -232,13 +228,13 @@
   ]
  },
  "audit": {
-  "wiki_items": 23,
-  "matched": 0,
+  "wiki_items": 22,
+  "matched": 3,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "0/3",
-   "business": "0/3"
+   "world": "2/3",
+   "business": "1/3"
   },
   "note": "",
   "feeds_ok": [
@@ -254,7 +250,8 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:12",
+   "DW:13",
+   "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
    "The Guardian:15",
@@ -283,11 +280,8 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
-   "Reuters World: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": [
-   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
-  ]
+  "notes": []
  }
 }
