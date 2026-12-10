@@ -1,175 +1,178 @@
 {
- "updated": "2026-12-09T13:13+00:00",
+ "updated": "2026-12-10T15:42+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "India to release bulk whisky held in trade tariff row",
-    "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+    "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+    "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
     "source": "BBC India",
-    "date": "8 Dec",
-    "outlets": 3,
+    "date": "10 Dec",
+    "outlets": 4,
     "also": [
      "Business Standard",
-     "Reuters"
-    ],
-    "lean": "CR",
-    "sites": 21,
-    "wiki": false
-   },
-   {
-    "title": "Modi’s Thiruparankundram temple visit will fade, Supreme Court’s contempt case won’t",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFNtLVkwYUtmdTlnbS1Fa29NRlhfd25fS19jMzdBQmVBelN4QlRqOUNvVlBHNC1UeHhJVUU4dmN3WDM3ZVA0WnRfRUFNY2p0TVJCQ3pUMlMwUVRUUHJRaE4yRU1EaXhkNmtVTnlOYUYxOWVlRFg5VlkxbDFPYi14WjhGQnlNcjNGTlRyNlNWSUg2WENZREpfNHRNbkdWWXpaa3fSAacBQVVfeXFMT0p6Yl8tY0VKaDRxbzJnZmxJT3M3aUc5WlluLVNkZTF4N2ZUNjhYdzVWc05xU0hVclNPNzRWU0xsRGVaZkc2V3ZkaFpRR3ZQaUxLdFdkQmRONHNseE5JZEhGR2RPWnJlZGRqdVh5b21MVzNXMlpzdFlkZ3dvRG9LVVBNUGl4X1VNc21ZSjJUaUJtQWt4MFBNX0pJRUJ2aUJZQm9tRWQ0M2c?oc=5",
-    "source": "ThePrint",
-    "date": "9 Dec",
-    "outlets": 3,
-    "also": [
-     "Hindustan Times",
+     "Reuters",
      "The Hindu"
     ],
-    "lean": "LR",
+    "lean": "LCR",
     "sites": 1,
     "wiki": false
    },
    {
-    "title": "Kumki elephants, sniffer dogs deployed as NSG, CRPF track tiger that escaped zoo near Chennai",
-    "url": "https://www.hindustantimes.com/india-news/nsg-crpf-teams-on-vigil-as-kumki-elephants-sniffer-dogs-track-tiger-that-escaped-zoo-near-chennai-101796820193058.html",
-    "source": "Hindustan Times",
+    "title": "Pavan Kapoor to take charge as foreign secretary amid global uncertainties",
+    "url": "https://www.livemint.com/politics/policy/pavan-kapoor-india-foreign-secretary-appointment-11796834440679.html",
+    "source": "Mint Politics",
     "date": "9 Dec",
     "outlets": 3,
     "also": [
-     "AP",
-     "NDTV"
+     "Al Jazeera",
+     "Business Standard"
     ],
-    "lean": "LC",
-    "sites": 14,
+    "lean": "LR",
+    "sites": 81,
+    "wiki": false
+   },
+   {
+    "title": "Beyond INDIA bloc: Rahul sees 'new doors' for Congress; CWC hints at fresh playbook",
+    "url": "https://timesofindia.indiatimes.com/india/is-india-bloc-over-rahul-gandhi-sees-new-doors-for-congress-cwc-meet-offers-clues-on-whats-next/articleshow/136624239.cms",
+    "source": "Times of India",
+    "date": "10 Dec",
+    "outlets": 3,
+    "also": [
+     "Indian Express",
+     "ThePrint"
+    ],
+    "lean": "LCR",
+    "sites": 1,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "9 Dec",
-    "outlets": 8,
+    "title": "Colombia president says he was targeted by drone strike",
+    "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+    "source": "DW",
+    "date": "10 Dec",
+    "outlets": 5,
     "also": [
-     "AP",
-     "Al Jazeera",
-     "DW"
+     "BBC",
+     "Hindustan Times",
+     "The Guardian"
     ],
     "lean": "LCR",
-    "sites": 41,
-    "wiki": true
+    "sites": 31,
+    "wiki": false
    },
    {
-    "title": "Far-right party takes power in a German state for the first time since World War II",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-    "source": "AP",
-    "date": "8 Dec",
-    "outlets": 8,
+    "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
+    "source": "WSJ",
+    "date": "10 Dec",
+    "outlets": 4,
     "also": [
-     "Al Jazeera",
-     "BBC",
+     "AP",
+     "Mint",
      "NPR"
     ],
     "lean": "LCR",
-    "sites": 24,
+    "sites": 4,
     "wiki": true
    },
    {
-    "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-    "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-    "source": "NPR",
-    "date": "9 Dec",
-    "outlets": 6,
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "10 Dec",
+    "outlets": 4,
     "also": [
-     "AP",
-     "BBC",
-     "Reuters"
+     "Al Jazeera",
+     "DW",
+     "NPR"
     ],
     "lean": "LC",
-    "sites": 23,
+    "sites": 4,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXllY3ZYRU9oTjNVVk8xT2dlMWdrYjYxYlpUU2cwSGdwZEZQdnhBWmt0MGlUeGwwcDJJZWd3S2o4QXgzZzFSbU83SnR4X25oZUlUaTVVQmFrYmtvREl0RmhuZFJRZDZoSTNwdWVEeU13RlV2S3FwSXZkMExNRlEyT3BR?oc=5",
-    "source": "WSJ Business",
-    "date": "9 Dec",
-    "outlets": 2,
+    "title": "ICICI Bank hikes FD interest rates by up to 45 bps",
+    "url": "https://economictimes.indiatimes.com/wealth/invest/icici-bank-hikes-fd-interest-rates-by-up-to-45-bps-senior-citizens-get-7-5-as-highest-rate/articleshow/136624172.cms",
+    "source": "Economic Times",
+    "date": "10 Dec",
+    "outlets": 4,
     "also": [
-     "Reuters"
+     "Mint",
+     "Reuters",
+     "WSJ"
     ],
     "lean": "CR",
-    "sites": 44,
-    "wiki": true
+    "sites": 24,
+    "wiki": false
    },
    {
-    "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW5wVldEVXdGUDlJOTVxQl9vdWl4ZXVwdVR6ZFpTc2duTHRKU0M5QkJNQmdVRnNzZW9KY3lRaG1lQnlXNFp3emlIbXU3aTh3YlFrenZ3WHU4NVFZUU5nR2xRXzNnVXdQX2gzT1owSjBaZThhT3NjOTB3T3l1dzdLRWQ0VnhSZTUwMG56SjI0OUtuNjg5QS16bWN4NFBaMlBrYWUtZVBNRHdBQjNqRXFCV3NVR005b1NseVpxRHFHNGJUd3l6ckE?oc=5",
-    "source": "WSJ Business",
-    "date": "8 Dec",
-    "outlets": 3,
+    "title": "US inflation steady at 3.7% - here's what is happening with prices",
+    "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "date": "10 Dec",
+    "outlets": 4,
     "also": [
-     "DW",
-     "Reuters"
+     "Al Jazeera",
+     "Reuters",
+     "Times of India"
     ],
-    "lean": "CR",
+    "lean": "LC",
     "sites": 3,
     "wiki": false
    },
    {
-    "title": "Kellton Tech shares jump 17% on entry into AI infrastructure business",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdFRMVVRSeTExV1hobWdCZWNXVVEtTGNlcUp1eGZjS0ZBaTdjYjU4RVdEYVUzb2NxM05LeUJhTVBsRnZUVHFPTWVwZEpYaWF1TGsxZmJzajE5Y0dBelV6QnBSanN1SGZSWkxBaUJyMlRLb01YWFhZN1dWX3J6bHZJQnFMUGt2enF4YXJIaXRPdTh6UFVpcUNVRFVnczk1OXdlOHBwaUpwUkcyZ3MxX3QxaFBuS2pUVHhHZHd0OUJDX0pRN050N2VONi12Vmg2QThO0gHWAUFVX3lxTE9MTWs3Q29wYno3VEYyZnR4TmI1WGszZnFiaGQ1aWJ5WkFaOHVZQjYwSU1XNWpGampvbFprZ1RONUp6a3N0bGhhQjlldUYyLXkxUzFwQUt3b0VJZTRyWlVYMnNGV3pvNHpJQTkxbzF4eFEtMEdMb1VuMWFPQjhjX2xsMW9qNEpjYzl5dkVuQmN2UGN4SlViTVpFUm9XTDlRdUlaYXVUUTJYV0ROYVRGWFd3ck1aWnFpWjgwSXBKT2xxVVhwNDJld2Z6TlBJMkRsT3VSVS1XWWc?oc=5",
-    "source": "Business Standard",
+    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+    "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "source": "The Guardian Business",
     "date": "9 Dec",
-    "outlets": 3,
+    "outlets": 2,
     "also": [
-     "Mint",
-     "The Hindu"
+     "BBC"
     ],
-    "lean": "LR",
-    "sites": 5,
+    "lean": "LC",
+    "sites": 24,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "As AI ‘slips’ beyond human control, why Microsoft wants legal restrictions",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDBiZmNCcTVTZGpzMVJ1NHR6cFlodjQ5dlBZVG55alN5NldUbnAtSzVScEZHcURBQnB4Q09SbVJYQTllV3FtSjU1dW1nUVVZODhPdDBOTktVWVExY3VnNFpfX0ZORXBGTF90V2lSTVliVF9XWjRhVzRKZWNqZ0NVN1NWNnVtaG1wT2szNi1lMGxITDgtbU1DR2xabEJoQWpTRVBaRzhQNUVWSHhZdVBuSl9nWFBoamE3WGhv0gHCAUFVX3lxTE1rTjlZSXVHQld1SlcwTlZfLWx3U3BpME9IREdhS0VhRVlPRXdoZmpiRV8zNmZzcko0OVZjb2VhUDBfZzhFT3RnVnRXYVV6Sk85ZDBMeWdtcUdPNkVPZGxWTGJ4U18zS3doZWV4Vk5mS1p5QUNnM3dSMmwyWU8zQXJjLVMxWFNuWjR5RDgycTJ6NFNVbXNxVERua05qejlZTkZEQ3Vfekc2RWo1YmlLdzFzc0FOclZTTGpWaENhUVZveXJn?oc=5",
+   "title": "Modi’s Czechia visit: Why India’s ties with the Central European country matter",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlJnNklDT3F5RkFuSGctT1RTdl9xTTVBUVZhSUFpVkpKWlZWdU5vNml5ZjdNZHgwbGN1aWJIQUR1bTRFOUVMbTBVN3FUcXJJZGNRb1dOVWt3am1hMXI1bmQ1Z2d0UXpmcUNyLUVVOUJKMDRISGVSeHBMR29ISThLam9FX0dFNXNOUnk2N1laZnNpbEtWRS1pTWRScnFqNkduYkVkaUV0d3YwcHBoWlhiQmdXblFRdXJ5blZDdtIBwwFBVV95cUxNVWdGTTdLZFZQOTlCZXF0dWhvZG9GazZyeGVYZFRJODRtdXhJRW5rSkxOWnhLazB6enQyaUlOUDBlRDYwdnJJZms0WDJLbTRUVEtObkZFdG1EaU9vcXVycFBBVEkwVFVDWjY5R2VRZ0cxb013VjNxVUt3Wm96dmJ6aDZJcmFBc2haU0NXTkdCcWRHaEZ0bUxiZm85WHZkb2hYT3ZfQUpxbFpnTjhxa3czeFJqTzdvQUdMTmRud0ZoU0NwcDQ?oc=5",
    "source": "Indian Express Explained",
-   "date": "9 Dec"
+   "date": "10 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Ever Regretted a Money Decision? Here are 4 Mistakes You Should Avoid | CA Rachana Ranade #shorts",
-    "url": "https://www.youtube.com/shorts/zUN0vHzXcRU",
+    "title": "Applied for Shares, Received a Refund. Story of Every IPO Investor! 😂| CA Rachana Ranade | #shorts",
+    "url": "https://www.youtube.com/shorts/H-yfEinQOVg",
+    "source": "CA Rachana Ranade",
+    "date": "10 Dec"
+   },
+   {
+    "title": "FA vs TA: Which One Should a Beginner Learn First? (Hindi) | CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=bFZVQr80VtM",
     "source": "CA Rachana Ranade",
     "date": "9 Dec"
    },
    {
-    "title": "Why Did RBI Raise Repo Rate by 50 bps? | Impact on Sectors, Investments & EMIs | CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=sfVmKB_ch0U",
-    "source": "CA Rachana Ranade",
-    "date": "7 Dec"
+    "title": "Gold loan crisis: Traders' body urges RBI to halt jewellery auctions, seeks 6-month relief as 5.6 cr families face risk",
+    "url": "https://www.livemint.com/money/gold-loan-crisis-traders-body-urges-rbi-to-halt-jewellery-auctions-seeks-6-month-relief-as-5-6-cr-families-face-risk-11796903853689.html",
+    "source": "Mint Money",
+    "date": "10 Dec"
    },
    {
-    "title": "CBDT to share income-tax data of PPF, Sukanya Samriddhi holders with DEA: Will interest rates or tax benefits change?",
-    "url": "https://www.livemint.com/money/cbdt-to-share-income-tax-data-of-ppf-sukanya-samriddhi-holders-with-dea-will-interest-rates-or-tax-benefits-change-11796817947381.html",
+    "title": "CGHS eligibility rules clarified: Can central govt employees living outside notified areas avoid mandatory enrolment?",
+    "url": "https://www.livemint.com/money/personal-finance/cghs-eligibility-rules-clarified-can-central-govt-employees-living-outside-notified-areas-avoid-mandatory-enrolment-11796914066367.html",
     "source": "Mint Money",
-    "date": "9 Dec"
-   },
-   {
-    "title": "Why couples should align on goals and tax breaks, not merge portfolios",
-    "url": "https://www.livemint.com/money/why-couples-should-align-on-goals-and-tax-breaks-not-merge-portfolios-11796800466204.html",
-    "source": "Mint Money",
-    "date": "9 Dec"
+    "date": "10 Dec"
    }
   ],
   "PRD": [
@@ -228,13 +231,13 @@
   ]
  },
  "audit": {
-  "wiki_items": 22,
-  "matched": 3,
+  "wiki_items": 18,
+  "matched": 1,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "2/3",
-   "business": "1/3"
+   "world": "1/3",
+   "business": "0/3"
   },
   "note": "",
   "feeds_ok": [
@@ -250,7 +253,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:13",
+   "DW:11",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
