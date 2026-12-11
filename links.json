@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:42+00:00",
+ "updated": "2026-12-11T16:51+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
@@ -8,148 +8,154 @@
     "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
     "source": "BBC India",
     "date": "10 Dec",
+    "outlets": 5,
+    "also": [
+     "Hindustan Times",
+     "Indian Express",
+     "Reuters"
+    ],
+    "lean": "LC",
+    "sites": 0,
+    "wiki": false
+   },
+   {
+    "title": "Rajasthan: Alwar man arrested for allegedly killing 14-month-old daughter",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVnE2eTE5UVJJSEpsVTh6c1JHYVk1V0VScEJDdVF6clNVdU0xc1lTZ3VOTjJfekczQXJrTllQWl95dUg5VGhaRzdvdVZMQ05mdjZVVVVpSkxxdzJ0V2xXU1RRc0p2QWRoSnBfb1NBUFBldndJMnF5T3RBWGdNU2lPTUE2YmxERzgtWlNPRTNjaVBPR2ItblhhLVk5SzdnYXBmYTlScUd5QXlxR0XSAbABQVVfeXFMUDhQVVVyQU8zMzFMcEFwMnBjcHJBcUhQMlY3Wi1sM3JUVnZULUhkVGF5ZllkelZrdGFxOGFwOFUzRi03Z3YxNzljWENKWjB1akdaazBWV2pCd3FNeUNQcWlLU3p1V2pHU0NwT1NrcFdpbDBmVXY5TFZTaGlwYmhIS3RKbkR3UkFlZFBOUUQtYjJjbUFOazdNMm5uTVQxQ3BYeTlDVElGd3U4WG4zTnlmZXM?oc=5",
+    "source": "ThePrint",
+    "date": "11 Dec",
     "outlets": 4,
     "also": [
-     "Business Standard",
+     "NDTV",
+     "The Hindu",
+     "Times of India"
+    ],
+    "lean": "LCR",
+    "sites": 7,
+    "wiki": false
+   },
+   {
+    "title": "India eases SIM-binding requirements for messaging platforms after industry pushback",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTzcyODg2VmJhZ1hNLUdlTklrTFFsT2Rqanl4QXkzaEpyMGQzZVd3ZW9yVzFrVGc2Vi0xUkZyRF9ZanhlYjJaWkZyTlJzdXlBSEZDX1BSQW1yZmlibHp3ZGtCeDBKYWZjcTZ2aFVqOWk5VlpTemxNOGRiRXdLUm9Oa29Mdkh6bUpsSVpVVUlqcnBIREk4RFJ6WU9GUU9VNmhFdDR6UWs2Mi14VHhVVlRtaURHNF93WWlKaWFlTHVtakhiVko1NnU2R2ctZEE1ZDZ0TFNlVDVR0gHcAUFVX3lxTE1PQW1iNWtlWWR2NlpobFNoZWhLakhfZnljWS10Nl9WNVU0dGdySGUzZnJvY09sazZ3NFhVVEVPT2d4MXlHUHVCOXBtNlN2cWZ6YXVXdlRDa001WlZWTXRIWjFBSFJFa0RXYklLalE5VXc1T2ZoQXJVV1JmQzVxUldZNGtBazFzcllybWtRVG9leXNndFZjZTh0UXd2Wlp4OU5qdXo0SU9TVUNqUFpHMWdwWEF4VTNrdFpiVXZSc1FxaS1nR2xRUWlfS2RONmV6MktCZ1J4TVZ4d05XOVY?oc=5",
+    "source": "Indian Express",
+    "date": "11 Dec",
+    "outlets": 3,
+    "also": [
      "Reuters",
-     "The Hindu"
+     "The Telegraph"
     ],
     "lean": "LCR",
-    "sites": 1,
-    "wiki": false
-   },
-   {
-    "title": "Pavan Kapoor to take charge as foreign secretary amid global uncertainties",
-    "url": "https://www.livemint.com/politics/policy/pavan-kapoor-india-foreign-secretary-appointment-11796834440679.html",
-    "source": "Mint Politics",
-    "date": "9 Dec",
-    "outlets": 3,
-    "also": [
-     "Al Jazeera",
-     "Business Standard"
-    ],
-    "lean": "LR",
-    "sites": 81,
-    "wiki": false
-   },
-   {
-    "title": "Beyond INDIA bloc: Rahul sees 'new doors' for Congress; CWC hints at fresh playbook",
-    "url": "https://timesofindia.indiatimes.com/india/is-india-bloc-over-rahul-gandhi-sees-new-doors-for-congress-cwc-meet-offers-clues-on-whats-next/articleshow/136624239.cms",
-    "source": "Times of India",
-    "date": "10 Dec",
-    "outlets": 3,
-    "also": [
-     "Indian Express",
-     "ThePrint"
-    ],
-    "lean": "LCR",
-    "sites": 1,
+    "sites": 27,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Colombia president says he was targeted by drone strike",
-    "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-    "source": "DW",
-    "date": "10 Dec",
-    "outlets": 5,
+    "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "11 Dec",
+    "outlets": 10,
     "also": [
+     "AP",
      "BBC",
-     "Hindustan Times",
-     "The Guardian"
+     "NPR"
     ],
     "lean": "LCR",
-    "sites": 31,
+    "sites": 18,
     "wiki": false
    },
    {
-    "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
-    "source": "WSJ",
+    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+    "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+    "source": "NPR",
     "date": "10 Dec",
-    "outlets": 4,
-    "also": [
-     "AP",
-     "Mint",
-     "NPR"
-    ],
-    "lean": "LCR",
-    "sites": 4,
-    "wiki": true
-   },
-   {
-    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "10 Dec",
-    "outlets": 4,
+    "outlets": 5,
     "also": [
      "Al Jazeera",
      "DW",
-     "NPR"
+     "Mint"
     ],
-    "lean": "LC",
-    "sites": 4,
+    "lean": "LCR",
+    "sites": 5,
+    "wiki": false
+   },
+   {
+    "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "11 Dec",
+    "outlets": 5,
+    "also": [
+     "Reuters",
+     "The Guardian",
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": 10,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "ICICI Bank hikes FD interest rates by up to 45 bps",
-    "url": "https://economictimes.indiatimes.com/wealth/invest/icici-bank-hikes-fd-interest-rates-by-up-to-45-bps-senior-citizens-get-7-5-as-highest-rate/articleshow/136624172.cms",
-    "source": "Economic Times",
-    "date": "10 Dec",
-    "outlets": 4,
+    "title": "Navi IPO: ED cases against Sachin Bansal, past RBI action among key risks",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY21KdEtDSFhOQ2pKaDJNYzc3UnpmOWtFZDRycFZYZGd5NTR4MEFld212N2VoaTZBZ090WTNUSWV4LW5uVU83WGdsdG5iSmMzZDRubldwTzk2MXdLTUZjREw1S0I4bnRvT0hhM3czOWtrT1ZfaGFjRS1DeDFSaEpOWmYwMXRaNmdfbFdCeWFTbmFZZnNMZXRFU3JKcXNSWTlUUjlKUjNmQ2Q3WXRDaWh0UTJOaG5fekpLeGwybFQzaUZNZFhkLUtwYzU5dGRKVGJkYkxn0gHYAUFVX3lxTE9JMWhySWV3S1NnUDR1SDBnWFZ4bUNJMTJCQnlNLW5KOERUd3ltZF9GRG4zRnlIamFMS3B5UkdFRjdPS2laazlRbVU2Z2pMZzVFYllac3h6N1dzM3lydEVhX0dVYndHMFcxbFpTTWMzZWIxX2U3SlRPdHMwTkNkWTI4b0VYNFMyMndwUVIzMTZLWXRqLUVHVWQ0M2o3d0lmMkdrWFZoUk9MaVdZeU1IRDBiZ25mMzdRX0p1NHZXZ0VTN2ZnWEdmSjdyMVNuNXp2d1k2NEw3ZFBvcg?oc=5",
+    "source": "Business Standard",
+    "date": "11 Dec",
+    "outlets": 3,
     "also": [
-     "Mint",
      "Reuters",
-     "WSJ"
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": 5,
+    "wiki": false
+   },
+   {
+    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+    "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+    "source": "The Guardian Business",
+    "date": "11 Dec",
+    "outlets": 3,
+    "also": [
+     "BBC",
+     "Economic Times"
+    ],
+    "lean": "LC",
+    "sites": 24,
+    "wiki": false
+   },
+   {
+    "title": "Harry and Meghan among millions whose passport data may have been breached",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+    "source": "Reuters Business",
+    "date": "11 Dec",
+    "outlets": 3,
+    "also": [
+     "Economic Times",
+     "The Telegraph"
     ],
     "lean": "CR",
-    "sites": 24,
-    "wiki": false
-   },
-   {
-    "title": "US inflation steady at 3.7% - here's what is happening with prices",
-    "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "10 Dec",
-    "outlets": 4,
-    "also": [
-     "Al Jazeera",
-     "Reuters",
-     "Times of India"
-    ],
-    "lean": "LC",
-    "sites": 3,
-    "wiki": false
-   },
-   {
-    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-    "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-    "source": "The Guardian Business",
-    "date": "9 Dec",
-    "outlets": 2,
-    "also": [
-     "BBC"
-    ],
-    "lean": "LC",
-    "sites": 24,
+    "sites": 17,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Modi’s Czechia visit: Why India’s ties with the Central European country matter",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlJnNklDT3F5RkFuSGctT1RTdl9xTTVBUVZhSUFpVkpKWlZWdU5vNml5ZjdNZHgwbGN1aWJIQUR1bTRFOUVMbTBVN3FUcXJJZGNRb1dOVWt3am1hMXI1bmQ1Z2d0UXpmcUNyLUVVOUJKMDRISGVSeHBMR29ISThLam9FX0dFNXNOUnk2N1laZnNpbEtWRS1pTWRScnFqNkduYkVkaUV0d3YwcHBoWlhiQmdXblFRdXJ5blZDdtIBwwFBVV95cUxNVWdGTTdLZFZQOTlCZXF0dWhvZG9GazZyeGVYZFRJODRtdXhJRW5rSkxOWnhLazB6enQyaUlOUDBlRDYwdnJJZms0WDJLbTRUVEtObkZFdG1EaU9vcXVycFBBVEkwVFVDWjY5R2VRZ0cxb013VjNxVUt3Wm96dmJ6aDZJcmFBc2haU0NXTkdCcWRHaEZ0bUxiZm85WHZkb2hYT3ZfQUpxbFpnTjhxa3czeFJqTzdvQUdMTmRud0ZoU0NwcDQ?oc=5",
+   "title": "Beyond the India-Canada reset: Modi, Carney seek new bilateral consensus",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHB2Vi1MQ3pyYlVaclNGckJVNGpFMEFTNG5BSm5tb0UwS1hoRXZaQVVHWGFrVTd0SzRKVFFsSllVczhqRjAyVkxoVkNyNWdQMkhLcWMxMHVZREd2Ukt4bVRpdmJ6TWY5X2tIaWtlNldrcXYwem4zY2hKRklsbHpRX0x0MDZGOXhzSmZtdFJ2YVJsR0hEZmk0WWtSYjlqNWJPbXFva0FKcEhzZG1fN3Rabkh0cXhKcEJU0gG_AUFVX3lxTE1Qd2k0MWwtNGxzRFV6YjBqNURmYU8tYUY2RV9yWFl1MXp2bFI0Q1l5SDFCWi1DUmJjbFJnaEhzWjllS0JpamVFNWJtTTQwRkpzOGVuX2JEUVBUM3FpMGV6dDJoYXltdjFmbWlBSlFkWmk3elREMm9EcktTQ0JUNS1VQkRFcHJ6WngyYWJiMFA3ZmxnNXFwc1dPaE1NSmNUckZ4NS1EZ2M2S2diLTZyN0pzdExpbUk4QVNQc0NJSnlZ?oc=5",
    "source": "Indian Express Explained",
-   "date": "10 Dec"
+   "date": "11 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "From 150%+ Rally to Trading Halt: What Went Wrong With This Company? | CA Rachana Ranade | #shorts",
+    "url": "https://www.youtube.com/shorts/R-eyIMwRL-U",
+    "source": "CA Rachana Ranade",
+    "date": "11 Dec"
+   },
    {
     "title": "Applied for Shares, Received a Refund. Story of Every IPO Investor! 😂| CA Rachana Ranade | #shorts",
     "url": "https://www.youtube.com/shorts/H-yfEinQOVg",
@@ -157,27 +163,21 @@
     "date": "10 Dec"
    },
    {
-    "title": "FA vs TA: Which One Should a Beginner Learn First? (Hindi) | CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=bFZVQr80VtM",
-    "source": "CA Rachana Ranade",
-    "date": "9 Dec"
+    "title": "FD auto-renewal: Will your next fixed deposit earn more or remain at the old rate after RBI repo rate hike?",
+    "url": "https://www.livemint.com/money/personal-finance/fd-auto-renewal-will-your-next-fixed-deposit-earn-more-or-remain-at-the-old-rate-after-rbi-repo-rate-hike-11797004496308.html",
+    "source": "Mint Money",
+    "date": "11 Dec"
    },
    {
-    "title": "Gold loan crisis: Traders' body urges RBI to halt jewellery auctions, seeks 6-month relief as 5.6 cr families face risk",
-    "url": "https://www.livemint.com/money/gold-loan-crisis-traders-body-urges-rbi-to-halt-jewellery-auctions-seeks-6-month-relief-as-5-6-cr-families-face-risk-11796903853689.html",
+    "title": "Debt mutual funds in 2027: What higher interest rates and bond yields mean for investors and where they can invest now",
+    "url": "https://www.livemint.com/money/personal-finance/debt-mutual-funds-in-2027-what-higher-interest-rates-and-bond-yields-mean-for-investors-and-where-they-can-invest-now-11797002270234.html",
     "source": "Mint Money",
-    "date": "10 Dec"
-   },
-   {
-    "title": "CGHS eligibility rules clarified: Can central govt employees living outside notified areas avoid mandatory enrolment?",
-    "url": "https://www.livemint.com/money/personal-finance/cghs-eligibility-rules-clarified-can-central-govt-employees-living-outside-notified-areas-avoid-mandatory-enrolment-11796914066367.html",
-    "source": "Mint Money",
-    "date": "10 Dec"
+    "date": "11 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
     "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
     "source": "Lenny's Newsletter",
     "date": "9 Dec"
@@ -231,12 +231,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 18,
-  "matched": 1,
+  "wiki_items": 16,
+  "matched": 0,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "1/3",
+   "world": "0/3",
    "business": "0/3"
   },
   "note": "",
@@ -253,7 +253,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:11",
+   "DW:12",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
