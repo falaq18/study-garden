@@ -1,72 +1,90 @@
 {
- "updated": "2026-12-13T14:45+00:00",
+ "updated": "2026-12-14T16:01+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-    "source": "Reuters India",
-    "date": "13 Dec",
-    "outlets": 8,
+    "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "14 Dec",
+    "outlets": 7,
     "also": [
-     "AP",
      "Business Standard",
-     "Economic Times"
-    ],
-    "lean": "LCR",
-    "sites": 1,
-    "wiki": false
-   },
-   {
-    "title": "UPSC Key: India-Canada ties reset, AK-203, and SIM binding",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY0RJRW0xZ3QxTkM1YXRTb3BialhGUDJPbHFJMU1pRW1CbkZmMUdaczJ6QmJZZE5Sa0RMbWlwUF8yNXlOWm56YzluMjRPRl9feTRub19CbFlrVHFHLVoyVzB3RkQ3Y2NEMEFwQ25qX0NuUDNJNUFVUlNubUhGTmhxdFl4WFVDSFROYTA5UmdSVmZSN1FOczlVOGVnQjRHbkVJcWVyU2JpMmhER2E2OG1obENTOURtd9IBtgFBVV95cUxQY0RJRW0xZ3QxTkM1YXRTb3BialhGUDJPbHFJMU1pRW1CbkZmMUdaczJ6QmJZZE5Sa0RMbWlwUF8yNXlOWm56YzluMjRPRl9feTRub19CbFlrVHFHLVoyVzB3RkQ3Y2NEMEFwQ25qX0NuUDNJNUFVUlNubUhGTmhxdFl4WFVDSFROYTA5UmdSVmZSN1FOczlVOGVnQjRHbkVJcWVyU2JpMmhER2E2OG1obENTOURtdw?oc=5",
-    "source": "Indian Express",
-    "date": "13 Dec",
-    "outlets": 3,
-    "also": [
      "Economic Times",
-     "ThePrint"
-    ],
-    "lean": "LR",
-    "sites": 1,
-    "wiki": false
-   },
-   {
-    "title": "Pakistan Army has defeated every Baloch insurgency. Reko Diq shows Islamabad cannot win the war",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREdiZDZNdTUyaktSTWJzSGZNc0QzaU1lZ3laV0pkcU56YnBlUTA0ZUhKWHBNeldqUktkWTFMcTl5YXdTMDUtc3ZFMkJFMFpwQUFPU08tLWZqVGxQWW81WUNyYUpYZjhkSGk4aWU0NDdpSE9TTWF2Mmw0OHdJRWhYN0lPeWQ2VFlCTVktWkNDa2Q4RWV0Y0HSAZsBQVVfeXFMTWdyWFY1UTVtRkVnUzhObjhxWjlIbUxzaHFORkVaUW9KVC12ZlhjcU5udWExM2s1bDNQZXNYdU9GZDFZZjhCakx1N3dqWlJSaWZqSjZtQWM0cGlQUjZnVDVmOG5iSGNwTUpha3JmcW9pU3Y4SG1SOU5ZY2JCODE3RmJ3MXJuZ3A5aTU0VEpOTWpoaDVkeENvTTZrVVU?oc=5",
-    "source": "ThePrint",
-    "date": "13 Dec",
-    "outlets": 2,
-    "also": [
      "Indian Express"
     ],
-    "lean": "LR",
-    "sites": 5,
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "India, US likely to sign trade deal tonight during PM Modi-Trump bilateral: Report",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-likely-to-sign-trade-deal-tonight-during-pm-modi-trump-bilateral-report/articleshow/136731160.cms",
+    "source": "Times of India",
+    "date": "14 Dec",
+    "outlets": 4,
+    "also": [
+     "Business Standard",
+     "Hindustan Times",
+     "Indian Express"
+    ],
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Facebook, WhatsApp and Instagram down for several users, online complaints spike",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnQwMDllOTM2WGk0SDdxVEJ6alZjWXVYZU9QTWZjcnBwZVZ2V3NVMW1HUVZfS0xUZFlpSkoyd2tUemJ0ZmI1Rm9tbklHOGZCZjdQbVowVUJCVTlRRzlidG9VbGVybWxaU193Qy1OcE5fT3NNN19SSGV1M3ktVEp1ZEFyeG00WEl5Ty1zY2Jubk9SeTRtWEVmNnNFVTFVd28yd2lNWVVwczhPTDFKR1VSTEZ5ZEk2TjBocVgwSjNGWDFoWXE0eG80MGVzcHRPN1dMZ09Fa3czWHZ5YmtpSlZEU2trRWlJZ9IB7AFBVV95cUxNOHpoVUFmdDFUVWh5bUVOd2k3eVpwa3d2WEtyZVR5bGlLa0FUMkxMUVdvbDl6QXRNbWhXSzV0ek5SMzVFVEhhX2VhTTB5TjRtaGloWnBYT3dFRDdUMFpBMmt5bWNGWklzdWp5Qlp0NjRaYlg1c2NrQldiX25kUFp1M2JLYWYwUWt4cEVzeWZwX25aN1E0S3FHR0E0R0dVbTRmODNaRE1QUkNUNEpWSG5mZ1JxS2hhUkNCQi1GMGdPTnh4bEo1U2xfUzhBSUxYSjFsM1ZManpoV1pJWGNnRGZ3RGtoWFZFV252YXNGTw?oc=5",
+    "source": "Indian Express",
+    "date": "14 Dec",
+    "outlets": 4,
+    "also": [
+     "BBC",
+     "NDTV",
+     "Reuters"
+    ],
+    "lean": "LC",
+    "sites": null,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-    "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "13 Dec",
-    "outlets": 4,
+    "title": "Trump sees trade, war and peace on agenda at G20 summit in Florida",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+    "source": "Reuters World",
+    "date": "14 Dec",
+    "outlets": 6,
     "also": [
+     "AP",
      "Al Jazeera",
-     "NDTV",
-     "The Hindu"
+     "Mint"
     ],
     "lean": "LC",
-    "sites": 19,
+    "sites": null,
     "wiki": false
    },
    {
-    "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
-    "url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "13 Dec",
+    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "14 Dec",
+    "outlets": 5,
+    "also": [
+     "AP",
+     "NPR",
+     "Reuters"
+    ],
+    "lean": "LC",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+    "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+    "source": "NPR",
+    "date": "14 Dec",
     "outlets": 4,
     "also": [
      "AP",
@@ -74,82 +92,71 @@
      "WSJ"
     ],
     "lean": "LCR",
-    "sites": 3,
-    "wiki": false
-   },
-   {
-    "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-    "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
-    "source": "DW",
-    "date": "12 Dec",
-    "outlets": 4,
-    "also": [
-     "BBC",
-     "NPR",
-     "The Telegraph"
-    ],
-    "lean": "LCR",
-    "sites": 9,
+    "sites": null,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-    "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-    "source": "The Guardian Business",
-    "date": "11 Dec",
-    "outlets": 4,
-    "also": [
-     "BBC",
-     "Business Standard",
-     "Times of India"
-    ],
-    "lean": "LCR",
-    "sites": 3,
-    "wiki": false
-   },
-   {
-    "title": "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
-    "url": "https://www.livemint.com/market/stock-market-news/indian-stocks-eye-12th-consecutive-annual-gain-in-2027-as-814-billion-rally-revives-market-optimism-11797164144594.html",
-    "source": "Mint",
-    "date": "13 Dec",
-    "outlets": 4,
-    "also": [
-     "BBC",
-     "Business Standard",
-     "The Guardian"
-    ],
-    "lean": "LCR",
-    "sites": 1,
-    "wiki": false
-   },
-   {
-    "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
-    "url": "https://www.livemint.com/market/emergingmarket-rally-has-room-to-run-wall-street-banks-say-11797169323634.html",
-    "source": "Mint",
-    "date": "13 Dec",
+    "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+    "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+    "source": "The Hindu Business",
+    "date": "14 Dec",
     "outlets": 3,
     "also": [
-     "The Guardian",
-     "WSJ"
+     "Business Standard",
+     "Reuters"
     ],
-    "lean": "LR",
-    "sites": 5,
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Fed hikes rates: Why this week matters for you",
+    "url": "https://economictimes.indiatimes.com/world/us/the-fed-just-raised-rates-instead-of-cutting-them-why-this-weeks-retail-sales-and-wholesale-inflation-data-matter-more-for-your-money/articleshow/136729498.cms",
+    "source": "Economic Times",
+    "date": "14 Dec",
+    "outlets": 3,
+    "also": [
+     "Reuters",
+     "The Guardian"
+    ],
+    "lean": "LC",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0EyRmJ2Tjhub3dDXzVxRFJGd3JMeVlDeG92d004TXdFYnR3UUgwMFNuTmtpNDh2XzlpVzUzUWp6OU00ZHdoZUFWbzYtWlhBNDBQd3NYdUI1NW1NSGdsLVlUY3V1YzJELTJYc2pGRmlsZTE4Z1ZONFhYaG9iSkVwMVMxR1R6NmJfSTA1aA?oc=5",
+    "source": "WSJ Business",
+    "date": "14 Dec",
+    "outlets": 3,
+    "also": [
+     "Mint",
+     "Reuters"
+    ],
+    "lean": "CR",
+    "sites": null,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "India and Canada Strike Trade Deal: What’s on the Table and What Remains Unresolved?",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPckYzYnp6MW9yWnZVbXVGcXNVbTVOVGp5YnpZNzJ5bkE4XzV6bzd0cGJLLU9FZ2J0LTVaZFd4Q0dIc3M1UEJQcDJBUnZOU2pKdnZGcDNfUDJnQlJYa3V1S0VLNDNfSUtvUHZObEdBUVFXbHlBTWw0WmZCT1pPOTQ0dXQwU1UxNm1IXzBGTWtRRFZnNUNhMTlfSHJYa25raTFQLXRuSnhCZHBvTDc0VXdLZE5aOWs5V3pQYnRzRHMteUt3bWdZLXYzNWFya0tUUzlyd1HSAdIBQVVfeXFMT3JGM2J6ejFvclp2VW11RnFzVW01TlRqeWJ6WTcyeW5BOF81em83dHBiSy1PRWdidC01WmRXeENHSHNzNVBCUHAyQVJ2TlNqSnZ2RnAzX1AyZ0JSWGt1dUtFSzQzX0lLb1B2TmxHQVFRV2x5QU1sNFpmQk9aTzk0NHV0MFNVMTZtSF8wRk1rUURWZzVDYTE5X0hyWGtua2kxUC10bkp4QmRwb0w3NFV3S2ROWjlrOVd6UGJ0c0RzLXlLd21nWS12MzVhcmtLVFM5cndR?oc=5",
+   "title": "Microsoft Azure outage: How another disruption has grounded hundreds of IndiGo flights",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWlpvZXhOdjFQREVEY0lXT2JYX2NRSnR2Qm54N2NrbEo5T3hqd09Bb0U1OXFPUnROTVVtVTBTOG5WZVhtQTdtS0s5c05uQzdRLTQtNERMNXZ5VzRYdUdqMFpLQnhqb0NTY0NaZjJVUTB3U2pUVjMzSkxKNDRjaElVSHZQOEJ5VHZIZ0VsWlJYMzU5c2R4M3FCcGZZTVo1dEpPenRSWVVoM2ZlRnJ6ZGIyeERhU1RER3dRcnV6VWJrSk7SAccBQVVfeXFMT1pFcl9hNWZkaTNYTXh6X2NzcHVBc0JXMXRyM1dEdUFqS1JDcGw3SjdLREx6Mko0SW50cDM5NXpMcVVQYS1qbG16ZUxld21sai1OdHluMDgyQmFObTJaUk9uWWFVWDlYeFYyX2VBS1hFdnJET3p5UDZkVFFIUHF4eVNrY3p6T0NYNUp6OHJFbms2dHFiMmRKRTJ0UUdFYWJpOGNrbjlTdXVDOW5xdVhSN1ZkZVoxMktydFk5U1VIZ3BjdjU0aTZzWQ?oc=5",
    "source": "Indian Express Explained",
-   "date": "13 Dec"
+   "date": "14 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "OYO IPO: What Are the Key Things to Know? (Hindi) | CA Rachana Ranade | #shorts",
+    "url": "https://www.youtube.com/shorts/jBPx_QXQde4",
+    "source": "CA Rachana Ranade",
+    "date": "14 Dec"
+   },
    {
     "title": "Fan Ho Ya IPO, Research Zaroori Hai! | CA Rachana Ranade | #shorts",
     "url": "https://www.youtube.com/shorts/zl5_lEorqz8",
@@ -157,22 +164,16 @@
     "date": "12 Dec"
    },
    {
-    "title": "Atomberg Technologies Ltd. | Key Things You Need to Know (Hindi) | CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=Q7dZLlaK5-A",
-    "source": "CA Rachana Ranade",
-    "date": "12 Dec"
+    "title": "When does an NRI qualify for exemption from return filing for dividend income?",
+    "url": "https://www.livemint.com/money/personal-finance/when-does-an-nri-qualify-for-exemption-from-return-filing-for-dividend-income-11797223270845.html",
+    "source": "Mint Money",
+    "date": "14 Dec"
    },
    {
-    "title": "Missed EMIs after a job loss? Why RBI’s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers",
-    "url": "https://www.livemint.com/money/personal-finance/missed-emis-after-a-job-loss-why-rbi-s-proposed-50-lakh-wilful-defaulter-rule-could-change-everything-for-borrowers-11797169461503.html",
+    "title": "Annapurna Scheme: ₹3,000 payments begin today; how to check bank credit status, helpline numbers",
+    "url": "https://www.livemint.com/money/personal-finance/annapurna-scheme-3-000-payments-begin-today-how-to-check-bank-credit-status-helpline-numbers-11797258720896.html",
     "source": "Mint Money",
-    "date": "13 Dec"
-   },
-   {
-    "title": "Gold loan repayment trouble? How borrowers can save jewellery from auction: Part-payment, settlement among 7 ways",
-    "url": "https://www.livemint.com/money/gold-loan-repayment-trouble-how-borrowers-can-save-jewellery-from-auction-part-payment-settlement-among-7-ways-11797168251553.html",
-    "source": "Mint Money",
-    "date": "13 Dec"
+    "date": "14 Dec"
    }
   ],
   "PRD": [
@@ -247,27 +248,23 @@
    "NDTV:15",
    "Times of India:15",
    "India Today:15",
-   "ThePrint (via gnews):15",
    "Business Standard (via gnews):15",
    "BBC India:15",
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:13",
+   "DW:11",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
    "The Guardian:15",
    "NPR:10",
-   "The Telegraph (via gnews):15",
    "WSJ:15",
    "The Hindu World:15",
    "Mint:15",
    "Economic Times:15",
-   "Business Standard (via gnews):15",
    "The Hindu Business:15",
    "Hindu BusinessLine:15",
-   "Reuters India Business:15",
    "BBC Business:15",
    "Reuters Business:15",
    "The Guardian Business:15",
@@ -283,8 +280,14 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
+   "ThePrint: HTTPError",
+   "The Telegraph: HTTPError",
+   "Business Standard: HTTPError",
+   "Reuters India Business: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": []
+  "notes": [
+   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
+  ]
  }
 }
