@@ -1,156 +1,162 @@
 {
- "updated": "2026-12-14T16:01+00:00",
+ "updated": "2026-12-15T20:40+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "14 Dec",
-    "outlets": 7,
-    "also": [
-     "Business Standard",
-     "Economic Times",
-     "Indian Express"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "India, US likely to sign trade deal tonight during PM Modi-Trump bilateral: Report",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-likely-to-sign-trade-deal-tonight-during-pm-modi-trump-bilateral-report/articleshow/136731160.cms",
-    "source": "Times of India",
-    "date": "14 Dec",
-    "outlets": 4,
-    "also": [
-     "Business Standard",
-     "Hindustan Times",
-     "Indian Express"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Facebook, WhatsApp and Instagram down for several users, online complaints spike",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnQwMDllOTM2WGk0SDdxVEJ6alZjWXVYZU9QTWZjcnBwZVZ2V3NVMW1HUVZfS0xUZFlpSkoyd2tUemJ0ZmI1Rm9tbklHOGZCZjdQbVowVUJCVTlRRzlidG9VbGVybWxaU193Qy1OcE5fT3NNN19SSGV1M3ktVEp1ZEFyeG00WEl5Ty1zY2Jubk9SeTRtWEVmNnNFVTFVd28yd2lNWVVwczhPTDFKR1VSTEZ5ZEk2TjBocVgwSjNGWDFoWXE0eG80MGVzcHRPN1dMZ09Fa3czWHZ5YmtpSlZEU2trRWlJZ9IB7AFBVV95cUxNOHpoVUFmdDFUVWh5bUVOd2k3eVpwa3d2WEtyZVR5bGlLa0FUMkxMUVdvbDl6QXRNbWhXSzV0ek5SMzVFVEhhX2VhTTB5TjRtaGloWnBYT3dFRDdUMFpBMmt5bWNGWklzdWp5Qlp0NjRaYlg1c2NrQldiX25kUFp1M2JLYWYwUWt4cEVzeWZwX25aN1E0S3FHR0E0R0dVbTRmODNaRE1QUkNUNEpWSG5mZ1JxS2hhUkNCQi1GMGdPTnh4bEo1U2xfUzhBSUxYSjFsM1ZManpoV1pJWGNnRGZ3RGtoWFZFV252YXNGTw?oc=5",
+    "title": "The Catch Up: India US Trade deal update (15 December)",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnFlQXU2VVNNeXljQm45Y3pBLXdYajctbXJ1cVNPLWduNGg0YTM3OFNSa21wT3llZ1JWS1BEeFUxb2JqUzF0MHhHRGlvdndaM2VxVTcxR2k3Rjc1djVtUHFJX0ptYTdmdjJNYnJVaFZBZDVDTy1ZVi1DRnhHV3d4eFlTWHBnTUtEQzMxS1BzSUJmMkxlTG5SSTNHdDlPclZ0emtjMA?oc=5",
     "source": "Indian Express",
-    "date": "14 Dec",
-    "outlets": 4,
+    "date": "15 Dec",
+    "outlets": 9,
     "also": [
      "BBC",
-     "NDTV",
-     "Reuters"
+     "Business Standard",
+     "DW"
+    ],
+    "lean": "LCR",
+    "sites": 47,
+    "wiki": true
+   },
+   {
+    "title": "Workers, mining unions highlight lack of safety at the Chinakuri mine",
+    "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+    "source": "The Hindu",
+    "date": "16 Dec",
+    "outlets": 5,
+    "also": [
+     "Al Jazeera",
+     "Hindustan Times",
+     "NPR"
     ],
     "lean": "LC",
-    "sites": null,
+    "sites": 0,
     "wiki": false
+   },
+   {
+    "title": "India targets 100 GW nuclear capacity by 2047, announces PM Modi at G20 Summit",
+    "url": "https://www.hindustantimes.com/india-news/india-targets-100-gw-nuclear-capacity-by-2047-announces-pm-modi-at-g20-summit-101797356020946.html",
+    "source": "Hindustan Times",
+    "date": "15 Dec",
+    "outlets": 3,
+    "also": [
+     "NDTV",
+     "Times of India"
+    ],
+    "lean": "LC",
+    "sites": 11,
+    "wiki": true
    }
   ],
   "world": [
    {
-    "title": "Trump sees trade, war and peace on agenda at G20 summit in Florida",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-    "source": "Reuters World",
-    "date": "14 Dec",
-    "outlets": 6,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "Mint"
-    ],
-    "lean": "LC",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
-    "date": "14 Dec",
+    "date": "15 Dec",
     "outlets": 5,
     "also": [
-     "AP",
-     "NPR",
-     "Reuters"
+     "Al Jazeera",
+     "Mint",
+     "The Telegraph"
     ],
-    "lean": "LC",
-    "sites": null,
-    "wiki": false
+    "lean": "LCR",
+    "sites": 31,
+    "wiki": true
    },
    {
-    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-    "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-    "source": "NPR",
-    "date": "14 Dec",
+    "title": "Three people injured after planes clip tails at JFK airport in New York",
+    "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "15 Dec",
     "outlets": 4,
     "also": [
-     "AP",
-     "BBC",
+     "The Guardian",
+     "The Hindu",
      "WSJ"
     ],
     "lean": "LCR",
-    "sites": null,
+    "sites": 45,
+    "wiki": true
+   },
+   {
+    "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+    "source": "AP",
+    "date": "15 Dec",
+    "outlets": 4,
+    "also": [
+     "Business Standard",
+     "Reuters",
+     "The Guardian"
+    ],
+    "lean": "LCR",
+    "sites": 10,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-    "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+    "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+    "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+    "source": "The Guardian Business",
+    "date": "15 Dec",
+    "outlets": 4,
+    "also": [
+     "AP",
+     "BBC",
+     "Business Standard"
+    ],
+    "lean": "LCR",
+    "sites": 38,
+    "wiki": false
+   },
+   {
+    "title": "HDFC Bank appoints three new independent directors to its board",
+    "url": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
     "source": "The Hindu Business",
-    "date": "14 Dec",
+    "date": "15 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
      "Reuters"
     ],
     "lean": "LCR",
-    "sites": null,
+    "sites": 20,
     "wiki": false
    },
    {
-    "title": "Fed hikes rates: Why this week matters for you",
-    "url": "https://economictimes.indiatimes.com/world/us/the-fed-just-raised-rates-instead-of-cutting-them-why-this-weeks-retail-sales-and-wholesale-inflation-data-matter-more-for-your-money/articleshow/136729498.cms",
-    "source": "Economic Times",
-    "date": "14 Dec",
+    "title": "Maruti Suzuki to hike prices by up to ₹30,000 from January",
+    "url": "https://www.thehindu.com/business/Industry/maruti-suzuki-to-hike-prices-by-up-to-30000-from-january/article71818282.ece",
+    "source": "The Hindu Business",
+    "date": "15 Dec",
     "outlets": 3,
     "also": [
-     "Reuters",
-     "The Guardian"
-    ],
-    "lean": "LC",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0EyRmJ2Tjhub3dDXzVxRFJGd3JMeVlDeG92d004TXdFYnR3UUgwMFNuTmtpNDh2XzlpVzUzUWp6OU00ZHdoZUFWbzYtWlhBNDBQd3NYdUI1NW1NSGdsLVlUY3V1YzJELTJYc2pGRmlsZTE4Z1ZONFhYaG9iSkVwMVMxR1R6NmJfSTA1aA?oc=5",
-    "source": "WSJ Business",
-    "date": "14 Dec",
-    "outlets": 3,
-    "also": [
-     "Mint",
+     "Business Standard",
      "Reuters"
     ],
-    "lean": "CR",
-    "sites": null,
+    "lean": "LCR",
+    "sites": 31,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Microsoft Azure outage: How another disruption has grounded hundreds of IndiGo flights",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWlpvZXhOdjFQREVEY0lXT2JYX2NRSnR2Qm54N2NrbEo5T3hqd09Bb0U1OXFPUnROTVVtVTBTOG5WZVhtQTdtS0s5c05uQzdRLTQtNERMNXZ5VzRYdUdqMFpLQnhqb0NTY0NaZjJVUTB3U2pUVjMzSkxKNDRjaElVSHZQOEJ5VHZIZ0VsWlJYMzU5c2R4M3FCcGZZTVo1dEpPenRSWVVoM2ZlRnJ6ZGIyeERhU1RER3dRcnV6VWJrSk7SAccBQVVfeXFMT1pFcl9hNWZkaTNYTXh6X2NzcHVBc0JXMXRyM1dEdUFqS1JDcGw3SjdLREx6Mko0SW50cDM5NXpMcVVQYS1qbG16ZUxld21sai1OdHluMDgyQmFObTJaUk9uWWFVWDlYeFYyX2VBS1hFdnJET3p5UDZkVFFIUHF4eVNrY3p6T0NYNUp6OHJFbms2dHFiMmRKRTJ0UUdFYWJpOGNrbjlTdXVDOW5xdVhSN1ZkZVoxMktydFk5U1VIZ3BjdjU0aTZzWQ?oc=5",
+   "title": "India-US pact: How the GPU has become a bargaining chip",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlNIdnlMWVRpcTFWTGp1VzBiYnNjdGJpT21lZk81cjFtcjNuQUh6S2d0OWFEclZTamdRUVBkRzlRRGFZV243OXBkOFlmZDM2eWV4TDllWWN4MC1ZWTMweFRWcV9naWJTdTV0QWI0Zzlsd2RRdU0tT0hiV1hua1paQzNkeHAtMGtkeDVrNVQtOVNUWGYzMVEwUjBSY3docXM5X2xjMTVOclZUTVNWVjgxSkZ4cWN6Z2QyZGpWYVNlLVNlakhueXlvOVd6MUpxejVXdzJMalBUV1IwQzZl0gHjAUFVX3lxTE5rUW5MRXNpemRtV29PaE5VSTJMT2NfNU12UjRUTE1DMHRkLU83VnBXcUFMT1lCb1NfSHlJNTFUenNZaTZkMndSSzVTSldwVVR4MXd5QktVVkhwQjlQZThaMXNLN3lyOFMzLTZxbFV1VXdvSklUSW9lSWNZVXBaeTZsbDhoelNXREZpWm9id0FYTU16bWlNb2ZjVXA3bHM2ZWhfalBLTV9wWjA5TGtfb1FWY3B4Yzd1SER0WFJqejZ4c05TNWpYTzZPdGI3Z1hKQUdUMmxvd2RWNGg0blJWbnpBWjE0?oc=5",
    "source": "Indian Express Explained",
-   "date": "14 Dec"
+   "date": "15 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "How to Identify Multi-Year Breakouts | List of Stocks & Filter (Hindi)| CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=fY3pII5gvF0",
+    "source": "CA Rachana Ranade",
+    "date": "15 Dec"
+   },
    {
     "title": "OYO IPO: What Are the Key Things to Know? (Hindi) | CA Rachana Ranade | #shorts",
     "url": "https://www.youtube.com/shorts/jBPx_QXQde4",
@@ -158,36 +164,30 @@
     "date": "14 Dec"
    },
    {
-    "title": "Fan Ho Ya IPO, Research Zaroori Hai! | CA Rachana Ranade | #shorts",
-    "url": "https://www.youtube.com/shorts/zl5_lEorqz8",
-    "source": "CA Rachana Ranade",
-    "date": "12 Dec"
+    "title": "Ujjivan SFB raises FD rates to 8.20%, City Union Bank offers up to 7.80%: Check latest FD rates and tenures",
+    "url": "https://www.livemint.com/money/personal-finance/ujjivan-sfb-raises-fd-rates-to-8-20-city-union-bank-offers-up-to-7-80-check-latest-fd-rates-and-tenures-11797359170967.html",
+    "source": "Mint Money",
+    "date": "16 Dec"
    },
    {
-    "title": "When does an NRI qualify for exemption from return filing for dividend income?",
-    "url": "https://www.livemint.com/money/personal-finance/when-does-an-nri-qualify-for-exemption-from-return-filing-for-dividend-income-11797223270845.html",
+    "title": "Advance tax interest: Why 1 in 3 taxpayers paid extra, who is liable and what are the due dates?",
+    "url": "https://www.livemint.com/money/advance-tax-interest-why-1-in-3-taxpayers-paid-extra-who-is-liable-and-what-are-the-due-dates-11797351658235.html",
     "source": "Mint Money",
-    "date": "14 Dec"
-   },
-   {
-    "title": "Annapurna Scheme: ₹3,000 payments begin today; how to check bank credit status, helpline numbers",
-    "url": "https://www.livemint.com/money/personal-finance/annapurna-scheme-3-000-payments-begin-today-how-to-check-bank-credit-status-helpline-numbers-11797258720896.html",
-    "source": "Mint Money",
-    "date": "14 Dec"
+    "date": "15 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-    "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+    "title": "I want your feedback",
+    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
     "source": "Lenny's Newsletter",
-    "date": "13 Dec"
+    "date": "15 Dec"
    },
    {
-    "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+    "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+    "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
     "source": "Lenny's Newsletter",
-    "date": "12 Dec"
+    "date": "15 Dec"
    }
   ],
   "AI": [
@@ -232,12 +232,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 14,
-  "matched": 0,
+  "wiki_items": 21,
+  "matched": 4,
   "total": 9,
   "by_section": {
-   "india": "0/3",
-   "world": "0/3",
+   "india": "2/3",
+   "world": "2/3",
    "business": "0/3"
   },
   "note": "",
@@ -248,6 +248,7 @@
    "NDTV:15",
    "Times of India:15",
    "India Today:15",
+   "ThePrint (via gnews):15",
    "Business Standard (via gnews):15",
    "BBC India:15",
    "Reuters India:15",
@@ -259,12 +260,15 @@
    "Al Jazeera:15",
    "The Guardian:15",
    "NPR:10",
+   "The Telegraph (via gnews):15",
    "WSJ:15",
    "The Hindu World:15",
    "Mint:15",
    "Economic Times:15",
+   "Business Standard (via gnews):15",
    "The Hindu Business:15",
    "Hindu BusinessLine:15",
+   "Reuters India Business:15",
    "BBC Business:15",
    "Reuters Business:15",
    "The Guardian Business:15",
@@ -280,14 +284,8 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
-   "ThePrint: HTTPError",
-   "The Telegraph: HTTPError",
-   "Business Standard: HTTPError",
-   "Reuters India Business: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": [
-   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
-  ]
+  "notes": []
  }
 }
