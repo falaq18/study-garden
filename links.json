@@ -1,169 +1,164 @@
 {
- "updated": "2026-12-17T07:33+00:00",
+ "updated": "2026-12-18T06:56+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "India coal mine blast toll rises to 33, dozens trapped",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
-    "source": "Reuters India",
-    "date": "17 Dec",
+    "title": "India mine blast toll rises to 36 as search for missing workers continues",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "18 Dec",
     "outlets": 6,
     "also": [
-     "AP",
-     "BBC",
+     "Al Jazeera",
+     "Economic Times",
      "NDTV"
     ],
     "lean": "LC",
-    "sites": 16,
+    "sites": 22,
     "wiki": true
    },
    {
-    "title": "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEF0Y3JJVzI4S1pKRm0yVlRqbXdEZzZjeEdQMmpZd2dMUWtYeEFpckN2d2l1NE5xODJSSVZLY0lzaFlsU2lRT3BlRm9GbExmY2xIWVVtbGxmcjhnckYta3djUU9rc2dfQ2FSZHFBZkhPVlhJQ09kS01ORjlIM3lhNDJ1UEtvOFJQUHg5cmNOcVRFbVFFTzUzdENZM2w5WU1sUVVJNlZNdVJTZkFfaHRlTVNfYXg4NXJHRUNDZFJVak00dw?oc=5",
+    "title": "6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On",
+    "url": "https://www.ndtv.com/india-news/guru-randhawa-6-bullets-fired-at-singers-ancestral-home-in-punjabs-gurdaspur-probe-on-12481226#publisher=newsstand",
+    "source": "NDTV",
+    "date": "18 Dec",
+    "outlets": 3,
+    "also": [
+     "The Hindu",
+     "Times of India"
+    ],
+    "lean": "LC",
+    "sites": 9,
+    "wiki": false
+   },
+   {
+    "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
     "source": "Reuters India",
-    "date": "16 Dec",
+    "date": "17 Dec",
+    "outlets": 2,
+    "also": [
+     "WSJ"
+    ],
+    "lean": "CR",
+    "sites": 18,
+    "wiki": false
+   }
+  ],
+  "world": [
+   {
+    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+    "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "source": "NPR",
+    "date": "17 Dec",
+    "outlets": 5,
+    "also": [
+     "AP",
+     "BBC",
+     "The Guardian"
+    ],
+    "lean": "LCR",
+    "sites": 96,
+    "wiki": false
+   },
+   {
+    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "17 Dec",
+    "outlets": 7,
+    "also": [
+     "AP",
+     "Mint",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": 10,
+    "wiki": false
+   },
+   {
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "18 Dec",
+    "outlets": 6,
+    "also": [
+     "AP",
+     "DW",
+     "NPR"
+    ],
+    "lean": "LC",
+    "sites": 29,
+    "wiki": true
+   }
+  ],
+  "business": [
+   {
+    "title": "India's Tata Motors PV to raise vehicle prices next year as input costs rise",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVVhbnpxb0k2RnZwVlRLbzI0TG5EOS13ZmxCdS1rbHBKMGg4MmpEUEYyZnRmQUVPYXBRQmw3SS1iTzluMGgtVkduXzgteGNjTVZOQy1GLWo3azQ1UjB0QXJ4d21VOFVKRVBaUUFwdWl3ajBZOXd0M0pYb0FTQ1JzcWpONkNKMTc4NVdoOXdveXQ0RHVxZ2VkRmtURWlTU09ocGJXRXVRVklPb2ZpUFpiVkNLblFPdw?oc=5",
+    "source": "Reuters India Business",
+    "date": "17 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
      "The Hindu"
     ],
     "lean": "LCR",
-    "sites": 15,
+    "sites": 27,
     "wiki": false
    },
    {
-    "title": "Supreme Court records West Bengal govt. assurance to review threat perception against Abhishek Banerjee",
-    "url": "https://www.thehindu.com/news/national/supreme-court-records-west-bengal-govt-assurance-to-review-threat-perception-against-abhishek-banerjee/article71826065.ece",
-    "source": "The Hindu",
-    "date": "17 Dec",
-    "outlets": 4,
-    "also": [
-     "AP",
-     "BBC",
-     "Hindustan Times"
-    ],
-    "lean": "LC",
-    "sites": 1,
-    "wiki": false
-   }
-  ],
-  "world": [
-   {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
-    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "17 Dec",
-    "outlets": 6,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "Economic Times"
-    ],
-    "lean": "LC",
-    "sites": 29,
-    "wiki": false
-   },
-   {
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "16 Dec",
-    "outlets": 4,
-    "also": [
-     "AP",
-     "NPR",
-     "The Hindu"
-    ],
-    "lean": "LC",
-    "sites": 31,
-    "wiki": false
-   },
-   {
-    "title": "Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5",
-    "source": "AP",
-    "date": "16 Dec",
-    "outlets": 4,
-    "also": [
-     "Mint",
-     "NPR",
-     "WSJ"
-    ],
-    "lean": "LCR",
-    "sites": 1,
-    "wiki": false
-   }
-  ],
-  "business": [
-   {
-    "title": "India, EU sign 'mother of all deals'; 93% exports to get duty-free access",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU0MyNGdFWFlqaEZRX0tfTUtzSGg3aUpOcm1Ib0hNV2lKUDd3aVZBV1BqcGNwM0taSlFneGhRWnAzaDNjNndWckgwV2VsbmIyaE0xa3J0amptbjZfRDZPY19kcnY5bFJiZFhfNHlOZWR3LW1LdTFwU3E0UGw4ZGhQTHhYTE1HX29VeEI4QUk2N2FJZWJweU9HdEtvcERTWFEtYU51djNkenRnWndoeWJOMjN4WW16YzlkaHJuY0lCcERuMUozTTduM0xNMGxHaVRCTXZWbGhlalczSHPSAeABQVVfeXFMUEhQVmtqbmtid3Q3QUZWV21XQVNNVTRkTmVTYU9oQ0dDQ3IyUjkxR09hUkxkZ3NxSDdwdmZtUjBkZ1lZaWxyLTE1QXRKMk9KZDk4VnY5T0luSi1udWFJWk1HVEE0a0UxRElsb251VnRESktQdU9wOUE0dElCejJFRF9LRlZDSU5BUWZheG5wOW1jYU9Hcm80UjFoeTBCZHc1U3JOMFUzX19uVjB0UkE2M2pPalg0SUVkWGtKdG1hczlhR1c1bEVNVzZKZWQwclRsaVhrY0VlOE82QzRjam1lcGw?oc=5",
-    "source": "Business Standard",
-    "date": "16 Dec",
-    "outlets": 8,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "BBC"
-    ],
-    "lean": "LCR",
-    "sites": 32,
-    "wiki": false
-   },
-   {
-    "title": "Sensex today | Stock Market Live Updates: Sensex down 158 pts, Nifty down 70 pts in early trade",
-    "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
-    "source": "Hindu BusinessLine",
-    "date": "17 Dec",
-    "outlets": 4,
-    "also": [
-     "Business Standard",
-     "Mint",
-     "NDTV"
-    ],
-    "lean": "LR",
-    "sites": 29,
-    "wiki": false
-   },
-   {
-    "title": "Cheers or fears? Carlsberg's ₹3,673 cr IPO is here",
-    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/beer-major-carlsberg-india-ipo-opens-today-should-you-apply-check-price-band-business-overview-and-brokerage-reviews/articleshow/136806883.cms",
+    "title": "BSE asks Adani: What's cooking with IndiGo?",
+    "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/bse-seeks-clarification-from-adani-enterprises-over-report-on-airline-venture-with-indigo-co-founder-rakesh-gangwal/articleshow/136841244.cms",
     "source": "Economic Times",
-    "date": "17 Dec",
+    "date": "18 Dec",
     "outlets": 4,
     "also": [
-     "Business Standard",
+     "Mint",
      "Reuters",
      "The Hindu"
     ],
-    "lean": "LCR",
-    "sites": 1,
+    "lean": "LC",
+    "sites": 0,
+    "wiki": false
+   },
+   {
+    "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+    "source": "Reuters India Business",
+    "date": "17 Dec",
+    "outlets": 2,
+    "also": [
+     "The Hindu"
+    ],
+    "lean": "LC",
+    "sites": 11,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "India-EU FTA signed: What India gains, and the one major concern",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTUyS3JxOGJ6QzN0WkVsVmdwNkMwazBPN2FQYV9LRFNMcWZidWxqQTJ0a21YcUhzS01jWVpTeUdPZ21rSzRxbDA2QTJYWFQ0YjBBM3pacGpIeXBqQW9LOXc4d0tTY280ZktzOVdpcG4zTFMzSG16V2RQMkpGektNTXIyVjU4SGVxaU94azNXaktycGJ5MFptdW9wYUhMZnJ0bnBtQnB0aXhlb2VLVDRnbjV1ZDVPcUxtWnBzbmhnRTBPM0dCdWdB0gHOAUFVX3lxTE9mMm9IVG9VLWJHQTR3eHA4V2NxelR6ZFNPblNuRm1XQXZselNZUU5IbTE3UG5DQ1VDN0NZMC1UUTNMTXQ4N21aUUxvdGF0SXFhSnN6Y19TT0dvcWpTNUI2ck9faUNxMzJOdlU2b3NQaUZxWU5oMHhvZktsSXVnZE93S0xKSTZvZ3F0Q0pwOWRIRjFUWmZKdEZRR3dUeUpEUUdCYUtiZzNCaTdBejRnWmVLZXhfbGVBMUNhWUI1UG9WVm1ROXdOd3N0R1FmdUJn?oc=5",
+   "title": "5 highlights from the G20 Summit in Miami, from AI to no mention of climate change",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTh1alJQZkRhd2M2OS1TQU96RWlobFZTdVdyNTVjODl3RkdiWHdnRGYxQjd0NGdjMEcwLWZrTEU0ZzVjZm1rV3FyS1Qwd1NMak95RG1SYnFXa1hYZk55OHBVN29ReXVzakJRUlpkXzl2S0VweVlwYWRVNXFPZVlNVy1jOENIaExqUENkY1dhcXlmNko2QnNhRm93QUdtaTg3LUV6aTZPejhLUmJ5Zm5tRVZfY0tVVFhj0gG_AUFVX3lxTFBFb0ZEZ0lZVWJKMHNWYzh1VjdNQmFZZTJsNWk2Tm40aHRoNU5qUW1UMUFNX2JsanlOb0tPaU5EOHBCVXhtSWJ1WldaQjFaMGoycDVleVN3dHM3bE13aVE0UWpoNk9HV1NITml6QzRGWkVZcmZiR1J3czZHOEdKOE9YdU9fRXp5cko5WDZyaDdjZFU1ZWhyT1pRb0VOdDBGZ2dvdkE4S3pVcXBPTThiUUJrdVFQUjNUek95U2FPMnRR?oc=5",
    "source": "Indian Express Explained",
-   "date": "16 Dec"
+   "date": "17 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Want to exit your life insurance policy? Assignment may work out better than surrendering it",
-    "url": "https://www.livemint.com/money/personal-finance/life-insurance-policy-assignment-surrender-value-third-party-buyers-11797486447270.html",
+    "title": "Himachal announces 15% additional arrears for Class-I, II pensioners, release of pending gratuity for Class-III retirees",
+    "url": "https://www.livemint.com/money/himachal-pradesh-announces-15-pc-additional-arrears-class-i-ii-pensioners-to-release-pending-gratuity-class-iii-retirees-11797560445058.html",
     "source": "Mint Money",
-    "date": "17 Dec"
+    "date": "18 Dec"
    },
    {
-    "title": "Gold prices today, 17 Dec: Check retail rates of 24K, 22K gold in Bengal—How much you pay in Kolkata, Howrah, Hubballi",
-    "url": "https://www.livemint.com/money/gold-prices-today-17-dec-check-retail-rates-of-24k-22k-gold-in-bengal-how-much-you-pay-in-kolkata-howrah-hubballi-11797483453711.html",
+    "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
+    "url": "https://www.livemint.com/money/personal-finance/nri-woman-gets-10-53-lakh-tax-relief-under-section-54-despite-not-filing-itr-why-itat-jaipur-ruled-in-her-favour-11797571899211.html",
     "source": "Mint Money",
-    "date": "17 Dec"
+    "date": "18 Dec"
    }
   ],
   "PRD": [
@@ -192,18 +187,6 @@
     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
     "source": "One Useful Thing",
     "date": "9 Nov"
-   },
-   {
-    "title": "Parity of permutations, impossible puzzles and the magical determinant",
-    "url": "https://www.youtube.com/watch?v=rUiulWItECQ",
-    "source": "3Blue1Brown",
-    "date": "11 Apr"
-   },
-   {
-    "title": "I Built an Original One-Glance Proof from Dice",
-    "url": "https://www.youtube.com/watch?v=8q95eiq-y-Q",
-    "source": "3Blue1Brown",
-    "date": "11 Oct"
    }
   ],
   "FINAL": [
@@ -222,12 +205,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 18,
-  "matched": 1,
+  "wiki_items": 23,
+  "matched": 2,
   "total": 9,
   "by_section": {
    "india": "1/3",
-   "world": "0/3",
+   "world": "1/3",
    "business": "0/3"
   },
   "note": "",
@@ -266,14 +249,14 @@
    "Indian Express Explained (via gnews):2",
    "Mint Money:2",
    "Lenny's Newsletter:2",
-   "Exponent:0",
    "One Useful Thing:2",
-   "3Blue1Brown:2",
-   "Andrej Karpathy:2",
    "One Useful Thing:2"
   ],
   "feeds_failed": [
    "CA Rachana Ranade: HTTPError",
+   "Exponent: HTTPError",
+   "3Blue1Brown: HTTPError",
+   "Andrej Karpathy: HTTPError",
    "Vinh Giang: HTTPError"
   ],
   "notes": []
