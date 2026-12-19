@@ -1,164 +1,166 @@
 {
- "updated": "2026-12-18T06:56+00:00",
+ "updated": "2026-12-19T06:42+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "India mine blast toll rises to 36 as search for missing workers continues",
-    "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "18 Dec",
-    "outlets": 6,
+    "title": "West Bengal mine blast: Rescuers reach areas where 20 workers may be trapped; 34 of 42 bodies recovered",
+    "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
+    "source": "The Hindu",
+    "date": "19 Dec",
+    "outlets": 5,
     "also": [
-     "Al Jazeera",
-     "Economic Times",
-     "NDTV"
+     "BBC",
+     "Business Standard",
+     "Hindustan Times"
     ],
-    "lean": "LC",
-    "sites": 22,
+    "lean": "LCR",
+    "sites": 36,
     "wiki": true
    },
    {
-    "title": "6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On",
-    "url": "https://www.ndtv.com/india-news/guru-randhawa-6-bullets-fired-at-singers-ancestral-home-in-punjabs-gurdaspur-probe-on-12481226#publisher=newsstand",
-    "source": "NDTV",
-    "date": "18 Dec",
-    "outlets": 3,
+    "title": "Minor among two held for Punjab Congress leader Kamal Kishore Sharma’s murder",
+    "url": "https://www.hindustantimes.com/india-news/minor-among-two-shooters-held-for-punjab-congress-leader-kamal-kishore-sharma-murder-chandigarh-101797659805230.html",
+    "source": "Hindustan Times",
+    "date": "19 Dec",
+    "outlets": 4,
     "also": [
-     "The Hindu",
-     "Times of India"
+     "AP",
+     "NDTV",
+     "The Hindu"
     ],
     "lean": "LC",
-    "sites": 9,
+    "sites": 23,
     "wiki": false
    },
    {
-    "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
-    "source": "Reuters India",
-    "date": "17 Dec",
-    "outlets": 2,
+    "title": "Canadian opposition leaders question $250 billion investment commitment under India deal",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcUhEYWgzdUUtbXBvT1BNZ09Tc2RqaU0tektUNFVHa3Jfa21EWU1EUDVLdVFkd0ZjeEpNeTlwVXVJMmY0NDVuUnJZbEVOU2xaVEF2TDZYTjdFeGdTTjB4bUQ4MzJPbG9sUlJtLXdzV0Y1SzlHMXhFR1ZzMXFVN2QtLXBaQVZCR0tnVmtkN2htTUJ6WXlBSHlGNGtIV0NkVmFZNFF1b2stcjNRYk1rVUc2NlBva1Y4eFBERGUxdVp2bjdSU1k3SlY4TGlWLTR5bWxPdDJXVy1vRHV4cGwxQTM2WHJ30gHoAUFVX3lxTFBDLW5xNXdGTUVfRDBEQkpiNTdTRkFFSG1sZzZzOGh1YlBVMDl0T3B5NXlQa0ZkQlhqZXZZSVNISllNV3JZXy1uT0l3UmhTZVppMGQzNEtiek9mR2QzTkx2MzhhYmpYakdNR2lqeVUtdDgxaTBFeUJCMEs2d2d2YmpjLU1FU1FRZmdRSVdTaFFzUFhsYlFSb0RTTTV1RGE0ek90X1NNZnR2aDlTQXVlNzB6RDJ2N3lJWDRXWGNra1FLUnNpVjB0d3RGSWJOMkhxTXpLUlFaRF9sc0ZZcWEtM2NGazkwNjR0Zkg?oc=5",
+    "source": "Indian Express",
+    "date": "19 Dec",
+    "outlets": 3,
     "also": [
-     "WSJ"
+     "Business Standard",
+     "Reuters"
     ],
-    "lean": "CR",
-    "sites": 18,
+    "lean": "LCR",
+    "sites": 7,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-    "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-    "source": "NPR",
-    "date": "17 Dec",
-    "outlets": 5,
+    "title": "India coal mine rescue resumes despite deadly gases, death toll hits 42",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+    "source": "Reuters World",
+    "date": "18 Dec",
+    "outlets": 4,
+    "also": [
+     "AP",
+     "Al Jazeera",
+     "Business Standard"
+    ],
+    "lean": "LCR",
+    "sites": 20,
+    "wiki": true
+   },
+   {
+    "title": "What Is the House of Lords and What Does It Do?",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzlpTjUxRXltbnRNVFZZN3BnNS16M1ZKM3BiQlJTR3YtOWhOdGM4UkxQTDFvaXJyeDFyekZoYnkzc0NCWHpqQTdPcUlYN21EWVdqRk1EU0c2cUJOblhHM3pPUHo1Y0dZdVNRendEcW1KeGZaZUVfam5jUU9ZTWIxSm45R3VOYW1EVDB5Vw?oc=5",
+    "source": "WSJ",
+    "date": "18 Dec",
+    "outlets": 4,
     "also": [
      "AP",
      "BBC",
-     "The Guardian"
+     "NPR"
     ],
     "lean": "LCR",
-    "sites": 96,
+    "sites": 74,
     "wiki": false
    },
    {
-    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "17 Dec",
-    "outlets": 7,
-    "also": [
-     "AP",
-     "Mint",
-     "Reuters"
-    ],
-    "lean": "LCR",
-    "sites": 10,
-    "wiki": false
-   },
-   {
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+    "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+    "source": "DW",
     "date": "18 Dec",
-    "outlets": 6,
+    "outlets": 4,
     "also": [
      "AP",
-     "DW",
+     "BBC",
      "NPR"
     ],
     "lean": "LC",
-    "sites": 29,
-    "wiki": true
+    "sites": 27,
+    "wiki": false
    }
   ],
   "business": [
    {
-    "title": "India's Tata Motors PV to raise vehicle prices next year as input costs rise",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVVhbnpxb0k2RnZwVlRLbzI0TG5EOS13ZmxCdS1rbHBKMGg4MmpEUEYyZnRmQUVPYXBRQmw3SS1iTzluMGgtVkduXzgteGNjTVZOQy1GLWo3azQ1UjB0QXJ4d21VOFVKRVBaUUFwdWl3ajBZOXd0M0pYb0FTQ1JzcWpONkNKMTc4NVdoOXdveXQ0RHVxZ2VkRmtURWlTU09ocGJXRXVRVklPb2ZpUFpiVkNLblFPdw?oc=5",
-    "source": "Reuters India Business",
-    "date": "17 Dec",
+    "title": "Patanjali Foods to revisit terms of ₹965-cr worth share buyback plan due to fall in share price",
+    "url": "https://www.thehindubusinessline.com/markets/patanjali-foods-to-revisit-terms-of-965-cr-worth-share-buyback-plan-due-to-fall-in-share-price/article71834263.ece",
+    "source": "Hindu BusinessLine",
+    "date": "19 Dec",
+    "outlets": 3,
+    "also": [
+     "Reuters",
+     "WSJ"
+    ],
+    "lean": "LCR",
+    "sites": 8,
+    "wiki": false
+   },
+   {
+    "title": "Carnival Sales Rise on Cruise Demand",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG9xWlJpaDlkX1lfUW5ZZlNsSHpQd3RuRVNicmpTSGNFQ2hxcXNKWWp6YnRvS2JvbFFTM1BCZUtCOGFuWWlkdXJnelN2MF9XbTZETlZmdG9Xd1BPY0NsLWgxaGdibkRGQWc5aEJnYTJPRDYzaXB2aHBTYmVwVTF2NC1yOGw3NC1ZdktZ?oc=5",
+    "source": "WSJ Business",
+    "date": "18 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
      "The Hindu"
     ],
-    "lean": "LCR",
-    "sites": 27,
+    "lean": "LR",
+    "sites": 28,
     "wiki": false
    },
    {
-    "title": "BSE asks Adani: What's cooking with IndiGo?",
-    "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/bse-seeks-clarification-from-adani-enterprises-over-report-on-airline-venture-with-indigo-co-founder-rakesh-gangwal/articleshow/136841244.cms",
-    "source": "Economic Times",
-    "date": "18 Dec",
-    "outlets": 4,
-    "also": [
-     "Mint",
-     "Reuters",
-     "The Hindu"
-    ],
-    "lean": "LC",
-    "sites": 0,
-    "wiki": false
-   },
-   {
-    "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-    "source": "Reuters India Business",
+    "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+    "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "source": "The Guardian Business",
     "date": "17 Dec",
-    "outlets": 2,
+    "outlets": 3,
     "also": [
-     "The Hindu"
+     "BBC",
+     "NPR"
     ],
     "lean": "LC",
-    "sites": 11,
+    "sites": 38,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "5 highlights from the G20 Summit in Miami, from AI to no mention of climate change",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTh1alJQZkRhd2M2OS1TQU96RWlobFZTdVdyNTVjODl3RkdiWHdnRGYxQjd0NGdjMEcwLWZrTEU0ZzVjZm1rV3FyS1Qwd1NMak95RG1SYnFXa1hYZk55OHBVN29ReXVzakJRUlpkXzl2S0VweVlwYWRVNXFPZVlNVy1jOENIaExqUENkY1dhcXlmNko2QnNhRm93QUdtaTg3LUV6aTZPejhLUmJ5Zm5tRVZfY0tVVFhj0gG_AUFVX3lxTFBFb0ZEZ0lZVWJKMHNWYzh1VjdNQmFZZTJsNWk2Tm40aHRoNU5qUW1UMUFNX2JsanlOb0tPaU5EOHBCVXhtSWJ1WldaQjFaMGoycDVleVN3dHM3bE13aVE0UWpoNk9HV1NITml6QzRGWkVZcmZiR1J3czZHOEdKOE9YdU9fRXp5cko5WDZyaDdjZFU1ZWhyT1pRb0VOdDBGZ2dvdkE4S3pVcXBPTThiUUJrdVFQUjNUek95U2FPMnRR?oc=5",
+   "title": "Explained: Why getting end-of-life vehicles off road in Delhi matters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUJxNkIxYWhUeU5DcWpsY0FLT1ZDY2VkX2RDQ2tCUTlwWlFMWkdmN3V5MEdNRjM2S3p1WWNybUNDUkNvMW80VHdDVFR4TThrR3l6Z3Z6aDF3cEQ5QUdDR3d4dGFadEc1WkVlYlczRGRvTHFmQmZCU3ppVFJLeE5OT3FTd0otbEFGbVFhRXNuQ0ptblh4X1hVZW9zdEE1X1VGRXFDenM3M3diQ21NWmd6cmVYZlVPTEsyZlZHaWozRdIBxgFBVV95cUxPUEJGNi03YTZOTGlvOEs5aEFGSFJ1UjBaQXM3QmNUeElVSGhRY0FLLUZ4SS1rQ3VuUVItTWpsdE5hRExjS0Q3ZnRVNk5hTjVnYWNPdWY1ZlJxalpNNXFhblp3cTlyNTlvOHZFeXJHcW5KenBtXzNJX21GbDhpR0Q0ZU4yVVRmMmFOel9kbi1ZV3pvbUNVa1J2SWZWZFhoM253d25NQ213OVZOaU1JUl9JTzhvOXpCUmVUdGY1ZHgxVnE1THdWdEE?oc=5",
    "source": "Indian Express Explained",
-   "date": "17 Dec"
+   "date": "19 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Himachal announces 15% additional arrears for Class-I, II pensioners, release of pending gratuity for Class-III retirees",
-    "url": "https://www.livemint.com/money/himachal-pradesh-announces-15-pc-additional-arrears-class-i-ii-pensioners-to-release-pending-gratuity-class-iii-retirees-11797560445058.html",
+    "title": "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
+    "url": "https://www.livemint.com/money/personal-finance/you-pay-3-gst-face-buy-sell-price-gap-and-have-no-sebi-protection-is-buying-digital-gold-via-upi-really-worth-it-11797660064203.html",
     "source": "Mint Money",
-    "date": "18 Dec"
+    "date": "19 Dec"
    },
    {
-    "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
-    "url": "https://www.livemint.com/money/personal-finance/nri-woman-gets-10-53-lakh-tax-relief-under-section-54-despite-not-filing-itr-why-itat-jaipur-ruled-in-her-favour-11797571899211.html",
+    "title": "Homecooked meals: Veg and non-veg thalis now cost 11% more as price of onions, rice and pulses push food expenses higher",
+    "url": "https://www.livemint.com/money/homecooked-meals-veg-and-non-veg-thalis-now-cost-11-more-as-price-of-onions-rice-and-pulses-push-food-expenses-higher-11797653567796.html",
     "source": "Mint Money",
-    "date": "18 Dec"
+    "date": "19 Dec"
    }
   ],
   "PRD": [
@@ -205,7 +207,7 @@
   ]
  },
  "audit": {
-  "wiki_items": 23,
+  "wiki_items": 10,
   "matched": 2,
   "total": 9,
   "by_section": {
@@ -227,7 +229,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:12",
+   "DW:11",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
