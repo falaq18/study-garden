@@ -1,82 +1,83 @@
 {
- "updated": "2026-12-19T06:42+00:00",
+ "updated": "2026-12-20T06:51+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "West Bengal mine blast: Rescuers reach areas where 20 workers may be trapped; 34 of 42 bodies recovered",
-    "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
+    "title": "All-party meeting: Congress seeks special discussion on tribal rights, Chhattisgarh situation",
+    "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
     "source": "The Hindu",
-    "date": "19 Dec",
+    "date": "20 Dec",
     "outlets": 5,
     "also": [
-     "BBC",
-     "Business Standard",
-     "Hindustan Times"
+     "Economic Times",
+     "Indian Express",
+     "ThePrint"
     ],
     "lean": "LCR",
-    "sites": 36,
-    "wiki": true
-   },
-   {
-    "title": "Minor among two held for Punjab Congress leader Kamal Kishore Sharma’s murder",
-    "url": "https://www.hindustantimes.com/india-news/minor-among-two-shooters-held-for-punjab-congress-leader-kamal-kishore-sharma-murder-chandigarh-101797659805230.html",
-    "source": "Hindustan Times",
-    "date": "19 Dec",
-    "outlets": 4,
-    "also": [
-     "AP",
-     "NDTV",
-     "The Hindu"
-    ],
-    "lean": "LC",
-    "sites": 23,
+    "sites": 13,
     "wiki": false
    },
    {
-    "title": "Canadian opposition leaders question $250 billion investment commitment under India deal",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcUhEYWgzdUUtbXBvT1BNZ09Tc2RqaU0tektUNFVHa3Jfa21EWU1EUDVLdVFkd0ZjeEpNeTlwVXVJMmY0NDVuUnJZbEVOU2xaVEF2TDZYTjdFeGdTTjB4bUQ4MzJPbG9sUlJtLXdzV0Y1SzlHMXhFR1ZzMXFVN2QtLXBaQVZCR0tnVmtkN2htTUJ6WXlBSHlGNGtIV0NkVmFZNFF1b2stcjNRYk1rVUc2NlBva1Y4eFBERGUxdVp2bjdSU1k3SlY4TGlWLTR5bWxPdDJXVy1vRHV4cGwxQTM2WHJ30gHoAUFVX3lxTFBDLW5xNXdGTUVfRDBEQkpiNTdTRkFFSG1sZzZzOGh1YlBVMDl0T3B5NXlQa0ZkQlhqZXZZSVNISllNV3JZXy1uT0l3UmhTZVppMGQzNEtiek9mR2QzTkx2MzhhYmpYakdNR2lqeVUtdDgxaTBFeUJCMEs2d2d2YmpjLU1FU1FRZmdRSVdTaFFzUFhsYlFSb0RTTTV1RGE0ek90X1NNZnR2aDlTQXVlNzB6RDJ2N3lJWDRXWGNra1FLUnNpVjB0d3RGSWJOMkhxTXpLUlFaRF9sc0ZZcWEtM2NGazkwNjR0Zkg?oc=5",
-    "source": "Indian Express",
-    "date": "19 Dec",
-    "outlets": 3,
+    "title": "India mine blast toll rises to 42 as search for missing workers continues",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "18 Dec",
+    "outlets": 5,
     "also": [
-     "Business Standard",
+     "Economic Times",
+     "NDTV",
      "Reuters"
     ],
-    "lean": "LCR",
-    "sites": 7,
+    "lean": "LC",
+    "sites": 33,
+    "wiki": false
+   },
+   {
+    "title": "9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
+    "url": "https://www.ndtv.com/india-news/surat-factory-fire-9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321#publisher=newsstand",
+    "source": "NDTV",
+    "date": "20 Dec",
+    "outlets": 5,
+    "also": [
+     "Economic Times",
+     "Hindustan Times",
+     "Reuters"
+    ],
+    "lean": "LC",
+    "sites": 8,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "India coal mine rescue resumes despite deadly gases, death toll hits 42",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
-    "source": "Reuters World",
-    "date": "18 Dec",
-    "outlets": 4,
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "source": "NPR",
+    "date": "20 Dec",
+    "outlets": 7,
     "also": [
      "AP",
      "Al Jazeera",
-     "Business Standard"
+     "BBC"
     ],
-    "lean": "LCR",
-    "sites": 20,
+    "lean": "LC",
+    "sites": 11,
     "wiki": true
    },
    {
-    "title": "What Is the House of Lords and What Does It Do?",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzlpTjUxRXltbnRNVFZZN3BnNS16M1ZKM3BiQlJTR3YtOWhOdGM4UkxQTDFvaXJyeDFyekZoYnkzc0NCWHpqQTdPcUlYN21EWVdqRk1EU0c2cUJOblhHM3pPUHo1Y0dZdVNRendEcW1KeGZaZUVfam5jUU9ZTWIxSm45R3VOYW1EVDB5Vw?oc=5",
+    "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5",
     "source": "WSJ",
-    "date": "18 Dec",
+    "date": "19 Dec",
     "outlets": 4,
     "also": [
-     "AP",
-     "BBC",
-     "NPR"
+     "Al Jazeera",
+     "The Hindu",
+     "Times of India"
     ],
     "lean": "LCR",
-    "sites": 74,
+    "sites": 45,
     "wiki": false
    },
    {
@@ -84,66 +85,66 @@
     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
     "source": "DW",
     "date": "18 Dec",
-    "outlets": 4,
+    "outlets": 6,
     "also": [
-     "AP",
      "BBC",
+     "NDTV",
      "NPR"
     ],
     "lean": "LC",
-    "sites": 27,
+    "sites": 20,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Patanjali Foods to revisit terms of ₹965-cr worth share buyback plan due to fall in share price",
-    "url": "https://www.thehindubusinessline.com/markets/patanjali-foods-to-revisit-terms-of-965-cr-worth-share-buyback-plan-due-to-fall-in-share-price/article71834263.ece",
-    "source": "Hindu BusinessLine",
-    "date": "19 Dec",
-    "outlets": 3,
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "date": "18 Dec",
+    "outlets": 4,
     "also": [
-     "Reuters",
-     "WSJ"
+     "Al Jazeera",
+     "Indian Express",
+     "Reuters"
     ],
-    "lean": "LCR",
-    "sites": 8,
+    "lean": "LC",
+    "sites": 32,
     "wiki": false
    },
    {
-    "title": "Carnival Sales Rise on Cruise Demand",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG9xWlJpaDlkX1lfUW5ZZlNsSHpQd3RuRVNicmpTSGNFQ2hxcXNKWWp6YnRvS2JvbFFTM1BCZUtCOGFuWWlkdXJnelN2MF9XbTZETlZmdG9Xd1BPY0NsLWgxaGdibkRGQWc5aEJnYTJPRDYzaXB2aHBTYmVwVTF2NC1yOGw3NC1ZdktZ?oc=5",
-    "source": "WSJ Business",
-    "date": "18 Dec",
+    "title": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
+    "url": "https://www.thehindubusinessline.com/news/world/strait-of-hormuz-energy-flows-restored-to-80-only-iranian-oil-blocked-from-leaving-middle-east-marco-rubio/article71837452.ece",
+    "source": "Hindu BusinessLine",
+    "date": "20 Dec",
     "outlets": 3,
     "also": [
      "Business Standard",
-     "The Hindu"
+     "Economic Times"
     ],
     "lean": "LR",
-    "sites": 28,
+    "sites": 6,
     "wiki": false
    },
    {
-    "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-    "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-    "source": "The Guardian Business",
-    "date": "17 Dec",
-    "outlets": 3,
+    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+    "source": "Reuters Business",
+    "date": "19 Dec",
+    "outlets": 2,
     "also": [
-     "BBC",
-     "NPR"
+     "The Hindu"
     ],
     "lean": "LC",
-    "sites": 38,
+    "sites": 8,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Explained: Why getting end-of-life vehicles off road in Delhi matters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUJxNkIxYWhUeU5DcWpsY0FLT1ZDY2VkX2RDQ2tCUTlwWlFMWkdmN3V5MEdNRjM2S3p1WWNybUNDUkNvMW80VHdDVFR4TThrR3l6Z3Z6aDF3cEQ5QUdDR3d4dGFadEc1WkVlYlczRGRvTHFmQmZCU3ppVFJLeE5OT3FTd0otbEFGbVFhRXNuQ0ptblh4X1hVZW9zdEE1X1VGRXFDenM3M3diQ21NWmd6cmVYZlVPTEsyZlZHaWozRdIBxgFBVV95cUxPUEJGNi03YTZOTGlvOEs5aEFGSFJ1UjBaQXM3QmNUeElVSGhRY0FLLUZ4SS1rQ3VuUVItTWpsdE5hRExjS0Q3ZnRVNk5hTjVnYWNPdWY1ZlJxalpNNXFhblp3cTlyNTlvOHZFeXJHcW5KenBtXzNJX21GbDhpR0Q0ZU4yVVRmMmFOel9kbi1ZV3pvbUNVa1J2SWZWZFhoM253d25NQ213OVZOaU1JUl9JTzhvOXpCUmVUdGY1ZHgxVnE1THdWdEE?oc=5",
+   "title": "Age restrictions, end to endless scrolling: India’s plan to redesign social media for children",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOC1OdjNqN3J0WnRydWdaR0ExOENacU04TjRFc2RMNGFVSzNVT2VybHRKSGIwVVFCWFZlZGNtZ0V3ZnpiMm5uNF9nRUhGX3RQcFZ6SW1fQ2xfMkRfYUdTSndDWEU4VzhMSXFjTzlNQUt3UEoxVWFSbTlLYmRNWHhOdkN2ZE1fX3F3YkVLa1pFeGVybFdjNWRoNzNYVnlOWFVkTWR2SUZ3cDZLMElVWTJQb2ZGajY3WGZ5YkJGZEgwNG4zcFVLR1pDWlUteGJHZ9IB1AFBVV95cUxPMGQ4X0lhamt6TjFjYTBHX3ZGUFBnTUhIaVVvSk5FYjJreUVIb1NDWlJuRTdMSFktMWo1X2VCZzIwQUpSUGhFakxqaTVqV1Q5bjVOSUc5ZTdpeTZ2Nlp5OGhWeXpteXRrdkxFQnE3Q2VpWHh4WGNsTTBDZl82bVVVWGNyUFdqX1U4d0ctMHF5WUEyNlhMOGVIMk41bENsWWM5eXlFcXBac3Z6eGowSTB4Sm9Sclk5eWw3aGlSblNuR3BXdHVJWmVNZzYxYnJlbWpMZTVZMQ?oc=5",
    "source": "Indian Express Explained",
    "date": "19 Dec"
   }
@@ -151,28 +152,28 @@
  "courses": {
   "FIN": [
    {
-    "title": "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
-    "url": "https://www.livemint.com/money/personal-finance/you-pay-3-gst-face-buy-sell-price-gap-and-have-no-sebi-protection-is-buying-digital-gold-via-upi-really-worth-it-11797660064203.html",
+    "title": "New NFO alert! Bandhan MF announces Bandhan Nifty India Defence Index Fund—Offer period, minimum investment, benchmark",
+    "url": "https://www.livemint.com/money/new-nfo-alert-bandhan-mf-nifty-india-defence-index-fund-offer-period-minimum-investment-benchmark-risk-market-returns-11797743119616.html",
     "source": "Mint Money",
-    "date": "19 Dec"
+    "date": "20 Dec"
    },
    {
-    "title": "Homecooked meals: Veg and non-veg thalis now cost 11% more as price of onions, rice and pulses push food expenses higher",
-    "url": "https://www.livemint.com/money/homecooked-meals-veg-and-non-veg-thalis-now-cost-11-more-as-price-of-onions-rice-and-pulses-push-food-expenses-higher-11797653567796.html",
+    "title": "Direct tax collections in FY27: Net receipts climb 12.16% to ₹19.07 lakh crore, while refunds surge 23.8%",
+    "url": "https://www.livemint.com/money/personal-finance/direct-tax-collections-in-fy27-net-receipts-climb-12-16-to-19-07-lakh-crore-while-refunds-surge-238-11797741521888.html",
     "source": "Mint Money",
-    "date": "19 Dec"
+    "date": "20 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "I want your feedback",
-    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
     "source": "Lenny's Newsletter",
-    "date": "15 Dec"
+    "date": "19 Dec"
    },
    {
-    "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-    "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+    "title": "I want your feedback",
+    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
     "source": "Lenny's Newsletter",
     "date": "15 Dec"
    }
@@ -208,10 +209,10 @@
  },
  "audit": {
   "wiki_items": 10,
-  "matched": 2,
+  "matched": 1,
   "total": 9,
   "by_section": {
-   "india": "1/3",
+   "india": "0/3",
    "world": "1/3",
    "business": "0/3"
   },
@@ -229,7 +230,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:11",
+   "DW:13",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
