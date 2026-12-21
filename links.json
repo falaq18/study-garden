@@ -1,167 +1,164 @@
 {
- "updated": "2026-12-20T06:51+00:00",
+ "updated": "2026-12-21T07:37+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "All-party meeting: Congress seeks special discussion on tribal rights, Chhattisgarh situation",
-    "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
-    "source": "The Hindu",
-    "date": "20 Dec",
-    "outlets": 5,
+    "title": "OpenAI agents held a ‘wedding’ and had a ‘daughter’. Here’s what makes this concerning",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlhMN2dhRkxMVWJzWHdXZFAtaG1ndWNna2tFTG5HdmtOQTVwaUlxa0FKdXdRTzhyZUdDUWtRcEhRakZuSmttbVc2WF9XUjRWc005WkJhV3U0a0tJT1phSlVYXzhfd2F4cElPWV9ZNXM4VGgwMG83T2k0UkxiMnIzUnI1dnVBdmJrU0MyNFFzNV80WHRrVWpZQlFCTk1wdHlUTnJCc0xHWkxIb2RTVE9LU1dTc3hEQUNs0gG_AUFVX3lxTE1ObW9BWExBaDNrZVRSWGR1UU5pZi0zbURJeklyTmxaUTY1YkpmUldPX29Od195U1VaVjU0elo0Qm03WklJX1FaSlkyVll3WHVlVUVLbUM3elFENC1CTGd4WTBJdlJLYUI5OWZ5SXI3dldFYXh4aWJZdHBTWVY5RmI0WWdVRDRyRnhDVkp6SFNjVi1wN1lkcW05bG9hWVZUSHFvWDF3OGZOUk5oaDBTV2d5aVNlSDh6WUVoQWlVVHF3?oc=5",
+    "source": "Indian Express",
+    "date": "21 Dec",
+    "outlets": 6,
     "also": [
-     "Economic Times",
-     "Indian Express",
-     "ThePrint"
+     "AP",
+     "Al Jazeera",
+     "Business Standard"
     ],
     "lean": "LCR",
-    "sites": 13,
+    "sites": 11,
     "wiki": false
    },
    {
-    "title": "India mine blast toll rises to 42 as search for missing workers continues",
-    "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "18 Dec",
-    "outlets": 5,
-    "also": [
-     "Economic Times",
-     "NDTV",
-     "Reuters"
-    ],
-    "lean": "LC",
-    "sites": 33,
-    "wiki": false
-   },
-   {
-    "title": "9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
-    "url": "https://www.ndtv.com/india-news/surat-factory-fire-9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321#publisher=newsstand",
+    "title": "Drone Attack On 2 Ships Carrying 40 Indian Seafarers, All Safe: Minister",
+    "url": "https://www.ndtv.com/india-news/drone-attack-on-2-ships-carrying-40-indian-seafarers-all-safe-minister-12492656#publisher=newsstand",
     "source": "NDTV",
-    "date": "20 Dec",
+    "date": "21 Dec",
     "outlets": 5,
     "also": [
-     "Economic Times",
      "Hindustan Times",
+     "Indian Express",
      "Reuters"
     ],
     "lean": "LC",
-    "sites": 8,
+    "sites": 7,
+    "wiki": false
+   },
+   {
+    "title": "PM Modi’s ‘Naraz Fufa’ jibe at Opposition ahead of House proceedings",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUEFDWlphNVVURWY5VTdRUzhjbFVKZUlvWEhqaDMwZExWYjdWa3NIQl9HRm1LbkZOMVd5U3J0NDRhOFRNcDJGbEo3QlVnNVFnYzNlcExFTk1oWHRXRm90XzFaMlE1SGpJcnBNOWtpTDJYbjQ1aUwxTkhuTUQ1NEs0bVB2cFoxc2l3aWVFMlZUVUhVM0NrLVRtcjd0RUNqREl0NFE2RUtaWGpiTzNXeEhyOW9oM2JmZ2p3WGFraExwWdIBxgFBVV95cUxQenl6d3Q4TEJMYkx3SjdEaXY1ckI0VnhWQzM5UW5UWDlOd3NidlM0TDk5TTJ5NmhRN1FKTVZyVHFWSzljMzlMb0VyeThqQ19TWElhVFRqNjV1WHFKeGRpZ2NxbWpjcmdVV1BkRExsLUlGTW1IZ3haOGZKQ1ZERmJ5Y3M3SU5lLV8yRV91cVJ4Um03elFYaVZIWmJ3Q0V2YU9vMTdQcUhtU1NDMFFqOUtxUk1jRFNjdDVrb1BOMDRDOXlEREFadVE?oc=5",
+    "source": "Indian Express",
+    "date": "21 Dec",
+    "outlets": 4,
+    "also": [
+     "Hindustan Times",
+     "NDTV",
+     "Times of India"
+    ],
+    "lean": "LC",
+    "sites": 7,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-    "source": "NPR",
-    "date": "20 Dec",
-    "outlets": 7,
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "21 Dec",
+    "outlets": 5,
     "also": [
-     "AP",
-     "Al Jazeera",
-     "BBC"
+     "Mint",
+     "NPR",
+     "Reuters"
     ],
     "lean": "LC",
-    "sites": 11,
-    "wiki": true
+    "sites": 14,
+    "wiki": false
    },
    {
-    "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5",
-    "source": "WSJ",
-    "date": "19 Dec",
-    "outlets": 4,
+    "title": "US Senate passes export-control bill amid Nvidia concerns",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+    "source": "The Guardian",
+    "date": "21 Dec",
+    "outlets": 5,
     "also": [
      "Al Jazeera",
-     "The Hindu",
-     "Times of India"
+     "Business Standard",
+     "Reuters"
     ],
     "lean": "LCR",
-    "sites": 45,
+    "sites": 4,
     "wiki": false
    },
    {
-    "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-    "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
-    "source": "DW",
-    "date": "18 Dec",
-    "outlets": 6,
+    "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+    "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+    "source": "The Hindu World",
+    "date": "21 Dec",
+    "outlets": 3,
     "also": [
-     "BBC",
-     "NDTV",
-     "NPR"
+     "DW",
+     "ThePrint"
     ],
-    "lean": "LC",
-    "sites": 20,
-    "wiki": false
+    "lean": "LCR",
+    "sites": 22,
+    "wiki": true
    }
   ],
   "business": [
    {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "18 Dec",
-    "outlets": 4,
+    "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO",
+    "url": "https://www.thehindu.com/business/pernod-ricard-india-confidentially-files-draft-papers-with-sebi-for-proposed-ipo/article71840270.ece",
+    "source": "The Hindu Business",
+    "date": "21 Dec",
+    "outlets": 3,
     "also": [
-     "Al Jazeera",
-     "Indian Express",
+     "Mint",
      "Reuters"
     ],
     "lean": "LC",
-    "sites": 32,
+    "sites": 8,
     "wiki": false
    },
    {
-    "title": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
-    "url": "https://www.thehindubusinessline.com/news/world/strait-of-hormuz-energy-flows-restored-to-80-only-iranian-oil-blocked-from-leaving-middle-east-marco-rubio/article71837452.ece",
-    "source": "Hindu BusinessLine",
-    "date": "20 Dec",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
-     "Economic Times"
-    ],
-    "lean": "LR",
-    "sites": 6,
-    "wiki": false
-   },
-   {
-    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-    "source": "Reuters Business",
-    "date": "19 Dec",
+    "title": "Rupee trades steady as flow-spurred dollar selling blunts oil worries",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5",
+    "source": "Reuters India Business",
+    "date": "21 Dec",
     "outlets": 2,
     "also": [
      "The Hindu"
     ],
     "lean": "LC",
-    "sites": 8,
+    "sites": 2,
+    "wiki": false
+   },
+   {
+    "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
+    "source": "Reuters India Business",
+    "date": "21 Dec",
+    "outlets": 2,
+    "also": [
+     "The Hindu"
+    ],
+    "lean": "LC",
+    "sites": 10,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Age restrictions, end to endless scrolling: India’s plan to redesign social media for children",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOC1OdjNqN3J0WnRydWdaR0ExOENacU04TjRFc2RMNGFVSzNVT2VybHRKSGIwVVFCWFZlZGNtZ0V3ZnpiMm5uNF9nRUhGX3RQcFZ6SW1fQ2xfMkRfYUdTSndDWEU4VzhMSXFjTzlNQUt3UEoxVWFSbTlLYmRNWHhOdkN2ZE1fX3F3YkVLa1pFeGVybFdjNWRoNzNYVnlOWFVkTWR2SUZ3cDZLMElVWTJQb2ZGajY3WGZ5YkJGZEgwNG4zcFVLR1pDWlUteGJHZ9IB1AFBVV95cUxPMGQ4X0lhamt6TjFjYTBHX3ZGUFBnTUhIaVVvSk5FYjJreUVIb1NDWlJuRTdMSFktMWo1X2VCZzIwQUpSUGhFakxqaTVqV1Q5bjVOSUc5ZTdpeTZ2Nlp5OGhWeXpteXRrdkxFQnE3Q2VpWHh4WGNsTTBDZl82bVVVWGNyUFdqX1U4d0ctMHF5WUEyNlhMOGVIMk41bENsWWM5eXlFcXBac3Z6eGowSTB4Sm9Sclk5eWw3aGlSblNuR3BXdHVJWmVNZzYxYnJlbWpMZTVZMQ?oc=5",
+   "title": "Why India is betting big on pumped storage despite environmental concerns",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVV8yb192c3lxd09hUk1wUUpGY21RSUs4d0h0eTRYcUVNeFZSRU5Fa25OS2s1M3FJbm5wdkFoazh4V3piX1dvQmx5NTNCbzN5RUg0a21UM0x0bU02cjQ4YVRFc2pKa21RaTB5SG5jaFF4d2gza0thX2N1dGkxOEExZmdnbThfS0FOY3RnLVpIeGNXTWdvSVVVRF9NVjRqekdIWDRBUE5ON2tMZlliSDBXZS1BaldIYnljTk1acmNyeDgyXzlzbEMyWWR2dm5KZmEtdll30gHaAUFVX3lxTFBfNHdDWEo1THB2elpHenA2Ylktb0dFTjUxd1FLV1NGNEgtMjBJNUxIVmVObTlWTWN0YVJ1US1JM0JqYV9ZODRSZmtKSkhqUFJ0OWJibXNhLW5wTlRPVFJhVUY2aXZ2bGZrMXIyWHMzYi12YlZnSm50dmNWUUVicmNBZmdCbE5kQ0g1MnJ6MW01YTg4Mnk4Q2VwODMxZS1UQS1qc2kwRVRBdFhVbjBPOTNRMjNYZm1NNFZXWUZ3TFlLdHJVdnMxUnNiX0Nzdm42NVMzdmM4a0NjM0NB?oc=5",
    "source": "Indian Express Explained",
-   "date": "19 Dec"
+   "date": "21 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "New NFO alert! Bandhan MF announces Bandhan Nifty India Defence Index Fund—Offer period, minimum investment, benchmark",
-    "url": "https://www.livemint.com/money/new-nfo-alert-bandhan-mf-nifty-india-defence-index-fund-offer-period-minimum-investment-benchmark-risk-market-returns-11797743119616.html",
+    "title": "Can SIPs make you crorepati? AMFI CEO Venkat Chalasani shares importance of early, and disciplined long-term investing",
+    "url": "https://www.livemint.com/money/personal-finance/can-sips-make-you-crorepati-amfi-ceo-venkat-chalasani-shares-importance-of-early-and-disciplined-long-term-investing-11797836821343.html",
     "source": "Mint Money",
-    "date": "20 Dec"
+    "date": "21 Dec"
    },
    {
-    "title": "Direct tax collections in FY27: Net receipts climb 12.16% to ₹19.07 lakh crore, while refunds surge 23.8%",
-    "url": "https://www.livemint.com/money/personal-finance/direct-tax-collections-in-fy27-net-receipts-climb-12-16-to-19-07-lakh-crore-while-refunds-surge-238-11797741521888.html",
+    "title": "8th Pay Commission: Report due in May, but past timelines show how long implementing CPC recommendations could take…",
+    "url": "https://www.livemint.com/money/8th-pay-commission-report-due-in-may-but-past-timelines-show-how-long-implementing-cpc-recommendations-could-take-11797830550997.html",
     "source": "Mint Money",
-    "date": "20 Dec"
+    "date": "21 Dec"
    }
   ],
   "PRD": [
@@ -190,6 +187,18 @@
     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
     "source": "One Useful Thing",
     "date": "9 Nov"
+   },
+   {
+    "title": "This solution defies* expectations",
+    "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+    "source": "Andrej Karpathy",
+    "date": "16 Dec"
+   },
+   {
+    "title": "16 ants on a circle",
+    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+    "source": "Andrej Karpathy",
+    "date": "11 Dec"
    }
   ],
   "FINAL": [
@@ -208,7 +217,7 @@
   ]
  },
  "audit": {
-  "wiki_items": 10,
+  "wiki_items": 15,
   "matched": 1,
   "total": 9,
   "by_section": {
@@ -230,7 +239,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:13",
+   "DW:12",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
@@ -253,13 +262,13 @@
    "Mint Money:2",
    "Lenny's Newsletter:2",
    "One Useful Thing:2",
+   "Andrej Karpathy:2",
    "One Useful Thing:2"
   ],
   "feeds_failed": [
    "CA Rachana Ranade: HTTPError",
    "Exponent: HTTPError",
    "3Blue1Brown: HTTPError",
-   "Andrej Karpathy: HTTPError",
    "Vinh Giang: HTTPError"
   ],
   "notes": []
