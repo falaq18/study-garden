@@ -1,234 +1,236 @@
 {
- "updated": "2026-12-21T07:37+00:00",
+ "updated": "2026-12-22T07:45+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "OpenAI agents held a ‘wedding’ and had a ‘daughter’. Here’s what makes this concerning",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlhMN2dhRkxMVWJzWHdXZFAtaG1ndWNna2tFTG5HdmtOQTVwaUlxa0FKdXdRTzhyZUdDUWtRcEhRakZuSmttbVc2WF9XUjRWc005WkJhV3U0a0tJT1phSlVYXzhfd2F4cElPWV9ZNXM4VGgwMG83T2k0UkxiMnIzUnI1dnVBdmJrU0MyNFFzNV80WHRrVWpZQlFCTk1wdHlUTnJCc0xHWkxIb2RTVE9LU1dTc3hEQUNs0gG_AUFVX3lxTE1ObW9BWExBaDNrZVRSWGR1UU5pZi0zbURJeklyTmxaUTY1YkpmUldPX29Od195U1VaVjU0elo0Qm03WklJX1FaSlkyVll3WHVlVUVLbUM3elFENC1CTGd4WTBJdlJLYUI5OWZ5SXI3dldFYXh4aWJZdHBTWVY5RmI0WWdVRDRyRnhDVkp6SFNjVi1wN1lkcW05bG9hWVZUSHFvWDF3OGZOUk5oaDBTV2d5aVNlSDh6WUVoQWlVVHF3?oc=5",
-    "source": "Indian Express",
-    "date": "21 Dec",
-    "outlets": 6,
-    "also": [
-     "AP",
-     "Al Jazeera",
-     "Business Standard"
-    ],
-    "lean": "LCR",
-    "sites": 11,
-    "wiki": false
-   },
-   {
-    "title": "Drone Attack On 2 Ships Carrying 40 Indian Seafarers, All Safe: Minister",
-    "url": "https://www.ndtv.com/india-news/drone-attack-on-2-ships-carrying-40-indian-seafarers-all-safe-minister-12492656#publisher=newsstand",
-    "source": "NDTV",
-    "date": "21 Dec",
+    "title": "Cong, SP seat deal done? Akhilesh says 'everything closed' after 2nd meet with Priyanka",
+    "url": "https://timesofindia.indiatimes.com/india/priyanka-gandhi-meets-akhilesh-for-2nd-time-in-two-days-sp-chief-signals-seat-sharing-deal-with-congress-final/articleshow/136940629.cms",
+    "source": "Times of India",
+    "date": "22 Dec",
     "outlets": 5,
     "also": [
+     "Business Standard",
      "Hindustan Times",
-     "Indian Express",
-     "Reuters"
+     "India Today"
     ],
-    "lean": "LC",
-    "sites": 7,
+    "lean": "LCR",
+    "sites": 2,
     "wiki": false
    },
    {
-    "title": "PM Modi’s ‘Naraz Fufa’ jibe at Opposition ahead of House proceedings",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUEFDWlphNVVURWY5VTdRUzhjbFVKZUlvWEhqaDMwZExWYjdWa3NIQl9HRm1LbkZOMVd5U3J0NDRhOFRNcDJGbEo3QlVnNVFnYzNlcExFTk1oWHRXRm90XzFaMlE1SGpJcnBNOWtpTDJYbjQ1aUwxTkhuTUQ1NEs0bVB2cFoxc2l3aWVFMlZUVUhVM0NrLVRtcjd0RUNqREl0NFE2RUtaWGpiTzNXeEhyOW9oM2JmZ2p3WGFraExwWdIBxgFBVV95cUxQenl6d3Q4TEJMYkx3SjdEaXY1ckI0VnhWQzM5UW5UWDlOd3NidlM0TDk5TTJ5NmhRN1FKTVZyVHFWSzljMzlMb0VyeThqQ19TWElhVFRqNjV1WHFKeGRpZ2NxbWpjcmdVV1BkRExsLUlGTW1IZ3haOGZKQ1ZERmJ5Y3M3SU5lLV8yRV91cVJ4Um03elFYaVZIWmJ3Q0V2YU9vMTdQcUhtU1NDMFFqOUtxUk1jRFNjdDVrb1BOMDRDOXlEREFadVE?oc=5",
-    "source": "Indian Express",
-    "date": "21 Dec",
+    "title": "Sheikh Hasina Narrows Exact Window Of Her Bangladesh Return. Dhaka Replies",
+    "url": "https://www.ndtv.com/world-news/sheikh-hasina-narrows-exacts-window-of-her-bangladesh-return-dhaka-replies-12496896#publisher=newsstand",
+    "source": "NDTV",
+    "date": "22 Dec",
     "outlets": 4,
     "also": [
-     "Hindustan Times",
-     "NDTV",
-     "Times of India"
+     "Reuters",
+     "The Hindu",
+     "ThePrint"
     ],
-    "lean": "LC",
-    "sites": 7,
+    "lean": "LCR",
+    "sites": 1,
+    "wiki": false
+   },
+   {
+    "title": "Gold Rate Today, December 22: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+    "url": "https://indianexpress.com/article/india/gold-rate-today-december-22-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11015899/",
+    "source": "Indian Express",
+    "date": "22 Dec",
+    "outlets": 3,
+    "also": [
+     "Reuters",
+     "WSJ"
+    ],
+    "lean": "LCR",
+    "sites": 20,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "21 Dec",
-    "outlets": 5,
+    "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+    "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+    "source": "The Hindu World",
+    "date": "22 Dec",
+    "outlets": 4,
     "also": [
-     "Mint",
-     "NPR",
-     "Reuters"
+     "BBC",
+     "NDTV",
+     "The Guardian"
     ],
     "lean": "LC",
-    "sites": 14,
+    "sites": 22,
     "wiki": false
    },
    {
-    "title": "US Senate passes export-control bill amid Nvidia concerns",
-    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-    "source": "The Guardian",
+    "title": "OpenAI agents planned group wedding after going rogue",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGU5dXlSUVRocnE4SUJPZENTREtQeDFEeTFHM25PeTFFMG8xaEV1M2pvYjVFUkNfYlpYZmhLUHFqdzNoRFZEbVEwLTF4Tl9WeGlWSXl6N0xNeC1kZEQ0bFhIaTFjVXNaSUNGdEI2RmNkRExRaWdYbHJ6Y01SLXRPTDlIVFRFTVctVkRnLWtGaWFlWjc2QnhoWDhidkE0cXFZVS1vM0VaUQ?oc=5",
+    "source": "The Telegraph",
     "date": "21 Dec",
     "outlets": 5,
     "also": [
-     "Al Jazeera",
-     "Business Standard",
-     "Reuters"
+     "AP",
+     "BBC",
+     "NDTV"
     ],
     "lean": "LCR",
-    "sites": 4,
+    "sites": 21,
     "wiki": false
    },
    {
-    "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-    "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-    "source": "The Hindu World",
+    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+    "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+    "source": "NPR",
     "date": "21 Dec",
-    "outlets": 3,
+    "outlets": 4,
     "also": [
-     "DW",
-     "ThePrint"
+     "AP",
+     "Reuters",
+     "The Guardian"
     ],
-    "lean": "LCR",
-    "sites": 22,
-    "wiki": true
+    "lean": "LC",
+    "sites": null,
+    "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO",
-    "url": "https://www.thehindu.com/business/pernod-ricard-india-confidentially-files-draft-papers-with-sebi-for-proposed-ipo/article71840270.ece",
-    "source": "The Hindu Business",
+    "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS2VSamhrLURYTXdPUlB5WmxXalVjYnp6Sm5tOXRLUHBBNkFFUWF6bTJZd2hGdHN4SDQ0SUROeU1xUDFWeGJIRE5RSlRtUk40LXJHd0RqM2RiQ3BnUW9kLWM5N1pPeHUtNmI4eUZMWU5YUENkUjRpZG1PaTRidjhDeUw3MjlJUXVUWDJDbWJUclIyeHpSaTNyaFVrQVNvTkQtd05sQmdBcm56OTZPcERMSVlIUkN1V2V2emZhcmlKMTM5enBHenhOZ2dVTE5QdjRkUk81VEZ4UXdrbGpfQ2ItSHpqdlNTSFQzcmZDRXN4VdIB9AFBVV95cUxNNW43QXZ2NGVzWDV3MEtwUDM3T1R4RG9xSWxKY0xHazBDNlZyclBXWDAtNkRIb1VfZmZLNWN5MUtha1FaMTM0eFFSbFpuOTJELWRaclV5bEdFSGVqXzlwNGI4UFo2YnlsS0FJM2ZxeWQ1YjRwdjRPSlBNOU9XbkJ1X3RvcWMyelVrUlpfWlBzS0tYMFU4QXNYbHVEa05OTHVUOVpwb1dpM1FpZWFvWG10ejk0UUplNFlXbXpMUHNGQ091NnhKUm5pSHpkUVpFdGFGWXM4emxyNmNtTFVrdy01akxrZlpFV3Z6RktkNGJXNk1idHBR?oc=5",
+    "source": "Business Standard",
+    "date": "22 Dec",
+    "outlets": 3,
+    "also": [
+     "Al Jazeera",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Rakesh Gangwal helped build India's IndiGo. Now he may help Adani rival it",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0RjcDhfcGZHUTZXTlM1R0pKNDlacHlNemN5Y3AwOV9qUTlGYXh4V05pSmowT0djQXlCWEsxMGhHeGU2dFVKMGxHZWJWbTdUN1dlNGhDcGN2dWZCUU5Nb0ZWempBRXpzM2trTlB6WDMxTTdMZ21PRGg1RjFhMTlGeFVpXzAtdkNiREZUTl9xUEJoUFJ0TTE1aUNzTGlFOEFUa1czaGRES3JXZjRVNDBuX0k3VHQ1V1puX2dEdA?oc=5",
+    "source": "Reuters India Business",
     "date": "21 Dec",
     "outlets": 3,
     "also": [
-     "Mint",
-     "Reuters"
+     "Business Standard",
+     "The Hindu"
     ],
-    "lean": "LC",
-    "sites": 8,
+    "lean": "LCR",
+    "sites": null,
     "wiki": false
    },
    {
-    "title": "Rupee trades steady as flow-spurred dollar selling blunts oil worries",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5",
-    "source": "Reuters India Business",
+    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+    "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+    "source": "The Guardian Business",
     "date": "21 Dec",
-    "outlets": 2,
+    "outlets": 3,
     "also": [
-     "The Hindu"
+     "BBC",
+     "Hindustan Times"
     ],
     "lean": "LC",
-    "sites": 2,
-    "wiki": false
-   },
-   {
-    "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
-    "source": "Reuters India Business",
-    "date": "21 Dec",
-    "outlets": 2,
-    "also": [
-     "The Hindu"
-    ],
-    "lean": "LC",
-    "sites": 10,
+    "sites": null,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Why India is betting big on pumped storage despite environmental concerns",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVV8yb192c3lxd09hUk1wUUpGY21RSUs4d0h0eTRYcUVNeFZSRU5Fa25OS2s1M3FJbm5wdkFoazh4V3piX1dvQmx5NTNCbzN5RUg0a21UM0x0bU02cjQ4YVRFc2pKa21RaTB5SG5jaFF4d2gza0thX2N1dGkxOEExZmdnbThfS0FOY3RnLVpIeGNXTWdvSVVVRF9NVjRqekdIWDRBUE5ON2tMZlliSDBXZS1BaldIYnljTk1acmNyeDgyXzlzbEMyWWR2dm5KZmEtdll30gHaAUFVX3lxTFBfNHdDWEo1THB2elpHenA2Ylktb0dFTjUxd1FLV1NGNEgtMjBJNUxIVmVObTlWTWN0YVJ1US1JM0JqYV9ZODRSZmtKSkhqUFJ0OWJibXNhLW5wTlRPVFJhVUY2aXZ2bGZrMXIyWHMzYi12YlZnSm50dmNWUUVicmNBZmdCbE5kQ0g1MnJ6MW01YTg4Mnk4Q2VwODMxZS1UQS1qc2kwRVRBdFhVbjBPOTNRMjNYZm1NNFZXWUZ3TFlLdHJVdnMxUnNiX0Nzdm42NVMzdmM4a0NjM0NB?oc=5",
+   "title": "CLAT UG 2027 counselling put on hold: Why candidates have challenged the exam results in court",
+   "url": "https://indianexpress.com/article/explained/explained-law/clat-ug-2027-counselling-on-hold-answer-key-dispute-explained-11016125/",
    "source": "Indian Express Explained",
-   "date": "21 Dec"
+   "date": "22 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Can SIPs make you crorepati? AMFI CEO Venkat Chalasani shares importance of early, and disciplined long-term investing",
-    "url": "https://www.livemint.com/money/personal-finance/can-sips-make-you-crorepati-amfi-ceo-venkat-chalasani-shares-importance-of-early-and-disciplined-long-term-investing-11797836821343.html",
+    "title": "Why Cochin ITAT ruled in favour of lottery sales agent who challenged income tax notice on ₹95.09 lakh from commission",
+    "url": "https://www.livemint.com/money/why-cochin-itat-ruled-in-favour-of-lottery-sales-agent-who-challenged-income-tax-notice-on-rs-95-09-lakh-from-commission-11797921652994.html",
     "source": "Mint Money",
-    "date": "21 Dec"
+    "date": "22 Dec"
    },
    {
-    "title": "8th Pay Commission: Report due in May, but past timelines show how long implementing CPC recommendations could take…",
-    "url": "https://www.livemint.com/money/8th-pay-commission-report-due-in-may-but-past-timelines-show-how-long-implementing-cpc-recommendations-could-take-11797830550997.html",
+    "title": "What 2026 taught investors about risk, returns and staying disciplined",
+    "url": "https://www.livemint.com/money/personal-finance/what-2026-taught-investors-about-risk-returns-and-staying-disciplined-11797913613445.html",
     "source": "Mint Money",
-    "date": "21 Dec"
+    "date": "22 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
     "source": "Lenny's Newsletter",
-    "date": "19 Dec"
+    "date": "21 Dec"
    },
    {
-    "title": "I want your feedback",
-    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+    "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+    "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
     "source": "Lenny's Newsletter",
-    "date": "15 Dec"
+    "date": "21 Dec"
    }
   ],
   "AI": [
    {
+    "title": "Machines I Built in My Sleep",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "source": "One Useful Thing",
+    "date": "21 Dec"
+   },
+   {
     "title": "The Organizational AI Gap",
     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
     "source": "One Useful Thing",
     "date": "30 Nov"
    },
    {
-    "title": "Fable 5.2 and Jagged AGI",
-    "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-    "source": "One Useful Thing",
-    "date": "9 Nov"
+    "title": "Parity of permutations, impossible puzzles and the magical determinant",
+    "url": "https://www.youtube.com/watch?v=rUiulWItECQ",
+    "source": "3Blue1Brown",
+    "date": "11 Apr"
    },
    {
-    "title": "This solution defies* expectations",
-    "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
-    "source": "Andrej Karpathy",
-    "date": "16 Dec"
-   },
-   {
-    "title": "16 ants on a circle",
-    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
-    "source": "Andrej Karpathy",
-    "date": "11 Dec"
+    "title": "I Built an Original One-Glance Proof from Dice",
+    "url": "https://www.youtube.com/watch?v=8q95eiq-y-Q",
+    "source": "3Blue1Brown",
+    "date": "11 Oct"
    }
   ],
   "FINAL": [
    {
+    "title": "Machines I Built in My Sleep",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "source": "One Useful Thing",
+    "date": "21 Dec"
+   },
+   {
     "title": "The Organizational AI Gap",
     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
     "source": "One Useful Thing",
     "date": "30 Nov"
-   },
-   {
-    "title": "Fable 5.2 and Jagged AGI",
-    "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-    "source": "One Useful Thing",
-    "date": "9 Nov"
    }
   ]
  },
  "audit": {
-  "wiki_items": 15,
-  "matched": 1,
+  "wiki_items": 10,
+  "matched": 0,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "1/3",
+   "world": "0/3",
    "business": "0/3"
   },
   "note": "",
   "feeds_ok": [
    "The Hindu:15",
-   "Indian Express (via gnews):15",
+   "Indian Express:15",
    "Hindustan Times:15",
    "NDTV:15",
    "Times of India:15",
@@ -258,19 +260,21 @@
    "Reuters Business:15",
    "The Guardian Business:15",
    "WSJ Business:15",
-   "Indian Express Explained (via gnews):2",
+   "Indian Express Explained:2",
    "Mint Money:2",
    "Lenny's Newsletter:2",
+   "Exponent:0",
    "One Useful Thing:2",
+   "3Blue1Brown:2",
    "Andrej Karpathy:2",
    "One Useful Thing:2"
   ],
   "feeds_failed": [
    "CA Rachana Ranade: HTTPError",
-   "Exponent: HTTPError",
-   "3Blue1Brown: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": []
+  "notes": [
+   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
+  ]
  }
 }
