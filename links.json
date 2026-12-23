@@ -1,178 +1,176 @@
 {
- "updated": "2026-12-22T07:45+00:00",
+ "updated": "2026-12-23T07:36+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Cong, SP seat deal done? Akhilesh says 'everything closed' after 2nd meet with Priyanka",
-    "url": "https://timesofindia.indiatimes.com/india/priyanka-gandhi-meets-akhilesh-for-2nd-time-in-two-days-sp-chief-signals-seat-sharing-deal-with-congress-final/articleshow/136940629.cms",
-    "source": "Times of India",
-    "date": "22 Dec",
-    "outlets": 5,
-    "also": [
-     "Business Standard",
-     "Hindustan Times",
-     "India Today"
-    ],
-    "lean": "LCR",
-    "sites": 2,
-    "wiki": false
-   },
-   {
-    "title": "Sheikh Hasina Narrows Exact Window Of Her Bangladesh Return. Dhaka Replies",
-    "url": "https://www.ndtv.com/world-news/sheikh-hasina-narrows-exacts-window-of-her-bangladesh-return-dhaka-replies-12496896#publisher=newsstand",
-    "source": "NDTV",
-    "date": "22 Dec",
+    "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
+    "source": "Business Standard",
+    "date": "23 Dec",
     "outlets": 4,
     "also": [
+     "NDTV",
      "Reuters",
-     "The Hindu",
-     "ThePrint"
+     "WSJ"
     ],
     "lean": "LCR",
     "sites": 1,
     "wiki": false
    },
    {
-    "title": "Gold Rate Today, December 22: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-    "url": "https://indianexpress.com/article/india/gold-rate-today-december-22-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11015899/",
-    "source": "Indian Express",
-    "date": "22 Dec",
+    "title": "Stokes named Kolkata Knight Riders captain",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "21 Dec",
     "outlets": 3,
     "also": [
-     "Reuters",
-     "WSJ"
+     "Indian Express",
+     "ThePrint"
     ],
     "lean": "LCR",
-    "sites": 20,
+    "sites": 31,
+    "wiki": false
+   },
+   {
+    "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+    "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "23 Dec",
+    "outlets": 3,
+    "also": [
+     "Indian Express",
+     "Times of India"
+    ],
+    "lean": "LC",
+    "sites": 1,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "U.S. lawmakers pass chip export restrictions aimed at China",
-    "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
-    "source": "The Hindu World",
-    "date": "22 Dec",
-    "outlets": 4,
-    "also": [
-     "BBC",
-     "NDTV",
-     "The Guardian"
-    ],
-    "lean": "LC",
-    "sites": 22,
-    "wiki": false
-   },
-   {
-    "title": "OpenAI agents planned group wedding after going rogue",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGU5dXlSUVRocnE4SUJPZENTREtQeDFEeTFHM25PeTFFMG8xaEV1M2pvYjVFUkNfYlpYZmhLUHFqdzNoRFZEbVEwLTF4Tl9WeGlWSXl6N0xNeC1kZEQ0bFhIaTFjVXNaSUNGdEI2RmNkRExRaWdYbHJ6Y01SLXRPTDlIVFRFTVctVkRnLWtGaWFlWjc2QnhoWDhidkE0cXFZVS1vM0VaUQ?oc=5",
-    "source": "The Telegraph",
-    "date": "21 Dec",
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "source": "NPR",
+    "date": "23 Dec",
     "outlets": 5,
     "also": [
      "AP",
-     "BBC",
-     "NDTV"
+     "Al Jazeera",
+     "BBC"
     ],
-    "lean": "LCR",
-    "sites": 21,
+    "lean": "LC",
+    "sites": 40,
     "wiki": false
    },
    {
-    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-    "source": "NPR",
-    "date": "21 Dec",
-    "outlets": 4,
+    "title": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVZyUVFqU3FtbHFWWlVjNTI0WGc4MVFXMklBaFVYSGNrOUlROHBkbjVsaWpyZ1lLMEVaR1daNXpVRmhHeHVPaVBCSDJIWWlyaDltdXA0T1RSWkJmeWRXSFBzcEN1ZXNWQ3hvamtuR3Z3OEo0RTdCemNwT3J4ZjFJR0dYd3FOZ19xTGNGaHZYQzhNb09odDE0QmhLU3Z4NGdfSm14REJQVQ?oc=5",
+    "source": "WSJ",
+    "date": "23 Dec",
+    "outlets": 6,
     "also": [
      "AP",
-     "Reuters",
-     "The Guardian"
+     "Al Jazeera",
+     "DW"
+    ],
+    "lean": "LCR",
+    "sites": 4,
+    "wiki": false
+   },
+   {
+    "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+    "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+    "source": "The Hindu World",
+    "date": "23 Dec",
+    "outlets": 3,
+    "also": [
+     "BBC",
+     "Reuters"
     ],
     "lean": "LC",
-    "sites": null,
+    "sites": 58,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS2VSamhrLURYTXdPUlB5WmxXalVjYnp6Sm5tOXRLUHBBNkFFUWF6bTJZd2hGdHN4SDQ0SUROeU1xUDFWeGJIRE5RSlRtUk40LXJHd0RqM2RiQ3BnUW9kLWM5N1pPeHUtNmI4eUZMWU5YUENkUjRpZG1PaTRidjhDeUw3MjlJUXVUWDJDbWJUclIyeHpSaTNyaFVrQVNvTkQtd05sQmdBcm56OTZPcERMSVlIUkN1V2V2emZhcmlKMTM5enBHenhOZ2dVTE5QdjRkUk81VEZ4UXdrbGpfQ2ItSHpqdlNTSFQzcmZDRXN4VdIB9AFBVV95cUxNNW43QXZ2NGVzWDV3MEtwUDM3T1R4RG9xSWxKY0xHazBDNlZyclBXWDAtNkRIb1VfZmZLNWN5MUtha1FaMTM0eFFSbFpuOTJELWRaclV5bEdFSGVqXzlwNGI4UFo2YnlsS0FJM2ZxeWQ1YjRwdjRPSlBNOU9XbkJ1X3RvcWMyelVrUlpfWlBzS0tYMFU4QXNYbHVEa05OTHVUOVpwb1dpM1FpZWFvWG10ejk0UUplNFlXbXpMUHNGQ091NnhKUm5pSHpkUVpFdGFGWXM4emxyNmNtTFVrdy01akxrZlpFV3Z6RktkNGJXNk1idHBR?oc=5",
-    "source": "Business Standard",
+    "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
+    "source": "WSJ Business",
     "date": "22 Dec",
-    "outlets": 3,
+    "outlets": 4,
     "also": [
-     "Al Jazeera",
-     "Reuters"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Rakesh Gangwal helped build India's IndiGo. Now he may help Adani rival it",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0RjcDhfcGZHUTZXTlM1R0pKNDlacHlNemN5Y3AwOV9qUTlGYXh4V05pSmowT0djQXlCWEsxMGhHeGU2dFVKMGxHZWJWbTdUN1dlNGhDcGN2dWZCUU5Nb0ZWempBRXpzM2trTlB6WDMxTTdMZ21PRGg1RjFhMTlGeFVpXzAtdkNiREZUTl9xUEJoUFJ0TTE1aUNzTGlFOEFUa1czaGRES3JXZjRVNDBuX0k3VHQ1V1puX2dEdA?oc=5",
-    "source": "Reuters India Business",
-    "date": "21 Dec",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
+     "NDTV",
+     "Reuters",
      "The Hindu"
     ],
     "lean": "LCR",
-    "sites": null,
+    "sites": 17,
     "wiki": false
    },
    {
-    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-    "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-    "source": "The Guardian Business",
-    "date": "21 Dec",
-    "outlets": 3,
+    "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
+    "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
+    "source": "The Hindu Business",
+    "date": "23 Dec",
+    "outlets": 2,
     "also": [
-     "BBC",
-     "Hindustan Times"
+     "Reuters"
     ],
     "lean": "LC",
-    "sites": null,
+    "sites": 29,
+    "wiki": false
+   },
+   {
+    "title": "China and EU criticise US move to restrict AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "date": "22 Dec",
+    "outlets": 3,
+    "also": [
+     "NPR",
+     "The Guardian"
+    ],
+    "lean": "LC",
+    "sites": 20,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "CLAT UG 2027 counselling put on hold: Why candidates have challenged the exam results in court",
-   "url": "https://indianexpress.com/article/explained/explained-law/clat-ug-2027-counselling-on-hold-answer-key-dispute-explained-11016125/",
+   "title": "The Mumbai fish market dispute: Why Koli fisherfolk are refusing to move",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzZPRXFOZ3g1T21xSExIT2hLaGcwN1NoblBhdVRiejJjcHhmaExUa1g0dXpyMkYwQVdQOWpjajFNWjVfMVdaMjlINU9ab0t4c2d5YU5tQlVfZVZyZ3A0b3BqbUd6VlREdzV4Nk0wUF9YM3l2RFNONnJwTnVsU3loaGViNjZ1a2RpcUtDT1RpWUFhZXVQX3lKVkVLUnhsMVFYdnh0MzdvWVY4MHBnSEhIaWZCZnVJQWRGN0tQUGlR0gHEAUFVX3lxTFBfNTg4VGFQMGVpMWxzRkhlNjROUVZrcHRYNHhuSFNSTVBrdC1OY1JWUEJFd1E4WFpwQVBXeERSTF80SFBQM04yWmlXV2hxdGR4U1U2M1hOMUlNeDMxVEVoeEhWRUxXVmhRckt3UkZrZlRKZEZUSFhYanVidE9RSG1PeWdNUFFRUS1Va18tSzNyUUNOQUtSeTB1YmYtX3dEUG9zUjd1YVctM0xqZWRQWVdPZ2J4dHIybGRJWm55ekZXOTBtdVk?oc=5",
    "source": "Indian Express Explained",
-   "date": "22 Dec"
+   "date": "23 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Why Cochin ITAT ruled in favour of lottery sales agent who challenged income tax notice on ₹95.09 lakh from commission",
-    "url": "https://www.livemint.com/money/why-cochin-itat-ruled-in-favour-of-lottery-sales-agent-who-challenged-income-tax-notice-on-rs-95-09-lakh-from-commission-11797921652994.html",
+    "title": "Why small-ticket loans are driving defaults among Gen Z",
+    "url": "https://www.livemint.com/money/personal-finance/gen-z-credit-borrowing-habits-small-loan-defaults-11797999302410.html",
     "source": "Mint Money",
-    "date": "22 Dec"
+    "date": "23 Dec"
    },
    {
-    "title": "What 2026 taught investors about risk, returns and staying disciplined",
-    "url": "https://www.livemint.com/money/personal-finance/what-2026-taught-investors-about-risk-returns-and-staying-disciplined-11797913613445.html",
+    "title": "CM Kamal Yojana: How to check application, payment status online - Step by step guide for ₹10000 amount",
+    "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-how-to-check-application-payment-status-online-step-by-step-guide-for-rs-10000-amount-11798006315874.html",
     "source": "Mint Money",
-    "date": "22 Dec"
+    "date": "23 Dec"
    }
   ],
   "PRD": [
    {
-    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+    "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
     "source": "Lenny's Newsletter",
-    "date": "21 Dec"
+    "date": "22 Dec"
    },
    {
-    "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-    "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
     "source": "Lenny's Newsletter",
     "date": "21 Dec"
    }
@@ -189,18 +187,6 @@
     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
     "source": "One Useful Thing",
     "date": "30 Nov"
-   },
-   {
-    "title": "Parity of permutations, impossible puzzles and the magical determinant",
-    "url": "https://www.youtube.com/watch?v=rUiulWItECQ",
-    "source": "3Blue1Brown",
-    "date": "11 Apr"
-   },
-   {
-    "title": "I Built an Original One-Glance Proof from Dice",
-    "url": "https://www.youtube.com/watch?v=8q95eiq-y-Q",
-    "source": "3Blue1Brown",
-    "date": "11 Oct"
    }
   ],
   "FINAL": [
@@ -219,7 +205,7 @@
   ]
  },
  "audit": {
-  "wiki_items": 10,
+  "wiki_items": 28,
   "matched": 0,
   "total": 9,
   "by_section": {
@@ -230,7 +216,7 @@
   "note": "",
   "feeds_ok": [
    "The Hindu:15",
-   "Indian Express:15",
+   "Indian Express (via gnews):15",
    "Hindustan Times:15",
    "NDTV:15",
    "Times of India:15",
@@ -241,7 +227,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:12",
+   "DW:13",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
@@ -260,21 +246,19 @@
    "Reuters Business:15",
    "The Guardian Business:15",
    "WSJ Business:15",
-   "Indian Express Explained:2",
+   "Indian Express Explained (via gnews):2",
    "Mint Money:2",
    "Lenny's Newsletter:2",
-   "Exponent:0",
    "One Useful Thing:2",
-   "3Blue1Brown:2",
-   "Andrej Karpathy:2",
    "One Useful Thing:2"
   ],
   "feeds_failed": [
    "CA Rachana Ranade: HTTPError",
+   "Exponent: HTTPError",
+   "3Blue1Brown: HTTPError",
+   "Andrej Karpathy: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": [
-   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
-  ]
+  "notes": []
  }
 }
