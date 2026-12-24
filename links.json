@@ -1,178 +1,181 @@
 {
- "updated": "2026-12-23T07:36+00:00",
+ "updated": "2026-12-24T07:40+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
-   {
-    "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
-    "source": "Business Standard",
-    "date": "23 Dec",
-    "outlets": 4,
-    "also": [
-     "NDTV",
-     "Reuters",
-     "WSJ"
-    ],
-    "lean": "LCR",
-    "sites": 1,
-    "wiki": false
-   },
-   {
-    "title": "Stokes named Kolkata Knight Riders captain",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "21 Dec",
-    "outlets": 3,
-    "also": [
-     "Indian Express",
-     "ThePrint"
-    ],
-    "lean": "LCR",
-    "sites": 31,
-    "wiki": false
-   },
    {
     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
     "source": "BBC India",
     "date": "23 Dec",
+    "outlets": 6,
+    "also": [
+     "AP",
+     "Hindustan Times",
+     "NDTV"
+    ],
+    "lean": "LC",
+    "sites": 2,
+    "wiki": false
+   },
+   {
+    "title": "One Shot Dead in Lebanon’s Beirut as Hezbollah Protests Continue",
+    "url": "https://www.livemint.com/politics/one-shot-dead-in-lebanon-s-beirut-as-hezbollah-protests-continue-11797806550991.html",
+    "source": "Mint Politics",
+    "date": "21 Dec",
+    "outlets": 4,
+    "also": [
+     "BBC",
+     "DW",
+     "NDTV"
+    ],
+    "lean": "LC",
+    "sites": 82,
+    "wiki": false
+   },
+   {
+    "title": "Air India, IndiGo offer full refunds as dense fog disrupts Delhi flights",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWElCRHRwMkdXQ253b1VjYVFfblBMNU8tUzl6emtwSGo5NTBobUx0a0J0dHBTZ1d1VUxLVHhzYlRJTk03UWNyRUtYNS1DWFBKNDRhUzJRbzUwMWZ1RVl2cy1qUjJ0TUNaNHVfcTU4ZTRoMmFTRzlGbjRPZXNQekJJazJ3ckU2WHdlaUlTTUtfbjF2SXdRTndRcHZmMXR6OTNWN21PTW1iX0J3ekNNMG5ibklmQ3pnaXZNZDV4bENB0gHDAUFVX3lxTE56cHVWODFBQTJyUUFacEhQQmh1Tkg3RXVVdFVfWnZNUDI1ei1NWExKdHozUWotNzg5OFpDNFhSSjJfRmRFYTFHNG1yRTVCX0xUSlJYUTVaODJzZDNTQXNmU2ZBLU9RdFM5d282ekgxdm1uUTFualJiUXF4dUwyVTNPX3NfWEpjVnpCWE1iX1hUTF94Rkt3ajZCd21aM3NqMk45a01rSmxWbDY0Q2FVN256NVo1NzRfTkctRGlmOGxnZEpDNA?oc=5",
+    "source": "Business Standard",
+    "date": "24 Dec",
     "outlets": 3,
     "also": [
      "Indian Express",
-     "Times of India"
+     "The Hindu"
     ],
-    "lean": "LC",
-    "sites": 1,
+    "lean": "LR",
+    "sites": 29,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "source": "NPR",
+    "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+    "source": "Reuters World",
     "date": "23 Dec",
     "outlets": 5,
     "also": [
      "AP",
-     "Al Jazeera",
-     "BBC"
+     "BBC",
+     "The Guardian"
     ],
-    "lean": "LC",
-    "sites": 40,
+    "lean": "LCR",
+    "sites": 28,
     "wiki": false
    },
    {
-    "title": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVZyUVFqU3FtbHFWWlVjNTI0WGc4MVFXMklBaFVYSGNrOUlROHBkbjVsaWpyZ1lLMEVaR1daNXpVRmhHeHVPaVBCSDJIWWlyaDltdXA0T1RSWkJmeWRXSFBzcEN1ZXNWQ3hvamtuR3Z3OEo0RTdCemNwT3J4ZjFJR0dYd3FOZ19xTGNGaHZYQzhNb09odDE0QmhLU3Z4NGdfSm14REJQVQ?oc=5",
-    "source": "WSJ",
-    "date": "23 Dec",
-    "outlets": 6,
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "24 Dec",
+    "outlets": 5,
     "also": [
      "AP",
      "Al Jazeera",
      "DW"
     ],
     "lean": "LCR",
-    "sites": 4,
+    "sites": 9,
     "wiki": false
    },
    {
-    "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-    "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
-    "source": "The Hindu World",
-    "date": "23 Dec",
-    "outlets": 3,
+    "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "source": "NPR",
+    "date": "24 Dec",
+    "outlets": 6,
     "also": [
+     "AP",
      "BBC",
-     "Reuters"
+     "Economic Times"
     ],
     "lean": "LC",
-    "sites": 58,
-    "wiki": false
+    "sites": 48,
+    "wiki": true
    }
   ],
   "business": [
    {
-    "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
+    "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
     "source": "WSJ Business",
-    "date": "22 Dec",
-    "outlets": 4,
+    "date": "23 Dec",
+    "outlets": 6,
     "also": [
-     "NDTV",
-     "Reuters",
-     "The Hindu"
+     "AP",
+     "BBC",
+     "NPR"
     ],
     "lean": "LCR",
-    "sites": 17,
+    "sites": null,
     "wiki": false
    },
    {
-    "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
-    "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
+    "title": "Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%",
+    "url": "https://www.thehindubusinessline.com/markets/stock-markets/four-ipos-list-today-carlsberg-india-jumps-20-ujin-pharma-and-appl-containers-gain-hotel-polo-falls-10/article71851515.ece",
+    "source": "Hindu BusinessLine",
+    "date": "24 Dec",
+    "outlets": 4,
+    "also": [
+     "Business Standard",
+     "Mint",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Markets decline in early trade amid rate hike fears by U.S. Fed",
+    "url": "https://www.thehindu.com/business/Industry/markets-decline-in-early-trade-amid-rate-hike-fears-by-us-fed/article71851518.ece",
     "source": "The Hindu Business",
-    "date": "23 Dec",
+    "date": "24 Dec",
     "outlets": 2,
     "also": [
      "Reuters"
     ],
     "lean": "LC",
-    "sites": 29,
-    "wiki": false
-   },
-   {
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "22 Dec",
-    "outlets": 3,
-    "also": [
-     "NPR",
-     "The Guardian"
-    ],
-    "lean": "LC",
-    "sites": 20,
+    "sites": null,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "The Mumbai fish market dispute: Why Koli fisherfolk are refusing to move",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzZPRXFOZ3g1T21xSExIT2hLaGcwN1NoblBhdVRiejJjcHhmaExUa1g0dXpyMkYwQVdQOWpjajFNWjVfMVdaMjlINU9ab0t4c2d5YU5tQlVfZVZyZ3A0b3BqbUd6VlREdzV4Nk0wUF9YM3l2RFNONnJwTnVsU3loaGViNjZ1a2RpcUtDT1RpWUFhZXVQX3lKVkVLUnhsMVFYdnh0MzdvWVY4MHBnSEhIaWZCZnVJQWRGN0tQUGlR0gHEAUFVX3lxTFBfNTg4VGFQMGVpMWxzRkhlNjROUVZrcHRYNHhuSFNSTVBrdC1OY1JWUEJFd1E4WFpwQVBXeERSTF80SFBQM04yWmlXV2hxdGR4U1U2M1hOMUlNeDMxVEVoeEhWRUxXVmhRckt3UkZrZlRKZEZUSFhYanVidE9RSG1PeWdNUFFRUS1Va18tSzNyUUNOQUtSeTB1YmYtX3dEUG9zUjd1YVctM0xqZWRQWVdPZ2J4dHIybGRJWm55ekZXOTBtdVk?oc=5",
+   "title": "Hope for Britain: What Andy Burnham wants to change with his 10-point programme",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTld0ZXUwMWxrNFV6Y1lVOWI0Wk1qd2FxanA5Wi1yR3FKRDA3NWdRck1fUUJCN3V0SmNCXzdZel9TTVloZzhXajNUaV9lX1IzTkpoNHUweEl0NjFaeG0yZThFY0RMeWtBYy1reTlsYTM0UHFzaDlwTFZCZnAwRlNUYmI4RFZ4ZjFhY0VRWnJZa0tRSTA1S0hibWo1czBTeWUtdDFIbkMwQXJrcGE5ZjBtaVJ4UkJKdDd0YnZFaFpoRnNCa2VSTDlOSdIBzwFBVV95cUxQZXp4bWRySG1UV1ZzUzdxemhWcXdxdEpRT3pKVzFQcV9KajBodGJmYW1BTGFscGJ2R3Iyb1kxekFQZVMzZlpFc1Y5Y1poQlA2R195aU1EejZwTWF5SmlmZUlfYlFFamNYQ1JMMi12bS1FR0ZtUGhlZEdGRmEzaGE2V1A3V3hlNEQ1aHJ5VC1SNElLVzVFVzVERlo0bkEzM2dfc0xLYUJWeGRLcjV0SkdWOGVzR3lvblpNT2ZqWm9TUVJaTVotdkpoUF96bkxORlE?oc=5",
    "source": "Indian Express Explained",
-   "date": "23 Dec"
+   "date": "24 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Why small-ticket loans are driving defaults among Gen Z",
-    "url": "https://www.livemint.com/money/personal-finance/gen-z-credit-borrowing-habits-small-loan-defaults-11797999302410.html",
+    "title": "He handed over his Maruti 800, but the dealer never transferred it: Why a 74-year-old was dragged to court",
+    "url": "https://www.livemint.com/money/he-handed-over-his-maruti-800-but-the-dealer-never-transferred-it-why-a-74-year-old-was-dragged-to-court-11798095348173.html",
     "source": "Mint Money",
-    "date": "23 Dec"
+    "date": "24 Dec"
    },
    {
-    "title": "CM Kamal Yojana: How to check application, payment status online - Step by step guide for ₹10000 amount",
-    "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-how-to-check-application-payment-status-online-step-by-step-guide-for-rs-10000-amount-11798006315874.html",
+    "title": "PM Surya Ghar Yojana: Portal reopens on January 4 with tighter deadlines; what applicants need to know",
+    "url": "https://www.livemint.com/money/personal-finance/pm-surya-ghar-yojana-portal-reopens-on-january-4-with-tighter-deadlines-what-applicants-need-to-know-11798094120958.html",
     "source": "Mint Money",
-    "date": "23 Dec"
+    "date": "24 Dec"
    }
   ],
   "PRD": [
+   {
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "source": "Lenny's Newsletter",
+    "date": "23 Dec"
+   },
    {
     "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
     "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
     "source": "Lenny's Newsletter",
     "date": "22 Dec"
-   },
-   {
-    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-    "source": "Lenny's Newsletter",
-    "date": "21 Dec"
    }
   ],
   "AI": [
@@ -205,12 +208,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 28,
-  "matched": 0,
+  "wiki_items": 24,
+  "matched": 1,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "0/3",
+   "world": "1/3",
    "business": "0/3"
   },
   "note": "",
@@ -227,7 +230,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:13",
+   "DW:12",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
@@ -259,6 +262,8 @@
    "Andrej Karpathy: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": []
+  "notes": [
+   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
+  ]
  }
 }
