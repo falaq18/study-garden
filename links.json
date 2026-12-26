@@ -1,167 +1,167 @@
 {
- "updated": "2026-12-25T07:52+00:00",
+ "updated": "2026-12-26T07:35+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "All flights at Srinagar airport cancelled due to heavy snowfall",
-    "url": "https://timesofindia.indiatimes.com/india/all-flights-at-srinagar-airport-cancelled-due-to-heavy-snowfall/articleshow/137033300.cms",
-    "source": "Times of India",
-    "date": "25 Dec",
-    "outlets": 5,
-    "also": [
-     "Indian Express",
-     "NDTV",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 57,
-    "wiki": false
-   },
-   {
-    "title": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
-    "url": "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms",
-    "source": "Times of India",
-    "date": "25 Dec",
-    "outlets": 4,
+    "title": "Akhilesh Yadav's 'Ahir PM' pitch sparks row ahead of UP polls; BJP calls it ‘poison of casteism’",
+    "url": "https://www.hindustantimes.com/india-news/akhilesh-yadavs-ahir-pm-pitch-sparks-row-ahead-of-up-polls-bjp-calls-it-poison-of-casteism-101798265291269.html",
+    "source": "Hindustan Times",
+    "date": "26 Dec",
+    "outlets": 6,
     "also": [
      "Economic Times",
-     "Indian Express",
-     "NDTV"
-    ],
-    "lean": "LC",
-    "sites": 31,
-    "wiki": false
-   },
-   {
-    "title": "Several houseboats, huts catch fire on Jammu and Kashmir's Dal Lake; no casualties",
-    "url": "https://www.hindustantimes.com/india-news/several-houseboats-huts-catch-fire-on-jammu-and-kashmirs-dal-lake-no-casualties-101798180936876.html",
-    "source": "Hindustan Times",
-    "date": "25 Dec",
-    "outlets": 4,
-    "also": [
      "NDTV",
-     "Reuters",
      "The Hindu"
     ],
-    "lean": "LC",
-    "sites": 2,
+    "lean": "LCR",
+    "sites": 13,
     "wiki": false
-   }
-  ],
-  "world": [
+   },
    {
-    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
-    "source": "Reuters World",
+    "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+    "source": "Reuters India",
     "date": "25 Dec",
-    "outlets": 5,
+    "outlets": 7,
     "also": [
      "AP",
-     "BBC",
-     "NDTV"
-    ],
-    "lean": "LCR",
-    "sites": 75,
-    "wiki": true
-   },
-   {
-    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "25 Dec",
-    "outlets": 4,
-    "also": [
-     "Al Jazeera",
      "DW",
-     "NPR"
-    ],
-    "lean": "LC",
-    "sites": 22,
-    "wiki": false
-   },
-   {
-    "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
-    "source": "AP",
-    "date": "24 Dec",
-    "outlets": 4,
-    "also": [
-     "Al Jazeera",
-     "Business Standard",
-     "Reuters"
+     "Indian Express"
     ],
     "lean": "LCR",
     "sites": 4,
     "wiki": false
-   }
-  ],
-  "business": [
+   },
    {
-    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "24 Dec",
+    "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+    "source": "Reuters India",
+    "date": "25 Dec",
     "outlets": 4,
     "also": [
      "Business Standard",
-     "Mint",
-     "WSJ"
+     "The Hindu",
+     "Times of India"
     ],
-    "lean": "CR",
-    "sites": 22,
-    "wiki": false
-   },
+    "lean": "LCR",
+    "sites": 36,
+    "wiki": true
+   }
+  ],
+  "world": [
    {
-    "title": "Trump orders assessment of offshoring of American jobs through GCCs",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjFhdHMwZEFvalJZcFFlVXdXVG1xLUVvd1hNUXM1cjBxYkFJS0s4Qk13Z1Q2Q2hyX2JJeVAtODUtek1xa2tiQXNjTFFnRm9yVEtybXRVbF96TFZWOFZjWXdqUlRRRml2WXFLSUVwU0I0NkVXYW1SM1pyVmlPTjRoTW80dGt6Mm94VE5aTkx4UjNEdjhwOVVlVGhFR3V6cU5zN1lnN05KZmJfMjhEZ0c5T1diY0p0dmQyOExYTmVzckNhRllsMmVmR1dKVnLSAdIBQVVfeXFMTzBhSUc1elRfcnhsNzBSUGR2TlVJXzBsUDJlU2RJODlhSjVhaTJzMzl3SlUtaFNTWVRpNXUyZjJSVUI5WXlScW1odTA4Sml2SFZnX1RFS2RIeU14RFoyVGMtNFJSMkVuUG44Nk1zRmlqMHdBclpCMmNEVER4RTVsQnFRVGlpalpSa05rRkQ2US1xMkZzSWpHZWlUYWQzMUJUUkZ6dDNzcGZ6d21SN0FUc05yWFZrTzVCaDVrZzZTMlRURnNtZnQ3VklScFFtbzQwNmZR?oc=5",
-    "source": "Business Standard",
+    "title": "Finnish president says downed object was likely a Russian cruise missile",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+    "source": "AP",
     "date": "25 Dec",
-    "outlets": 3,
+    "outlets": 6,
     "also": [
+     "Economic Times",
      "Reuters",
      "The Hindu"
     ],
     "lean": "LCR",
-    "sites": 9,
+    "sites": 63,
     "wiki": false
    },
    {
-    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-    "source": "Reuters Business",
-    "date": "24 Dec",
-    "outlets": 2,
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+    "source": "AP",
+    "date": "26 Dec",
+    "outlets": 5,
     "also": [
+     "BBC",
+     "NPR",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": 18,
+    "wiki": false
+   },
+   {
+    "title": "Retirement home fire kills 14, injures eight in Brazil",
+    "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+    "source": "The Hindu World",
+    "date": "26 Dec",
+    "outlets": 5,
+    "also": [
+     "BBC",
+     "NDTV",
      "The Guardian"
     ],
-    "lean": "LC",
-    "sites": 12,
+    "lean": "LCR",
+    "sites": 21,
+    "wiki": true
+   }
+  ],
+  "business": [
+   {
+    "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+    "source": "Reuters India Business",
+    "date": "25 Dec",
+    "outlets": 3,
+    "also": [
+     "Business Standard",
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": 18,
+    "wiki": false
+   },
+   {
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "date": "24 Dec",
+    "outlets": 3,
+    "also": [
+     "Business Standard",
+     "The Guardian"
+    ],
+    "lean": "LCR",
+    "sites": 2,
+    "wiki": false
+   },
+   {
+    "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal",
+    "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
+    "source": "Hindu BusinessLine",
+    "date": "25 Dec",
+    "outlets": 3,
+    "also": [
+     "Economic Times",
+     "ThePrint"
+    ],
+    "lean": "LR",
+    "sites": 11,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Why do we have Christmas trees? The history behind the festive tradition",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS3JJRkM1b0V3U0Znc3pwV3kyRzZaX1Z5Sm1qOWhfWWtKWWtIdTBlRUpJSVhWamNuVjB3M2FicXpGTW5UYThhcHZjcEx6X0NNRlRRSS1ETFdPTVE2Sk10eTltczQ4QTMzOFdEeGxlX1laWXdPTWRCV1hQY1d5OWVuWEV3QjlJVko0TjVfZmVrVHl6aWg3b3QySFlLaGVNVWdGUnBBVDdBeGVPcWM4ZWRnLUp4dzNQN29EeFlHbWh1ZDFRUlRwNmVjY0xPZjVQVzEtVGZqb2w3eE5NYUHSAeIBQVVfeXFMUDh2S3EtcjdOQkt1VTRPWXhHejl1dkllMmNRZ2NDeVpuM0RSdGphVkJiVlc3emJ1cV9BSUFYeFpNbkZ1UW9qbmxoenYzNS1EUlotSFB3VDAtLS1lRi1rR0wtVmJPSUtBUE11SEluamx5SWJsN2dJOHk5eDR6aTU0bTh4bTJWclROWm14UUtKV0lXdGlQMXk5OXZKWHFGcldxNk5IQzI1SDBpRXVKMHVuaV9rbEVsOUxVYkRQV1dzbjJDREZDdkwxYTd2cHlGY2ZaT1d5bTZoRWpVV3ZyanNYZ3Rhdw?oc=5",
+   "title": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDVieks0YkUzRXZNb3FBaV83cmU0MFFUZDdsV2gzUzkwWTVkY0E3YWlKaFJOckF2VThaMmtpRVFidHg0U2RPZjd4TmpfcE5YX1JzZF8yblMyTUhkb00yZjVvLVpkZkhPQWpBdnNkTjZMQlM3UWxSN2NlTnBtZW9MY3paakw1Ulk1RnN1T21BRldYb01OUkdrOHFuRUlLRmJ5X3lDNDR6d9IBrgFBVV95cUxPTi14OHpneDZURWtuamMtRER0V0hmbHlIU1dNQko5RVdYZmZzNWUybUtPYmlLY1k4VzUxMnA4d2Z1OVB1akN3ZFJFZlUydktsOVVGTk9OMmZ6TkM0aGxlVHdXLW9BSGV2RGJfYkdjZ0pHLTRtSE1BdktVc2FKVTBZZkNSV0Nlclp3dUdKd3ZEUHNrTFZCTTZFVTRsNVdTc3h6VmlOODNQRkl5Yl9JZlE?oc=5",
    "source": "Indian Express Explained",
-   "date": "25 Dec"
+   "date": "26 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Gold rate in Hyderabad today, December 25: 24K gold remains above ₹1.29 lakh per 10 grams; check 22K, 20K and 18K prices",
-    "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-hyderabad-today-december-25-24k-gold-remains-above-1-29-lakh-per-10-grams-check-22k-20k-and-18k-prices-11798177925770.html",
+    "title": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
+    "url": "https://www.livemint.com/money/personal-finance/listed-reits-vs-real-estate-mutual-funds-explained-key-differences-2026-returns-and-which-investment-came-out-on-top-11798263815808.html",
     "source": "Mint Money",
-    "date": "25 Dec"
+    "date": "26 Dec"
    },
    {
-    "title": "Cyberattacks on Indian banks: How to protect your money, Aadhaar, property papers and other important documents",
-    "url": "https://www.livemint.com/money/cyberattacks-on-indian-banks-how-to-protect-your-money-aadhaar-property-papers-and-other-important-documents-11798179975834.html",
+    "title": "Looking to invest in company FDs? Check interest rates across 10 companies, with returns of up to 8.95%",
+    "url": "https://www.livemint.com/money/personal-finance/looking-to-invest-in-company-fds-check-interest-rates-across-10-companies-with-returns-of-up-to-895-11798210932229.html",
     "source": "Mint Money",
-    "date": "25 Dec"
+    "date": "26 Dec"
    }
   ],
   "PRD": [
@@ -208,11 +208,11 @@
   ]
  },
  "audit": {
-  "wiki_items": 17,
-  "matched": 1,
+  "wiki_items": 15,
+  "matched": 2,
   "total": 9,
   "by_section": {
-   "india": "0/3",
+   "india": "1/3",
    "world": "1/3",
    "business": "0/3"
   },
@@ -230,7 +230,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:11",
+   "DW:12",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
