@@ -1,167 +1,164 @@
 {
- "updated": "2026-12-26T07:35+00:00",
+ "updated": "2026-12-27T07:34+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Akhilesh Yadav's 'Ahir PM' pitch sparks row ahead of UP polls; BJP calls it ‘poison of casteism’",
-    "url": "https://www.hindustantimes.com/india-news/akhilesh-yadavs-ahir-pm-pitch-sparks-row-ahead-of-up-polls-bjp-calls-it-poison-of-casteism-101798265291269.html",
-    "source": "Hindustan Times",
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
     "date": "26 Dec",
-    "outlets": 6,
-    "also": [
-     "Economic Times",
-     "NDTV",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 13,
-    "wiki": false
-   },
-   {
-    "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-    "source": "Reuters India",
-    "date": "25 Dec",
     "outlets": 7,
     "also": [
      "AP",
-     "DW",
-     "Indian Express"
+     "Business Standard",
+     "NDTV"
     ],
     "lean": "LCR",
-    "sites": 4,
+    "sites": 3,
+    "wiki": true
+   },
+   {
+    "title": "2 dead following avalanche in Ladakh, 19 rescued near Srinagar-Leh highway",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2lGbU0xUmR2RUd1MUQ0NmZXLU5CRUR3OFBiNEs4V3VCS3lUUjBKQ25ycXQ4YjVLVHFVcWdNOWpNRzJDa2Y4TkF1NkdYUEJ5bTBKa0NQREVVVzNmTlVCMGY0VzAyVjYyclRWZ3VUVHg4aVFCQ0pYUXZIbEhIR1NJX2dnRzhpMDVodU5aVXNUaFBobkhTNzA2S2RQdXduMHdNZzhqWHJFUEdkQjA1N0RmdGdUa01LTjFpWGl6TDRmY1lQSm56WkV6VnlSWjI0RGUyVnIzd9IB2gFBVV95cUxOZkVqTnR4cGZWMFJib1YxTjlGQ2YwLXNkUGtCZW9ZOVhOcFVUMjQyOExLd2NuY0xybGNHNmtYUlNYNkEzTTAyeFQ0dk5MVXJhZEZJMkhwcV9JQlVWbWJDbE1kcF90c0cyNmozaXZrdy1ySmJ4UjRQMzhnSjBoU3hFcXQtNWxYNjgyNzBCM3BHSDY4MHlMdFFqRjNnSzFvb3czMjdkN2l0ZElFenFrcFBwVHZDZmFTVUxRVndMNVZKUm5GcUFKQnJHb3U1ejMyekFYYUpBeEhfcHYyQQ?oc=5",
+    "source": "Business Standard",
+    "date": "26 Dec",
+    "outlets": 3,
+    "also": [
+     "The Hindu",
+     "ThePrint"
+    ],
+    "lean": "LR",
+    "sites": 38,
     "wiki": false
    },
    {
-    "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
-    "source": "Reuters India",
-    "date": "25 Dec",
-    "outlets": 4,
+    "title": "West Bengal | The Yogification of Suvendu Adhikari",
+    "url": "https://www.indiatoday.in/magazine/nation/story/20261130-west-bengal-the-yogification-of-suvendu-adhikari-3043033-2026-11-21?utm_source=rss",
+    "source": "India Today",
+    "date": "21 Nov",
+    "outlets": 3,
     "also": [
-     "Business Standard",
-     "The Hindu",
-     "Times of India"
+     "BBC",
+     "Hindustan Times"
     ],
     "lean": "LCR",
-    "sites": 36,
-    "wiki": true
+    "sites": 0,
+    "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Finnish president says downed object was likely a Russian cruise missile",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
     "source": "AP",
-    "date": "25 Dec",
-    "outlets": 6,
+    "date": "26 Dec",
+    "outlets": 4,
     "also": [
-     "Economic Times",
+     "BBC",
+     "Business Standard",
+     "NPR"
+    ],
+    "lean": "LCR",
+    "sites": 45,
+    "wiki": false
+   },
+   {
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "source": "NPR",
+    "date": "26 Dec",
+    "outlets": 5,
+    "also": [
+     "AP",
+     "Al Jazeera",
+     "BBC"
+    ],
+    "lean": "LC",
+    "sites": 7,
+    "wiki": false
+   },
+   {
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "27 Dec",
+    "outlets": 4,
+    "also": [
+     "Al Jazeera",
      "Reuters",
      "The Hindu"
     ],
-    "lean": "LCR",
-    "sites": 63,
-    "wiki": false
-   },
-   {
-    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
-    "source": "AP",
-    "date": "26 Dec",
-    "outlets": 5,
-    "also": [
-     "BBC",
-     "NPR",
-     "Reuters"
-    ],
-    "lean": "LCR",
-    "sites": 18,
-    "wiki": false
-   },
-   {
-    "title": "Retirement home fire kills 14, injures eight in Brazil",
-    "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-    "source": "The Hindu World",
-    "date": "26 Dec",
-    "outlets": 5,
-    "also": [
-     "BBC",
-     "NDTV",
-     "The Guardian"
-    ],
-    "lean": "LCR",
-    "sites": 21,
+    "lean": "LC",
+    "sites": 74,
     "wiki": true
    }
   ],
   "business": [
    {
-    "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-    "source": "Reuters India Business",
-    "date": "25 Dec",
+    "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+    "source": "Reuters Business",
+    "date": "26 Dec",
     "outlets": 3,
     "also": [
-     "Business Standard",
-     "The Hindu"
+     "Mint",
+     "WSJ"
     ],
-    "lean": "LCR",
-    "sites": 18,
+    "lean": "CR",
+    "sites": 13,
     "wiki": false
    },
    {
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "24 Dec",
+    "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
+    "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
+    "source": "Mint",
+    "date": "27 Dec",
     "outlets": 3,
     "also": [
-     "Business Standard",
-     "The Guardian"
+     "The Hindu",
+     "Times of India"
     ],
-    "lean": "LCR",
-    "sites": 2,
-    "wiki": false
-   },
-   {
-    "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal",
-    "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
-    "source": "Hindu BusinessLine",
-    "date": "25 Dec",
-    "outlets": 3,
-    "also": [
-     "Economic Times",
-     "ThePrint"
-    ],
-    "lean": "LR",
+    "lean": "LC",
     "sites": 11,
+    "wiki": false
+   },
+   {
+    "title": "Coinbase hit by hack as attackers steal 'small amount' of corporate cash",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWS1nQ1owcmtuOEFIZUc0QVJlVmUydE5IMy1RcmQ5MXhsYzhRNmhaSWV4S0ZNWWtPb2haVGhTeDNCdFpRNXZFMUotVEpLNWFsSmZVc0paMjRibkJHanprQ2o1a3E3YkNFWEcwNE05bkszVE1LTE5lWVNyYWpOSnFZYktvWEVHTXk1RTlkbXZqYV9KOUd1aktoLUM1emh6SWhaOEFSWWVucWpTRXN4bU4xNTNSYnJFU2FGQVZGY1l3ZEsyemJfOGtqTkktaUNUTF9z0gHWAUFVX3lxTFBwWEx6dlhEZlNfcTROZXlnNGNyb3Z4VWh3SVpDdnZyZ3ZyT3pjenZtWmFvN3ZvTVZXNVRyNnRueE9tSno4d0tveVB4UFNUcHJjaDBaTlFsaVBFc3pqUmtESFNVQTlVT0tsdXQ2VllNZVA5WWI0aUY4UWtXV2RHWVpoNnU2My1HRVJIRndXZjEzV0JDYlZSUnZySDVLQWNnM3VFeTlNU1R5U3JnOGpQYUt4LUkxUHRWQXNxM1ljc3FsSUlfQTRMdTFiZkttQ0hjQVpnT3BFeXc?oc=5",
+    "source": "Business Standard",
+    "date": "27 Dec",
+    "outlets": 2,
+    "also": [
+     "Reuters"
+    ],
+    "lean": "CR",
+    "sites": 42,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDVieks0YkUzRXZNb3FBaV83cmU0MFFUZDdsV2gzUzkwWTVkY0E3YWlKaFJOckF2VThaMmtpRVFidHg0U2RPZjd4TmpfcE5YX1JzZF8yblMyTUhkb00yZjVvLVpkZkhPQWpBdnNkTjZMQlM3UWxSN2NlTnBtZW9MY3paakw1Ulk1RnN1T21BRldYb01OUkdrOHFuRUlLRmJ5X3lDNDR6d9IBrgFBVV95cUxPTi14OHpneDZURWtuamMtRER0V0hmbHlIU1dNQko5RVdYZmZzNWUybUtPYmlLY1k4VzUxMnA4d2Z1OVB1akN3ZFJFZlUydktsOVVGTk9OMmZ6TkM0aGxlVHdXLW9BSGV2RGJfYkdjZ0pHLTRtSE1BdktVc2FKVTBZZkNSV0Nlclp3dUdKd3ZEUHNrTFZCTTZFVTRsNVdTc3h6VmlOODNQRkl5Yl9JZlE?oc=5",
+   "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
+   "url": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
    "source": "Indian Express Explained",
-   "date": "26 Dec"
+   "date": "27 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
-    "url": "https://www.livemint.com/money/personal-finance/listed-reits-vs-real-estate-mutual-funds-explained-key-differences-2026-returns-and-which-investment-came-out-on-top-11798263815808.html",
+    "title": "Maintenance after 18: Why Karnataka High Court upheld ₹25,000 monthly support for a daughter pursuing BTech",
+    "url": "https://www.livemint.com/money/maintenance-after-18-why-karnataka-high-court-upheld-rs-25-000-monthly-support-for-a-daughter-pursuing-btech-11798355651121.html",
     "source": "Mint Money",
-    "date": "26 Dec"
+    "date": "27 Dec"
    },
    {
-    "title": "Looking to invest in company FDs? Check interest rates across 10 companies, with returns of up to 8.95%",
-    "url": "https://www.livemint.com/money/personal-finance/looking-to-invest-in-company-fds-check-interest-rates-across-10-companies-with-returns-of-up-to-895-11798210932229.html",
+    "title": "No promised returns, no property possession: Chandigarh consumer forum orders Zirakpur developer to refund ₹90 lakh",
+    "url": "https://www.livemint.com/money/no-promised-returns-no-property-possession-chandigarh-consumer-forum-orders-zirakpur-developer-to-refund-rs-90-lakh-11798355162415.html",
     "source": "Mint Money",
-    "date": "26 Dec"
+    "date": "27 Dec"
    }
   ],
   "PRD": [
@@ -190,6 +187,18 @@
     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
     "source": "One Useful Thing",
     "date": "30 Nov"
+   },
+   {
+    "title": "This solution defies* expectations",
+    "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+    "source": "Andrej Karpathy",
+    "date": "16 Dec"
+   },
+   {
+    "title": "16 ants on a circle",
+    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+    "source": "Andrej Karpathy",
+    "date": "11 Dec"
    }
   ],
   "FINAL": [
@@ -208,7 +217,7 @@
   ]
  },
  "audit": {
-  "wiki_items": 15,
+  "wiki_items": 24,
   "matched": 2,
   "total": 9,
   "by_section": {
@@ -219,7 +228,7 @@
   "note": "",
   "feeds_ok": [
    "The Hindu:15",
-   "Indian Express (via gnews):15",
+   "Indian Express:15",
    "Hindustan Times:15",
    "NDTV:15",
    "Times of India:15",
@@ -230,7 +239,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:12",
+   "DW:13",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
@@ -249,17 +258,17 @@
    "Reuters Business:15",
    "The Guardian Business:15",
    "WSJ Business:15",
-   "Indian Express Explained (via gnews):2",
+   "Indian Express Explained:2",
    "Mint Money:2",
    "Lenny's Newsletter:2",
    "One Useful Thing:2",
+   "Andrej Karpathy:2",
    "One Useful Thing:2"
   ],
   "feeds_failed": [
    "CA Rachana Ranade: HTTPError",
    "Exponent: HTTPError",
    "3Blue1Brown: HTTPError",
-   "Andrej Karpathy: HTTPError",
    "Vinh Giang: HTTPError"
   ],
   "notes": []
