@@ -1,164 +1,177 @@
 {
- "updated": "2026-12-27T07:34+00:00",
+ "updated": "2026-12-28T08:34+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "26 Dec",
-    "outlets": 7,
+    "title": "Sheikh Hasina Return Live Updates: \"Will Again Try To Go Back To My Country\": Sheikh Hasina To Stay In India",
+    "url": "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand",
+    "source": "NDTV",
+    "date": "28 Dec",
+    "outlets": 9,
     "also": [
      "AP",
-     "Business Standard",
-     "NDTV"
-    ],
-    "lean": "LCR",
-    "sites": 3,
-    "wiki": true
-   },
-   {
-    "title": "2 dead following avalanche in Ladakh, 19 rescued near Srinagar-Leh highway",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2lGbU0xUmR2RUd1MUQ0NmZXLU5CRUR3OFBiNEs4V3VCS3lUUjBKQ25ycXQ4YjVLVHFVcWdNOWpNRzJDa2Y4TkF1NkdYUEJ5bTBKa0NQREVVVzNmTlVCMGY0VzAyVjYyclRWZ3VUVHg4aVFCQ0pYUXZIbEhIR1NJX2dnRzhpMDVodU5aVXNUaFBobkhTNzA2S2RQdXduMHdNZzhqWHJFUEdkQjA1N0RmdGdUa01LTjFpWGl6TDRmY1lQSm56WkV6VnlSWjI0RGUyVnIzd9IB2gFBVV95cUxOZkVqTnR4cGZWMFJib1YxTjlGQ2YwLXNkUGtCZW9ZOVhOcFVUMjQyOExLd2NuY0xybGNHNmtYUlNYNkEzTTAyeFQ0dk5MVXJhZEZJMkhwcV9JQlVWbWJDbE1kcF90c0cyNmozaXZrdy1ySmJ4UjRQMzhnSjBoU3hFcXQtNWxYNjgyNzBCM3BHSDY4MHlMdFFqRjNnSzFvb3czMjdkN2l0ZElFenFrcFBwVHZDZmFTVUxRVndMNVZKUm5GcUFKQnJHb3U1ejMyekFYYUpBeEhfcHYyQQ?oc=5",
-    "source": "Business Standard",
-    "date": "26 Dec",
-    "outlets": 3,
-    "also": [
-     "The Hindu",
-     "ThePrint"
-    ],
-    "lean": "LR",
-    "sites": 38,
-    "wiki": false
-   },
-   {
-    "title": "West Bengal | The Yogification of Suvendu Adhikari",
-    "url": "https://www.indiatoday.in/magazine/nation/story/20261130-west-bengal-the-yogification-of-suvendu-adhikari-3043033-2026-11-21?utm_source=rss",
-    "source": "India Today",
-    "date": "21 Nov",
-    "outlets": 3,
-    "also": [
-     "BBC",
+     "Al Jazeera",
      "Hindustan Times"
     ],
     "lean": "LCR",
-    "sites": 0,
+    "sites": 16,
+    "wiki": true
+   },
+   {
+    "title": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5",
+    "source": "Reuters India",
+    "date": "28 Dec",
+    "outlets": 2,
+    "also": [
+     "Business Standard"
+    ],
+    "lean": "CR",
+    "sites": 5,
+    "wiki": false
+   },
+   {
+    "title": "Three killed, 34 injured as two T.N. govt. buses collide head-on near Sriperumbudur",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/three-killed-34-injured-as-two-tn-govt-buses-collide-head-on-near-sriperumbudur/article71864376.ece",
+    "source": "The Hindu",
+    "date": "28 Dec",
+    "outlets": 3,
+    "also": [
+     "Hindustan Times",
+     "ThePrint"
+    ],
+    "lean": "LR",
+    "sites": 1,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-    "source": "AP",
-    "date": "26 Dec",
-    "outlets": 4,
-    "also": [
-     "BBC",
-     "Business Standard",
-     "NPR"
-    ],
-    "lean": "LCR",
-    "sites": 45,
-    "wiki": false
-   },
-   {
-    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "title": "Trump says U.S. launched 'precision strike' against Cuba",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
     "source": "NPR",
-    "date": "26 Dec",
-    "outlets": 5,
+    "date": "28 Dec",
+    "outlets": 8,
     "also": [
      "AP",
      "Al Jazeera",
-     "BBC"
+     "Business Standard"
     ],
-    "lean": "LC",
-    "sites": 7,
-    "wiki": false
+    "lean": "LCR",
+    "sites": 93,
+    "wiki": true
    },
    {
-    "title": "Hezbollah's top military commander killed in Israeli air strike",
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+    "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+    "source": "DW",
     "date": "27 Dec",
-    "outlets": 4,
+    "outlets": 6,
     "also": [
      "Al Jazeera",
-     "Reuters",
-     "The Hindu"
+     "Mint",
+     "NPR"
     ],
-    "lean": "LC",
-    "sites": 74,
+    "lean": "LCR",
+    "sites": 68,
     "wiki": true
+   },
+   {
+    "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+    "source": "WSJ",
+    "date": "28 Dec",
+    "outlets": 4,
+    "also": [
+     "NPR",
+     "Reuters",
+     "Times of India"
+    ],
+    "lean": "LCR",
+    "sites": 49,
+    "wiki": false
    }
   ],
   "business": [
    {
-    "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-    "source": "Reuters Business",
-    "date": "26 Dec",
+    "title": "Gold Falls Amid Expectations for More Rate Hikes",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhRQnlsLUQ0ZTQxZmZxVlRWQUJja0lKalJjVFBRdUhZbGl1eUVIOEJrODBBeEVRTDRuaHNqa3pKQVc2dlJBd3pjeS1PQ2M4YUl2dVlnVmhCVmFISnExXzRKbVdmRHNuNFBBSjh1cHQ0NS1Gak1jaFNrX1hlc3FGWXRlaWF1eE5YSktfR0hDOUEtZkRaWUtuZk9MdjRqQ2RNUGZuYWZ1QnU?oc=5",
+    "source": "WSJ Business",
+    "date": "28 Dec",
+    "outlets": 5,
+    "also": [
+     "Business Standard",
+     "Economic Times",
+     "Reuters"
+    ],
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5",
+    "source": "Business Standard",
+    "date": "27 Dec",
+    "outlets": 3,
+    "also": [
+     "Reuters",
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Anjali Labtech makes stellar debut, lists at 50% premium over IPO price",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR3YwTkZHQTZoN3o2VGw0cV9QSHhLMWFKUWhVR1l2RjI5elFUa3NZUEFUWjFOSTNTY3RaYmlHMnZOM1g3SG9JQmVQZUV4X3RMYVQ0cF94Z2w3OUszT25GYUNBM0tnSW40X2lyZWRKMG9XVnpaRXJBQXJvNTRFTW9PVzl0c2F2LWVnS1BxeEdSejRNTGxUVW12ajd4ZnlpZG9HNlRXNXp4VkRDamR2bXpaaERvMnpKNDA0aGZDX0FXbktnWTFOT1ZzSmhGS0ZIZk1oVkHSAdcBQVVfeXFMUGd3VlI0QTc5TXY3ckdlZ0VkYi1PdEV4NmlBM1hrSnhBaHpsQWtsTFJDQWVpS013amVkcGQ2eEgxNjk2UDZYUzZBQlV6anh4a3JuOVUwNHpkOTNGNXZ5MW5CUmo5TWI5UDl2TmczYk5nVklDT0I0U2hib3NPWGw1X3pSODNwZzdsQUI3MkdCZ3FPamJzTUo2MUNIMnc4emk3YnlPRUJmM1ZFWmE2LWZPQnhfeWpQV2huRUt4ZHZneW9HMUt5ZldmaFIxbHlTbmt0V2gzaGhEaTA?oc=5",
+    "source": "Business Standard",
+    "date": "28 Dec",
     "outlets": 3,
     "also": [
      "Mint",
-     "WSJ"
+     "The Hindu"
     ],
-    "lean": "CR",
-    "sites": 13,
-    "wiki": false
-   },
-   {
-    "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-    "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
-    "source": "Mint",
-    "date": "27 Dec",
-    "outlets": 3,
-    "also": [
-     "The Hindu",
-     "Times of India"
-    ],
-    "lean": "LC",
-    "sites": 11,
-    "wiki": false
-   },
-   {
-    "title": "Coinbase hit by hack as attackers steal 'small amount' of corporate cash",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWS1nQ1owcmtuOEFIZUc0QVJlVmUydE5IMy1RcmQ5MXhsYzhRNmhaSWV4S0ZNWWtPb2haVGhTeDNCdFpRNXZFMUotVEpLNWFsSmZVc0paMjRibkJHanprQ2o1a3E3YkNFWEcwNE05bkszVE1LTE5lWVNyYWpOSnFZYktvWEVHTXk1RTlkbXZqYV9KOUd1aktoLUM1emh6SWhaOEFSWWVucWpTRXN4bU4xNTNSYnJFU2FGQVZGY1l3ZEsyemJfOGtqTkktaUNUTF9z0gHWAUFVX3lxTFBwWEx6dlhEZlNfcTROZXlnNGNyb3Z4VWh3SVpDdnZyZ3ZyT3pjenZtWmFvN3ZvTVZXNVRyNnRueE9tSno4d0tveVB4UFNUcHJjaDBaTlFsaVBFc3pqUmtESFNVQTlVT0tsdXQ2VllNZVA5WWI0aUY4UWtXV2RHWVpoNnU2My1HRVJIRndXZjEzV0JDYlZSUnZySDVLQWNnM3VFeTlNU1R5U3JnOGpQYUt4LUkxUHRWQXNxM1ljc3FsSUlfQTRMdTFiZkttQ0hjQVpnT3BFeXc?oc=5",
-    "source": "Business Standard",
-    "date": "27 Dec",
-    "outlets": 2,
-    "also": [
-     "Reuters"
-    ],
-    "lean": "CR",
-    "sites": 42,
+    "lean": "LR",
+    "sites": null,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
-   "url": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
+   "title": "India’s growth holds up in 2026, but key challenges lie ahead",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbU5ROUd6RXBmNUV3czRMR0U2Q3JGS0FFb0RJN0h2b1dqMTdLY1lVVjBRV1dSTzYzdHh1ZjFvZk83SHpvLWJxXy03d1hBajBlT1F0OWhsQ3JTc2x3TEZraFdGcTVnalRRLU93akxoNUpXWW5XNWxpb253NXcyQ3VIcmRWa3hrQUdhaTAxZlg5c0JDYkdNQ0RNRF9DSk5kOGZqLV8xNExYTU5iOGZ2bEMyLXUzRDkwbTJ0VlB6NVF6RWY4S2dXQlowVUlNb9IB0gFBVV95cUxNZC14SHJhVlB4NVlleDl0WVRxZm83R0MyVW83X3lLUWhmNmNRWUdPZUo4VmVyaWdKaVpjZWI3VVpOU0ZzM0wzTFNya2RDaXdtMHpiQXZSc2RCaFJncUhPRlVmQ1VBN1kzeVZhU3VpQ0pKWXg3LUJ6amhjS2l3a1BNa2czeTA0eGZHZEtla3BOaWFSRUUycGstakNxVEppa1o0MjVrQ2VZRFdWRjFNUlJVdXhRZldoWTl3cWIwTjFDZndJYTRkTUhmUlhmNlA0dzdWWFE?oc=5",
    "source": "Indian Express Explained",
-   "date": "27 Dec"
+   "date": "28 Dec"
   }
  ],
  "courses": {
   "FIN": [
    {
-    "title": "Maintenance after 18: Why Karnataka High Court upheld ₹25,000 monthly support for a daughter pursuing BTech",
-    "url": "https://www.livemint.com/money/maintenance-after-18-why-karnataka-high-court-upheld-rs-25-000-monthly-support-for-a-daughter-pursuing-btech-11798355651121.html",
-    "source": "Mint Money",
-    "date": "27 Dec"
+    "title": "Ready to Move in OR Under construction Property? Which is Better? (Hindi)| CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=v6N4EJA1lFg",
+    "source": "CA Rachana Ranade",
+    "date": "25 Dec"
    },
    {
-    "title": "No promised returns, no property possession: Chandigarh consumer forum orders Zirakpur developer to refund ₹90 lakh",
-    "url": "https://www.livemint.com/money/no-promised-returns-no-property-possession-chandigarh-consumer-forum-orders-zirakpur-developer-to-refund-rs-90-lakh-11798355162415.html",
+    "title": "IREDA Stock Jumps After 6-Day Fall: What could be the reason? (Hindi) | CA Rachana Ranade | #shorts",
+    "url": "https://www.youtube.com/shorts/PbwGiyl2dz0",
+    "source": "CA Rachana Ranade",
+    "date": "23 Dec"
+   },
+   {
+    "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
+    "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html",
     "source": "Mint Money",
-    "date": "27 Dec"
+    "date": "28 Dec"
+   },
+   {
+    "title": "CM Kamal Yojana ₹10,000 first instalment delayed? CM Yogi Adityanath gives update — What you must know",
+    "url": "https://www.livemint.com/money/cm-kamal-yojana-10-000-first-instalment-delayed-cm-yogi-adityanath-gives-update-what-you-must-know-11798440110991.html",
+    "source": "Mint Money",
+    "date": "28 Dec"
    }
   ],
   "PRD": [
@@ -189,16 +202,16 @@
     "date": "30 Nov"
    },
    {
-    "title": "This solution defies* expectations",
-    "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
-    "source": "Andrej Karpathy",
-    "date": "16 Dec"
+    "title": "Gorgeous visual proof of Cayley's gorgeous formula",
+    "url": "https://www.youtube.com/watch?v=l36Aa1Hf5Zg",
+    "source": "3Blue1Brown",
+    "date": "24 Dec"
    },
    {
-    "title": "16 ants on a circle",
-    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
-    "source": "Andrej Karpathy",
-    "date": "11 Dec"
+    "title": "Parity of permutations, impossible puzzles and the magical determinant",
+    "url": "https://www.youtube.com/watch?v=rUiulWItECQ",
+    "source": "3Blue1Brown",
+    "date": "11 Apr"
    }
   ],
   "FINAL": [
@@ -217,18 +230,18 @@
   ]
  },
  "audit": {
-  "wiki_items": 24,
-  "matched": 2,
+  "wiki_items": 31,
+  "matched": 3,
   "total": 9,
   "by_section": {
    "india": "1/3",
-   "world": "1/3",
+   "world": "2/3",
    "business": "0/3"
   },
   "note": "",
   "feeds_ok": [
    "The Hindu:15",
-   "Indian Express:15",
+   "Indian Express (via gnews):15",
    "Hindustan Times:15",
    "NDTV:15",
    "Times of India:15",
@@ -258,19 +271,21 @@
    "Reuters Business:15",
    "The Guardian Business:15",
    "WSJ Business:15",
-   "Indian Express Explained:2",
+   "Indian Express Explained (via gnews):2",
+   "CA Rachana Ranade:2",
    "Mint Money:2",
    "Lenny's Newsletter:2",
+   "Exponent:0",
    "One Useful Thing:2",
+   "3Blue1Brown:2",
    "Andrej Karpathy:2",
    "One Useful Thing:2"
   ],
   "feeds_failed": [
-   "CA Rachana Ranade: HTTPError",
-   "Exponent: HTTPError",
-   "3Blue1Brown: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": []
+  "notes": [
+   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
+  ]
  }
 }
