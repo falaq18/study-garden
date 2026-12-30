@@ -1,60 +1,76 @@
 {
- "updated": "2026-12-29T08:39+00:00",
+ "updated": "2026-12-30T08:15+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
+    "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5",
+    "source": "Reuters India",
     "date": "29 Dec",
-    "outlets": 9,
+    "outlets": 6,
     "also": [
-     "AP",
-     "Hindustan Times",
+     "BBC",
+     "DW",
      "Indian Express"
     ],
     "lean": "LC",
-    "sites": 4,
-    "wiki": true
-   },
-   {
-    "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-    "source": "Reuters India",
-    "date": "28 Dec",
-    "outlets": 3,
-    "also": [
-     "Business Standard",
-     "The Hindu"
-    ],
-    "lean": "LCR",
-    "sites": 5,
+    "sites": 1,
     "wiki": false
    },
    {
-    "title": "Sailor killed after drone strikes vessel carrying 17 Indian seafarers near UAE",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNm44Z2xjUnI1SHJjVmJpVktMZUIwc19HSnlGaEREZDhsdTdETTIyNnRDWW1HS2xtOWd6LU56blRFazBuUmFINWxjelhjRTZfbC1EVERidjFVUm1DaUZxN0V3TXR3cmFScGp6UjhZdFNyN2ZEY3FheTVaRUJoME1OSEo4V3RxemhuaTEwek1VbVZxZEtsVzF0X09rVmZ0ME90SlpIRWRlZGZoNDY2TmRod05ENFVNR2c0b2xQbUJBckw1WFFMaUdCTE9ZTkZXTGxzQ2l1VDhXbFZpMG5oUDNDZzA3YU5RYmVWZUR2MHEwOW96QUpjdmR3WVRyMmtkMUhkYjV6bmRzNFlGd2fSAZICQVVfeXFMTVF6WkY3aS1vbkVKTWtjSkRMNElLbVBjMnVnNGZMd0ZONVhvd3FrQnViM1NRMjYwVnBQUU5iaklhQ1Nhb0dJSFBDbThwa1JlU2w3ZGFJbjRwYXM5eFlmSkdMLTJlb1lMX08tdGhyQUh6YWs1bXRGMTdlSWdTMDRiSWFrQW1KR3o5LUR0cjlEZzhUdlBSNGhDWW1qemZfaXVXX2dxMm9seTY4REV3b1BlcXpnOXBaMjNKakdkTUg3anhhU1FpeUhXOUdON2NkOFFvcm9YeW5GRlJXdmpnRDFIbDU4MVlDbE52czF0N2J1TzFPZUt0LTJLclZVNjYweVRBRWhVWTU2aDRYNE5tc3AwMmhwdw?oc=5",
-    "source": "Indian Express",
-    "date": "29 Dec",
-    "outlets": 2,
+    "title": "Who is Pavan Kapoor? India's new foreign secretary takes charge, succeeds Vikram Misri",
+    "url": "https://timesofindia.indiatimes.com/india/who-is-pavan-kapoor-indias-new-foreign-secretary-takes-charge-succeeds-vikram-misri/articleshow/137162927.cms",
+    "source": "Times of India",
+    "date": "30 Dec",
+    "outlets": 4,
     "also": [
-     "BBC"
+     "Economic Times",
+     "Hindustan Times",
+     "The Hindu"
     ],
     "lean": "LC",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+    "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC India",
+    "date": "28 Dec",
+    "outlets": 3,
+    "also": [
+     "The Guardian",
+     "ThePrint"
+    ],
+    "lean": "LCR",
     "sites": null,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-    "source": "Reuters World",
-    "date": "28 Dec",
-    "outlets": 8,
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "30 Dec",
+    "outlets": 4,
     "also": [
-     "AP",
+     "Al Jazeera",
+     "Mint",
+     "The Guardian"
+    ],
+    "lean": "LC",
+    "sites": null,
+    "wiki": false
+   },
+   {
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "date": "30 Dec",
+    "outlets": 3,
+    "also": [
      "Al Jazeera",
      "Business Standard"
     ],
@@ -63,77 +79,59 @@
     "wiki": false
    },
    {
-    "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2ZvckttN2FyNDBUcEF0cXNkNnJ2RXNTWDJUWWRJOUs5eEt5ZldsYU9UamIzbVY5YjIwY1hxSEZPU0pwSFRfSVowQTI1WE1lbmxzdjZPQTFNWjlEMjNuSUlLblRhRllYSWlLMEhpdWtpWUlleV91SC1FOXJzUnRnTUtYQXRfQjliVllWLTZuSno2Njl1RFpwT1gtVG9JLTk4dWZ6OHRj?oc=5",
-    "source": "WSJ",
-    "date": "28 Dec",
-    "outlets": 5,
+    "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
+    "source": "AP",
+    "date": "29 Dec",
+    "outlets": 3,
     "also": [
-     "AP",
-     "BBC",
-     "Reuters"
+     "The Hindu",
+     "WSJ"
     ],
     "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "29 Dec",
-    "outlets": 7,
-    "also": [
-     "AP",
-     "Mint",
-     "NPR"
-    ],
-    "lean": "LC",
     "sites": null,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "date": "28 Dec",
-    "outlets": 4,
+    "title": "German police suspect deliberate blast after deadly building collapse",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFNfcGlfaW1NM2Y3dklXRWwxU3FKZEZEendNcjBSdmVVNEpzZkpBb0MzenpEb3FJcm92NmNyX1hpRTAwUzhCWTB4S0EwM0FVN1poaTZpRDdxaGNDQW8yb3BSaFZOQ3BReW9MUy1VSm5SdVN0LUdtNTB3NXAtdnc5dU5hWU1uV3MzS2luWUFKLUNaVkxMU3NISlNqcTQ5ajFvZU9ZX0VrWXVjOHd6eS1hV1ZiNlkycUxCclRtR1A4RnZ4NHFFNEhZ?oc=5",
+    "source": "Reuters Business",
+    "date": "29 Dec",
+    "outlets": 3,
     "also": [
-     "Business Standard",
-     "NPR",
-     "The Guardian"
+     "The Hindu",
+     "ThePrint"
     ],
     "lean": "LCR",
     "sites": null,
     "wiki": false
    },
    {
-    "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
-    "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
-    "source": "The Hindu Business",
-    "date": "29 Dec",
-    "outlets": 4,
+    "title": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
+    "url": "https://www.livemint.com/market/indian-condom-maker-erases-1-4-billion-on-derivatives-debut-11798617170388.html",
+    "source": "Mint",
+    "date": "30 Dec",
+    "outlets": 3,
     "also": [
-     "Economic Times",
-     "Mint",
-     "WSJ"
+     "Reuters",
+     "The Hindu"
     ],
-    "lean": "LR",
+    "lean": "LC",
     "sites": null,
     "wiki": false
    },
    {
-    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-    "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-    "source": "The Guardian Business",
-    "date": "23 Dec",
+    "title": "Dixon Tech slumps 12%, hits 7-month low; what's making Street nervous?",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1oeXUtNjlSOFFxSXV5ZGxIWlpYY0s0Z0FsY2c4b0h2WWFPbWFQYWI4S2tSOEE3NkxaU1R6bWZ5akRpaUZqTUF6dXJtSmI3cWZUeEkzcjF4S1pJTGZNeUhRNXpQcEd3U0VMRndLd0Vna1dGM2xJMS0tV0p1RG1yOGluX3UwckRBS0xoYjBhMUFaSk1xOWN5ZXBkUEE5QkFUZ05HZTVlWUR1OFJOSklzS29vNjJfWXdiZlF5NF81SGU5SU4wd0tNNnp5WElId9IB0wFBVV95cUxQdEJfbExBSzFvbS1TLV83TjBtRXc2T3ZGRWdIX0pELVlYTHo1RmhhZnpNNmlhQ1owbTNqQ2dDa3BOT3VwSWUzUlRhajVRTGdDZ3pzMDVocW52RktjRk5RQzNHSXR3VGNDbkdvaGxQNDlPeWFaUk02blVTZ3FUMGVsUmdfOWZYOThoeVlCSHNOVmgweHQ2VEI3VkpGZTl2R2dLV3pibnlabVY5U3E4dW9FcXBmYUJjUE9fYnhuT3d3RjJWbnJORm05MGZJb1FKOFNQRjlv?oc=5",
+    "source": "Business Standard",
+    "date": "30 Dec",
     "outlets": 2,
     "also": [
      "Reuters"
     ],
-    "lean": "LC",
+    "lean": "CR",
     "sites": null,
     "wiki": false
    }
@@ -141,14 +139,20 @@
  },
  "explainer": [
   {
-   "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTNWY2xVekFPeE1hT0paNW5ibDVRMmxRRl92N2J6QkNQWXhWWGlzWmxuVVNHcFUxUE5vSXZlZlBlaHo5SHJCN25odktpVnpvc2Q1ZlE5NUdvdWRsTzdUWWtGaGt6endSM19oV1lFNlQwMlh5X2JIbWE0WW5TeG9VcE83a1ozRTlZTkdLY2ZlRF9PRFJ6bFZFc3ZOeVRmM00yakZ4eFRGRG5DVWFvWlowUGZsejlZX0lxT1B6VmZ2RWpQOVdmOXJGUHAwUEHSAdMBQVVfeXFMUEJFRUJiYmxRc1MzV0FJZEdPNjhHMy1PLVd2YklyczBvWF83bVhTWVFWRUpSdWEweFlrbThYaHU1cVJpSndxaFpiY0pxR1lYVkZpRHNwOEhKZmhxbDd6QklmaG5yNGp1VDhyaElDWnEtbkFYTFV3d05qeEhJSkRTSEptZU5wbU5JeHVFNlRHVTh5RElYRGVqajVhOGpjdlN1MWVrdzBOclNfN2pyTlRpamNmSm1IUGliSXdCMW41dndnNzhLeGJGUDFOVlBpTjRfSWwwSQ?oc=5",
+   "title": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzFtZnZFNXRIejVrUnJXLTUyd1A5ZXRqT2pnV2xWVFptWFN2Y1FEaTJJU2liZUZLTDdRenZPVkw2elFIZDBTYjN3dTNXSlVFZ3RSZy1Lb1l1dGNZQ3ZLeWRTbGh3Y19EWWgzelRkb2R1b2xyQUJHNkxjekNFNXR6aFJMc2p5UkpvUXpXZGZxOVl5UlRfdXVtb0d6MXF3Q3dRQTg3RXp4ZzNZcDhtZTh5Wld4XzNnZmduYm05RdIBwwFBVV95cUxPSGdtVkZQM3ZsWXotME5Geml6bnV1TWdjYlpXeDlyUWFkblktZ0MyaGpDWDEyMWtZZTZzZV81ZW5NRUpsS2dkVnhPMTFDUVlua2wtVmJtZGV3UnJpcWIyRktBM0VkN3B6YnZJTW4xM3M2QWwtUWFLY25sbDFNSURVTm9TRktVUmtPVHRtbTRGUUtTOHJQNWJleTd5UDI3cDdsV29aWExiaWltRW11SFBjb2pqaFlWVkJGN01VS0xjM0VzVDQ?oc=5",
    "source": "Indian Express Explained",
-   "date": "28 Dec"
+   "date": "30 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Where Is Nifty 50 Headed in 2027? (Hindi) | CA Rachana Ranade",
+    "url": "https://www.youtube.com/watch?v=PvUwKD_CmHo",
+    "source": "CA Rachana Ranade",
+    "date": "29 Dec"
+   },
    {
     "title": "Ready to Move in OR Under construction Property? Which is Better? (Hindi)| CA Rachana Ranade",
     "url": "https://www.youtube.com/watch?v=v6N4EJA1lFg",
@@ -156,22 +160,16 @@
     "date": "25 Dec"
    },
    {
-    "title": "IREDA Stock Jumps After 6-Day Fall: What could be the reason? (Hindi) | CA Rachana Ranade | #shorts",
-    "url": "https://www.youtube.com/shorts/PbwGiyl2dz0",
-    "source": "CA Rachana Ranade",
-    "date": "23 Dec"
+    "title": "Don’t buy the rally, buy the goal",
+    "url": "https://www.livemint.com/money/personal-finance/ai-investing-long-term-financial-goals-11798609762486.html",
+    "source": "Mint Money",
+    "date": "30 Dec"
    },
    {
-    "title": "Loan guarantor: how a borrower’s default can put your own loans at risk",
-    "url": "https://www.livemint.com/money/personal-finance/loan-guarantor-risks-credit-score-liability-india-11798519897657.html",
+    "title": "Ghaziabad consumer panel directs NoBroker, Cherry Express to pay complainant ₹6,000 after misplacing his boxes",
+    "url": "https://www.livemint.com/money/ghaziabad-consumer-panel-directs-nobroker-cherry-express-to-pay-complainant-rs-6-000-after-misplacing-his-boxes-11798616608601.html",
     "source": "Mint Money",
-    "date": "29 Dec"
-   },
-   {
-    "title": "Best fixed deposit interest rates: These banks offer up to 7.4% on 3-year FDs. How much will ₹1 lakh grow?",
-    "url": "https://www.livemint.com/money/personal-finance/best-fixed-deposit-interest-rates-these-banks-offer-up-to-7-4-on-3-year-fds-how-much-will-1-lakh-grow-11798526604069.html",
-    "source": "Mint Money",
-    "date": "29 Dec"
+    "date": "30 Dec"
    }
   ],
   "PRD": [
@@ -230,11 +228,11 @@
   ]
  },
  "audit": {
-  "wiki_items": 26,
-  "matched": 1,
+  "wiki_items": 22,
+  "matched": 0,
   "total": 9,
   "by_section": {
-   "india": "1/3",
+   "india": "0/3",
    "world": "0/3",
    "business": "0/3"
   },
@@ -246,17 +244,19 @@
    "NDTV:15",
    "Times of India:15",
    "India Today:15",
+   "ThePrint (via gnews):15",
    "Business Standard (via gnews):15",
    "BBC India:15",
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:11",
+   "DW:12",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
    "The Guardian:15",
    "NPR:10",
+   "The Telegraph (via gnews):15",
    "WSJ:15",
    "The Hindu World:15",
    "Mint:15",
@@ -280,8 +280,6 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
-   "ThePrint: HTTPError",
-   "The Telegraph: HTTPError",
    "Vinh Giang: HTTPError"
   ],
   "notes": [
