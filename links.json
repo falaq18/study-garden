@@ -1,152 +1,161 @@
 {
- "updated": "2026-12-30T08:15+00:00",
+ "updated": "2026-12-31T08:17+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5",
-    "source": "Reuters India",
-    "date": "29 Dec",
-    "outlets": 6,
-    "also": [
-     "BBC",
-     "DW",
-     "Indian Express"
-    ],
-    "lean": "LC",
-    "sites": 1,
-    "wiki": false
-   },
-   {
-    "title": "Who is Pavan Kapoor? India's new foreign secretary takes charge, succeeds Vikram Misri",
-    "url": "https://timesofindia.indiatimes.com/india/who-is-pavan-kapoor-indias-new-foreign-secretary-takes-charge-succeeds-vikram-misri/articleshow/137162927.cms",
+    "title": "Massive avalanche strikes J&amp;K's Gurez; dozens feared buried under snow",
+    "url": "https://timesofindia.indiatimes.com/india/massive-avalanche-strikes-gurez-area-of-jammu-and-kashmir/articleshow/137192064.cms",
     "source": "Times of India",
-    "date": "30 Dec",
-    "outlets": 4,
+    "date": "31 Dec",
+    "outlets": 5,
     "also": [
-     "Economic Times",
      "Hindustan Times",
-     "The Hindu"
+     "Indian Express",
+     "NDTV"
     ],
     "lean": "LC",
-    "sites": null,
-    "wiki": false
+    "sites": 4,
+    "wiki": true
    },
    {
-    "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-    "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC India",
-    "date": "28 Dec",
+    "title": "Zoho security incident: Employee accounts breached, application data safe",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnVrbVNUSkM5MkkwYTJQUHdUZ3pNTzJ0OFIzV2NDRkdLR0pzejJxYVZRc05zVllvOGQzQ2tadTM3TU5LV2NqeHBDYXJUSFpUSDBRcW5WYnQzLXVRLUt3TGJILVcyM1JvaDYxMko4NWRvdDJTS2h1cldLYkoyNXNIdURpN3ZVVS01SWIzNU5NWHBXUnRCVHRJX1hUNll3SEJURVJjalYxV3ZqZTZJRWVuVG9Oc3ctNnBBSnZIYzk3eExpOFBfVEIwMWxiZncwYjkwZGIwUtIB2gFBVV95cUxNcU9TYk5kclprVkZWaUI1bThhdU9BcldVM05CM2JwTjQ2RWtLNUQwTS1qcm02UzdwSUt3Y3VhSm9kamd2ektzQzlrREQzYVBzNTU2bmRNdzRWNHRoUG5NOEFQUnNRV3pIbGNGSFBsRUk5ZkExVHd5U0ktc2Zvb3VzYXp4blFnUzZESkx1TGVYbHlQYnhVVktrX1dXcE1OYjFQYl9FREJKeFFSa2pLTUdMVC01dXpEZ3YzTmZyNWFULXBtWnFpTnJaRzBLX3NmV01zRG8xdVVWWjVaQQ?oc=5",
+    "source": "Business Standard",
+    "date": "31 Dec",
     "outlets": 3,
     "also": [
-     "The Guardian",
-     "ThePrint"
+     "The Hindu",
+     "Times of India"
     ],
     "lean": "LCR",
-    "sites": null,
+    "sites": 37,
+    "wiki": false
+   },
+   {
+    "title": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5",
+    "source": "Reuters India",
+    "date": "30 Dec",
+    "outlets": 3,
+    "also": [
+     "Business Standard",
+     "The Hindu"
+    ],
+    "lean": "LCR",
+    "sites": 20,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "title": "African states condemn US strikes on Cuba",
+    "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+    "source": "DW",
+    "date": "30 Dec",
+    "outlets": 4,
+    "also": [
+     "NPR",
+     "Reuters",
+     "WSJ"
+    ],
+    "lean": "LCR",
+    "sites": 45,
+    "wiki": false
+   },
+   {
+    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "date": "30 Dec",
     "outlets": 4,
     "also": [
-     "Al Jazeera",
-     "Mint",
-     "The Guardian"
+     "AP",
+     "The Guardian",
+     "The Hindu"
     ],
     "lean": "LC",
-    "sites": null,
+    "sites": 32,
     "wiki": false
    },
    {
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "title": "World shares stay down after hawkish Fed minutes, oil drops",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+    "source": "Reuters World",
     "date": "30 Dec",
     "outlets": 3,
     "also": [
-     "Al Jazeera",
-     "Business Standard"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
-    "source": "AP",
-    "date": "29 Dec",
-    "outlets": 3,
-    "also": [
-     "The Hindu",
+     "Mint",
      "WSJ"
     ],
-    "lean": "LCR",
-    "sites": null,
+    "lean": "CR",
+    "sites": 9,
     "wiki": false
    }
   ],
   "business": [
    {
-    "title": "German police suspect deliberate blast after deadly building collapse",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFNfcGlfaW1NM2Y3dklXRWwxU3FKZEZEendNcjBSdmVVNEpzZkpBb0MzenpEb3FJcm92NmNyX1hpRTAwUzhCWTB4S0EwM0FVN1poaTZpRDdxaGNDQW8yb3BSaFZOQ3BReW9MUy1VSm5SdVN0LUdtNTB3NXAtdnc5dU5hWU1uV3MzS2luWUFKLUNaVkxMU3NISlNqcTQ5ajFvZU9ZX0VrWXVjOHd6eS1hV1ZiNlkycUxCclRtR1A4RnZ4NHFFNEhZ?oc=5",
-    "source": "Reuters Business",
-    "date": "29 Dec",
-    "outlets": 3,
-    "also": [
-     "The Hindu",
-     "ThePrint"
-    ],
-    "lean": "LCR",
-    "sites": null,
-    "wiki": false
-   },
-   {
-    "title": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
-    "url": "https://www.livemint.com/market/indian-condom-maker-erases-1-4-billion-on-derivatives-debut-11798617170388.html",
-    "source": "Mint",
+    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "source": "The Guardian Business",
     "date": "30 Dec",
-    "outlets": 3,
+    "outlets": 5,
     "also": [
+     "Mint",
      "Reuters",
      "The Hindu"
     ],
-    "lean": "LC",
-    "sites": null,
+    "lean": "LCR",
+    "sites": 37,
     "wiki": false
    },
    {
-    "title": "Dixon Tech slumps 12%, hits 7-month low; what's making Street nervous?",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1oeXUtNjlSOFFxSXV5ZGxIWlpYY0s0Z0FsY2c4b0h2WWFPbWFQYWI4S2tSOEE3NkxaU1R6bWZ5akRpaUZqTUF6dXJtSmI3cWZUeEkzcjF4S1pJTGZNeUhRNXpQcEd3U0VMRndLd0Vna1dGM2xJMS0tV0p1RG1yOGluX3UwckRBS0xoYjBhMUFaSk1xOWN5ZXBkUEE5QkFUZ05HZTVlWUR1OFJOSklzS29vNjJfWXdiZlF5NF81SGU5SU4wd0tNNnp5WElId9IB0wFBVV95cUxQdEJfbExBSzFvbS1TLV83TjBtRXc2T3ZGRWdIX0pELVlYTHo1RmhhZnpNNmlhQ1owbTNqQ2dDa3BOT3VwSWUzUlRhajVRTGdDZ3pzMDVocW52RktjRk5RQzNHSXR3VGNDbkdvaGxQNDlPeWFaUk02blVTZ3FUMGVsUmdfOWZYOThoeVlCSHNOVmgweHQ2VEI3VkpGZTl2R2dLV3pibnlabVY5U3E4dW9FcXBmYUJjUE9fYnhuT3d3RjJWbnJORm05MGZJb1FKOFNQRjlv?oc=5",
+    "title": "After Google Gemini breach, Anthropic reports attempted cyberattacks",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmVOa0N4QVdkaVRFUE8xU2JGZlNNeDc0T3VSR3lfREsxZ3FtMm5QQW95bUVNbWpTcVRhT0FWNXI2dlBNZzFrNmhEQzI1cUJWZVV3dXkwWWtlOXZXbmRQVTBXd0MxUHZwYUp2NmtfRUg0MmlENXk0X2JYa09WOXlHUzdULVZWNUFBZk1NWFJjU3Vjc2RFRlhvRGNaLXVaRWlGeWhOclVFV0ZNVzlWNWtOQ3dYRzlkY3JIalRwaEkyakFSbUNqdEdkZEEzNE5INGZvbHNTeW1PaWJpUdIB3wFBVV95cUxPNlRHWXlwTVBhYXJQdVowRFcySVFTeW5LVzBjQ0QyVEJvYnE1clp5c1lHUTQ4eUZzOGphOGVVbVFYVDBRYjM3Ui1vNEJlZ0dueTgyRGh6d1R2dnNRMExOZU9EMmFwZ3dma0hhQm5sY2dBcEh1RFZ5Si1UOHJWWkZMRG5ZeWNZNWktUFpMVW94VkRrVC1lRVlZa3M2WEg3Z1J5c1ZibWRzTFQ0TS1ILUJCdHl0b1dWbFY5WTAyTFFtSmowaHMwYkd2NzBOYTBQa0dBejh1R2c4dXh4M3VVOVVJ?oc=5",
     "source": "Business Standard",
-    "date": "30 Dec",
-    "outlets": 2,
+    "date": "31 Dec",
+    "outlets": 4,
     "also": [
-     "Reuters"
+     "AP",
+     "Reuters",
+     "The Guardian"
     ],
-    "lean": "CR",
-    "sites": null,
+    "lean": "LCR",
+    "sites": 17,
+    "wiki": false
+   },
+   {
+    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "date": "31 Dec",
+    "outlets": 3,
+    "also": [
+     "Reuters",
+     "The Guardian"
+    ],
+    "lean": "LC",
+    "sites": 41,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzFtZnZFNXRIejVrUnJXLTUyd1A5ZXRqT2pnV2xWVFptWFN2Y1FEaTJJU2liZUZLTDdRenZPVkw2elFIZDBTYjN3dTNXSlVFZ3RSZy1Lb1l1dGNZQ3ZLeWRTbGh3Y19EWWgzelRkb2R1b2xyQUJHNkxjekNFNXR6aFJMc2p5UkpvUXpXZGZxOVl5UlRfdXVtb0d6MXF3Q3dRQTg3RXp4ZzNZcDhtZTh5Wld4XzNnZmduYm05RdIBwwFBVV95cUxPSGdtVkZQM3ZsWXotME5Geml6bnV1TWdjYlpXeDlyUWFkblktZ0MyaGpDWDEyMWtZZTZzZV81ZW5NRUpsS2dkVnhPMTFDUVlua2wtVmJtZGV3UnJpcWIyRktBM0VkN3B6YnZJTW4xM3M2QWwtUWFLY25sbDFNSURVTm9TRktVUmtPVHRtbTRGUUtTOHJQNWJleTd5UDI3cDdsV29aWExiaWltRW11SFBjb2pqaFlWVkJGN01VS0xjM0VzVDQ?oc=5",
+   "title": "From high-speed rail to penalties for linen theft: How the new Bill will change railway laws",
+   "url": "https://indianexpress.com/article/explained/railways-amendment-bill-2026-linen-theft-penalty-high-speed-rail-nia-11027898/",
    "source": "Indian Express Explained",
-   "date": "30 Dec"
+   "date": "31 Dec"
   }
  ],
  "courses": {
   "FIN": [
+   {
+    "title": "Where Is Nifty 50 Headed in 2027? (Hindi) | CA Rachana Ranade | #shorts",
+    "url": "https://www.youtube.com/shorts/GCt_iBdDwsA",
+    "source": "CA Rachana Ranade",
+    "date": "30 Dec"
+   },
    {
     "title": "Where Is Nifty 50 Headed in 2027? (Hindi) | CA Rachana Ranade",
     "url": "https://www.youtube.com/watch?v=PvUwKD_CmHo",
@@ -154,22 +163,16 @@
     "date": "29 Dec"
    },
    {
-    "title": "Ready to Move in OR Under construction Property? Which is Better? (Hindi)| CA Rachana Ranade",
-    "url": "https://www.youtube.com/watch?v=v6N4EJA1lFg",
-    "source": "CA Rachana Ranade",
-    "date": "25 Dec"
+    "title": "8th Pay Commission: Is unions' demand for 3.833 fitment factor realistic? Here's what govt's fiscal headroom reveals",
+    "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-is-unions-demand-for-3-833-fitment-factor-realistic-heres-what-govts-fiscal-headroom-reveals-11798697956022.html",
+    "source": "Mint Money",
+    "date": "31 Dec"
    },
    {
-    "title": "Don’t buy the rally, buy the goal",
-    "url": "https://www.livemint.com/money/personal-finance/ai-investing-long-term-financial-goals-11798609762486.html",
+    "title": "PM Viksit Bharat Rozgar Yojana: Who is eligible? EPFO explains five criteria employees must meet",
+    "url": "https://www.livemint.com/money/personal-finance/pm-viksit-bharat-rozgar-yojana-who-is-eligible-epfo-explains-five-criteria-employees-must-meet-11798701998170.html",
     "source": "Mint Money",
-    "date": "30 Dec"
-   },
-   {
-    "title": "Ghaziabad consumer panel directs NoBroker, Cherry Express to pay complainant ₹6,000 after misplacing his boxes",
-    "url": "https://www.livemint.com/money/ghaziabad-consumer-panel-directs-nobroker-cherry-express-to-pay-complainant-rs-6-000-after-misplacing-his-boxes-11798616608601.html",
-    "source": "Mint Money",
-    "date": "30 Dec"
+    "date": "31 Dec"
    }
   ],
   "PRD": [
@@ -228,22 +231,21 @@
   ]
  },
  "audit": {
-  "wiki_items": 22,
-  "matched": 0,
+  "wiki_items": 23,
+  "matched": 1,
   "total": 9,
   "by_section": {
-   "india": "0/3",
+   "india": "1/3",
    "world": "0/3",
    "business": "0/3"
   },
   "note": "",
   "feeds_ok": [
    "The Hindu:15",
-   "Indian Express (via gnews):15",
+   "Indian Express:15",
    "Hindustan Times:15",
    "NDTV:15",
    "Times of India:15",
-   "India Today:15",
    "ThePrint (via gnews):15",
    "Business Standard (via gnews):15",
    "BBC India:15",
@@ -269,7 +271,7 @@
    "Reuters Business:15",
    "The Guardian Business:15",
    "WSJ Business:15",
-   "Indian Express Explained (via gnews):2",
+   "Indian Express Explained:2",
    "CA Rachana Ranade:2",
    "Mint Money:2",
    "Lenny's Newsletter:2",
@@ -280,10 +282,9 @@
    "One Useful Thing:2"
   ],
   "feeds_failed": [
+   "India Today: HTTPError",
    "Vinh Giang: HTTPError"
   ],
-  "notes": [
-   "pickup off: HTTPError HTTP Error 429: Too Many Requests"
-  ]
+  "notes": []
  }
 }
