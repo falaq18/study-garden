@@ -1,106 +1,86 @@
 {
- "updated": "2027-01-01T08:43+00:00",
+ "updated": "2027-01-02T08:04+00:00",
  "method": "spectrum-v2",
  "news": {
   "india": [
    {
-    "title": "Army airlifts 75 people from avalanche-hit Gurez sector in J-K, 107 rescued",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTW50THZKdng0QlZUZjRNQ29rbHZRSHZ1a29BdnNWY002U3c1NExlbWNYdmtwdVhveWFadFFnN1F4NWJ4VjZhZkpWSFBxRjJ6QjdzT09VWDF3LWlQb2trU2VKN3JhZjVZeDdyWEx0dHlZaG9uTXNXSkp6SDlNYmY5NjE2RENTRHlfR3QtWExfVFNIVHpENE02WVN4VWJGY1FJWHR2OExCTTdWekJ4dHZNbmtRRTlITmZBZnpGb01pamtaN1doNGppQjRJYXFObVpmbFFB0gHYAUFVX3lxTFBKYVB5bGlTblFrSUpJX1Nod1hSOERjeDBaRzBqNDNOR0lDWEdCNUp3SXBlTEdMbXNwTG1uWE41TXJFWE8zNFpjMmtVZU9Gc0NzVnNmVWxnWm10YURZLTV2OElaY05rQWJURU1PN05nWlAxc29lUWpNSEtELVU5WERJWUZtQndkM2FwYnE3cmQwZ3BWU05JaUY5TWRmN1hUR2hUaHNfRlJrUE9OUWdKNVFYNExQdTYtczZVZmphd29ieDlmOTJpRnRfcWUtTVJIb3dmYWt1cG1nXw?oc=5",
-    "source": "Business Standard",
-    "date": "1 Jan",
-    "outlets": 4,
+    "title": "'Ready To Contribute Towards Peace': PM Modi As US, Iran Trade Strikes",
+    "url": "https://www.ndtv.com/india-news/pm-modi-on-new-us-iran-attacks-middle-east-tensions-ready-to-contribute-towards-peace-12541103#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2 Jan",
+    "outlets": 3,
     "also": [
-     "Economic Times",
      "The Hindu",
      "Times of India"
     ],
-    "lean": "LCR",
-    "sites": 24,
+    "lean": "LC",
+    "sites": 12,
     "wiki": false
    },
    {
-    "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
-    "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
-    "source": "The Hindu",
-    "date": "1 Jan",
-    "outlets": 4,
+    "title": "'Can develop 10 alternatives if Twitter pulls out of India': Vaishnaw warns tech giants",
+    "url": "https://timesofindia.indiatimes.com/india/india-can-roll-out-10-alternatives-if-twitter-shuts-down-says-ashwini-vaishnaw-says-govt-ready-to-support-companies/articleshow/137241391.cms",
+    "source": "Times of India",
+    "date": "2 Jan",
+    "outlets": 3,
     "also": [
-     "BBC",
-     "Mint",
-     "ThePrint"
+     "NDTV",
+     "The Hindu"
     ],
-    "lean": "LCR",
+    "lean": "LC",
     "sites": 4,
     "wiki": false
    },
    {
-    "title": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J-K CM",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFpIdkhhbVhtQjZTZl9KajN6c0g5QWhCb1psd1o3eEdUN0JPVTZZNjF2ZHNjTDFBaWkyMlU4RDZrLU14LTU3X0RuUXppZjM2NG81RVhLQ2d4Z0wybDdHMXNPZjQ5ZDJJQjZESTk4aF9Ta195OUpTS3dpUEVQWGc4NkJfNlIwVDljT0I4LVlyNkJKRHJpQ1gwcG1OZDJrU0pZeDdIRHVOMWpNODdyWXdJeE9PUUdINC11Xy1HdTNyUmNSZEVKM19UTWJKaWnSAdIBQVVfeXFMUFlBbmh3TkFpa1AteXBuVE5ubnVuSVFtUUVLMlh1SGs3eVFJLTJxZUMwV3djMXZBZmJJZnNPVnZWby1IWTVhUDJseDRyLWhvdUhaZWVIb0JDMkdTYVFHU2x1NllpYVBOMEZmT2d1UkZaa0J5Nk1LSzBUMkZ6bEFxYmpRTWRuLVBFekZ1MVhZR3F1LXBsa2lCTDBScjJVUkx5NC0tR2w0a0t1MXE1Vk1OU3BWTlpnTzJIaDZFXzRBdzNUQW5RclFlWXVndng0dlBZNV9B?oc=5",
-    "source": "Business Standard",
-    "date": "1 Jan",
-    "outlets": 3,
+    "title": "Trump Declassifies Iran's 'Assassination Plot' Intel To Justify Fresh Strikes",
+    "url": "https://www.ndtv.com/world-news/trump-declassifies-irans-assassination-plot-intel-to-justify-fresh-strikes-12541081#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2 Jan",
+    "outlets": 2,
     "also": [
-     "Hindustan Times",
-     "The Hindu"
+     "Reuters"
     ],
-    "lean": "LR",
-    "sites": 30,
+    "lean": "LC",
+    "sites": 34,
     "wiki": false
    }
   ],
   "world": [
    {
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "1 Jan",
-    "outlets": 5,
+    "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "source": "Reuters World",
+    "date": "2 Jan",
+    "outlets": 8,
     "also": [
-     "Indian Express",
-     "Reuters",
-     "The Guardian"
+     "AP",
+     "Al Jazeera",
+     "BBC"
     ],
     "lean": "LCR",
-    "sites": 39,
-    "wiki": true
-   },
-   {
-    "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-    "source": "AP",
-    "date": "31 Dec",
-    "outlets": 6,
-    "also": [
-     "BBC",
-     "NDTV",
-     "The Guardian"
-    ],
-    "lean": "LCR",
-    "sites": 2,
+    "sites": 26,
     "wiki": false
    },
    {
-    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "date": "1 Jan",
+    "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+    "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2 Jan",
     "outlets": 5,
     "also": [
      "AP",
-     "Indian Express",
-     "NPR"
+     "Business Standard",
+     "NDTV"
     ],
-    "lean": "LC",
-    "sites": 41,
+    "lean": "LCR",
+    "sites": 83,
     "wiki": true
-   }
-  ],
-  "business": [
+   },
    {
-    "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-    "source": "Reuters Business",
-    "date": "31 Dec",
+    "title": "US raises tariffs on Canadian vehicles, auto parts",
+    "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+    "source": "DW",
+    "date": "1 Jan",
     "outlets": 4,
     "also": [
      "BBC",
@@ -108,45 +88,61 @@
      "WSJ"
     ],
     "lean": "LCR",
-    "sites": 24,
+    "sites": 96,
     "wiki": false
-   },
+   }
+  ],
+  "business": [
    {
-    "title": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates",
-    "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html",
-    "source": "Mint",
-    "date": "1 Jan",
-    "outlets": 4,
+    "title": "America drops 'Mother of all bombs' on Iran",
+    "url": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
+    "source": "Economic Times",
+    "date": "2 Jan",
+    "outlets": 9,
     "also": [
-     "Business Standard",
-     "Economic Times",
-     "Indian Express"
+     "AP",
+     "BBC",
+     "Business Standard"
     ],
-    "lean": "LR",
-    "sites": 13,
+    "lean": "LCR",
+    "sites": 78,
     "wiki": false
    },
    {
-    "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
-    "source": "Reuters India Business",
-    "date": "31 Dec",
-    "outlets": 2,
+    "title": "Dubai airport says some flights are delayed or cancelled",
+    "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+    "source": "Hindu BusinessLine",
+    "date": "2 Jan",
+    "outlets": 3,
     "also": [
-     "The Guardian"
+     "Economic Times",
+     "Reuters"
     ],
     "lean": "LC",
-    "sites": 6,
+    "sites": 45,
+    "wiki": false
+   },
+   {
+    "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+    "source": "Reuters India Business",
+    "date": "1 Jan",
+    "outlets": 2,
+    "also": [
+     "The Hindu"
+    ],
+    "lean": "LC",
+    "sites": 3,
     "wiki": false
    }
   ]
  },
  "explainer": [
   {
-   "title": "Kashmir avalanche: How avalanches occur, and how to survive one",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZTJ6aVpSV2NRQlc5OE5tNXFnTGg0UHVsMkN0TC1POFBVSG5YdDExVnFDeS1ZSnZnSlpWTTZyQlEyeXAwd2NpZXdDTDJ1ZmFZTEQyOWVTRndaczJZM2Voc2dkX1VjV0FScTFHQ0lwQWRQSnJHSEpMZ3lKV2xxb3Nwa184dWRVR1ZjLWI0LVVKZHVSTVJtVHlkUjVrT01UYnpER2RSRlpjQ1R1aFd3MWljcHgzeDNFcGh5Z2dvZU5rRFRVbFh60gHLAUFVX3lxTE9GUHpROVUzRTNqN2h0OTl5am5KelZiemJsRlB4SmVCc19xbWcwZXJIR0NJWEVoZnBOX0tEcUVDaEhHNHpMV2JOSE1FWVFnNjlFaFFEQ01iSldaTDE4SkZjeWxZR3lEWGFfOGtCLVJMRklvY2ZIbTlVYlBrTmE1WGNVTEZkUVppMkswcnVqTVFiYUhGY1FpVzhZaEQ3akdqTXlYRGU1c3haVmJuV2EyS09xYWRUU243TTE0TzlUZ0h4aGVRQ2YxaFBPR0NZ?oc=5",
+   "title": "Trump reignites Iran war: What can a Democrat-controlled Congress do to stop him?",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0draXZkYnlTbWV4dTBRNlZpcWxOUHc2VE9GSGVPbXRnbDJrN2VPN2l6VXZUbVZBcl9FMDB3RTZRVE9ldDNNRlZpOHRCTC1UMTRONm1FeHNPQWlUbk9SbVRqREZGdWp2WjhEZVMyMkM0OVlzdEJONkpwWXZtNzB3OE9HUU1Fcm9RVGdQeU5TRW9MUGJDU0laTjRERG9xTEpoVG5JTk5IeEtjeVktVUFkcG1xY2R1Q285UlpnT1V5SUdGRGkzbG9OSEwzN1ljejI3bzhjTGJiTdIB3gFBVV95cUxNWkRZcFg4OVdLTDlqY0hZNDBVVERNNVNUd0djLVRDanBDNXJob3MxV3EyMjNVZjR5aHFibTZ5eWlHUU5IUEhqblJXcGZmSTBpTTF6ZnBCSlB3YkFud05nTDlpSG5TZ2IxN2FORTdWYmFHVmRKdmEyb2RwZ25rMm5LT1RmdW5uYjNnWWdfdmItQlpLQnVmTGZZSWtfVUxBVHdCX3liWFFYaVlYMzcyeXprTTh0SXFwblhfaVVCb1FCaS10a2xWUDhqT1JZUVFXc1NFdDdDQ1l0WGNBc0FvcEE?oc=5",
    "source": "Indian Express Explained",
-   "date": "31 Dec"
+   "date": "2 Jan"
   }
  ],
  "courses": {
@@ -164,16 +160,16 @@
     "date": "29 Dec"
    },
    {
-    "title": "8th Pay Commission 2027: From fitment factor to salary hike and arrears, here's what employees and pensioners can expect",
-    "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-2027-from-fitment-factor-to-salary-hike-and-arrears-heres-what-employees-and-pensioners-can-expect-11798790543286.html",
+    "title": "EPFO pension case: Kerala commission upholds ₹4,968 monthly pension for retired cashew factory worker after EPFO appeal",
+    "url": "https://www.livemint.com/money/personal-finance/epfo-pension-case-kerala-commission-upholds-4-968-monthly-pension-for-retired-cashew-factory-worker-after-epfo-appeal-11798875573409.html",
     "source": "Mint Money",
-    "date": "1 Jan"
+    "date": "2 Jan"
    },
    {
-    "title": "RBI to issue new ₹10, ₹20 and ₹100 currency notes: Do you need to exchange old notes at banks? Find all details here",
-    "url": "https://www.livemint.com/money/personal-finance/rbi-to-issue-new-10-20-and-100-currency-notes-do-you-need-to-exchange-old-notes-at-banks-find-all-details-here-11798789723860.html",
+    "title": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
+    "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-gold-oil-rupee-ai-spending-interest-rates-and-more-key-factors-to-watch-for-your-money-in-2027-11798871614897.html",
     "source": "Mint Money",
-    "date": "1 Jan"
+    "date": "2 Jan"
    }
   ],
   "PRD": [
@@ -232,12 +228,12 @@
   ]
  },
  "audit": {
-  "wiki_items": 19,
-  "matched": 2,
+  "wiki_items": 26,
+  "matched": 1,
   "total": 9,
   "by_section": {
    "india": "0/3",
-   "world": "2/3",
+   "world": "1/3",
    "business": "0/3"
   },
   "note": "",
@@ -254,7 +250,7 @@
    "Reuters India:15",
    "Mint Politics:15",
    "BBC World:15",
-   "DW:12",
+   "DW:11",
    "Reuters World:15",
    "AP:15",
    "Al Jazeera:15",
